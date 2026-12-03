@@ -1,3 +1,4 @@
+if (Platform.isLoaded('advanced_ae')) {
 onEvent("recipes", event => {
     event.shaped(Item.of('advanced_ae:reaction_chamber'),
         [
@@ -143,3 +144,4 @@ onEvent("recipes", event => {
         }
     ).id('advanced_ae:quantum_alloy')
 })
+}
