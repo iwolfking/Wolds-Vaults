@@ -191,41 +191,6 @@ onEvent("recipes", (event) => {
       "the_vault:burger_chili",
     ])
     .id("woldsvaults:cheeseburger_feast_upgrade");
-  event
-    .shapeless(
-      Item.of(
-        "woldsvaults:chiseling_focus",
-        '{modifier:"the_vault:gilded_affinity"}',
-      ),
-      [
-        "the_vault:nullifying_focus",
-        "woldsvaults:smashed_vault_gem_cluster",
-        "the_vault:gilded_ingot",
-      ],
-    )
-    .id("woldsvaults:chiseling_focus_gilded");
-  event.shapeless(
-    Item.of(
-      "woldsvaults:chiseling_focus",
-      '{modifier:"the_vault:ornate_affinity"}',
-    ),
-    [
-      "the_vault:nullifying_focus",
-      "woldsvaults:smashed_vault_gem_cluster",
-      "the_vault:ornate_ingot",
-    ],
-  );
-  event.shapeless(
-    Item.of(
-      "woldsvaults:chiseling_focus",
-      '{modifier:"the_vault:living_affinity"}',
-    ),
-    [
-      "the_vault:nullifying_focus",
-      "woldsvaults:smashed_vault_gem_cluster",
-      "the_vault:mossy_bone",
-    ],
-  );
   event.shapeless(
     Item.of(
       "woldsvaults:chiseling_focus",
@@ -234,18 +199,18 @@ onEvent("recipes", (event) => {
     [
       "the_vault:nullifying_focus",
       "woldsvaults:smashed_vault_gem_cluster",
-      "the_vault:wooden_chunk",
+      "minecraft:oak_log",
     ],
   );
   event.shapeless(
     Item.of(
       "woldsvaults:chiseling_focus",
-      '{modifier:"the_vault:coin_affinity"}',
+      '{modifier:"the_vault:looter_affinity"}',
     ),
     [
       "the_vault:nullifying_focus",
       "woldsvaults:smashed_vault_gem_cluster",
-      "the_vault:vault_bronze",
+      "minecraft:gold_nugget",
     ],
   );
   event.shapeless(
