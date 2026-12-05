@@ -9408,55 +9408,6 @@
       "highlightColor": "0x00FF00",
       "maxTier": 1
     },
-    "resource_augment_piece": {
-      "type": "task_loot",
-      "name": {
-        "text": "Augment Piece Card"
-      },
-      "model": "woldsvaults:augment_piece#inventory",
-      "groups": [
-        "Resource",
-        "Deluxe"
-      ],
-      "loot": [
-        {
-          "weight": 1,
-          "item": {
-            "id": "woldsvaults:augment_piece"
-          }
-        }
-      ],
-      "task": "@hard",
-      "count": [
-        {
-          "tier": 1,
-          "roll": {
-            "type": "uniform",
-            "min": 1,
-            "max": 1
-          }
-        }
-      ],
-      "tooltip": [
-        {
-          "text": "+",
-          "color": "gold"
-        },
-        {
-          "text": "${count}",
-          "color": "#FFFFFF"
-        },
-        {
-          "text": " Augment Piece ",
-          "color": "yellow"
-        },
-        {
-          "text": "${task}"
-        }
-      ],
-      "highlightColor": "0x00FF00",
-      "maxTier": 1
-    },
     "resource_chromatic_iron_ingot": {
       "type": "task_loot",
       "name": {
@@ -11219,10 +11170,6 @@
       {
         "value": "resource_inscription_piece",
         "weight": 6.0
-      },
-      {
-        "value": "resource_augment_piece",
-        "weight": 8.0
       },
       {
         "value": "resource_gem_echo",

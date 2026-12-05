@@ -11,79 +11,6 @@ onEvent("recipes", (event) => {
   event.remove({ id: "the_vault:drill_arrow" });
 
   event
-    .shaped(
-      Item.of("the_vault:bottle", {
-        charges: 6,
-        recharge: "time",
-        type: "vial",
-      }),
-      ["F", "B", "I"],
-      {
-        F: "#minecraft:small_flowers",
-        B: "minecraft:glass_bottle",
-        I: "the_vault:chromatic_iron_ingot",
-      },
-    )
-    .id("the_vault:bottle_vial_time");
-
-  event
-    .shaped(
-      Item.of("the_vault:bottle", {
-        charges: 6,
-        recharge: "time",
-        type: "brew",
-      }),
-      ["DFD", "ABA", "CIC"],
-      {
-        F: "#minecraft:small_flowers",
-        B: "minecraft:glass_bottle",
-        I: "the_vault:echo_pog",
-        A: "minecraft:golden_apple",
-        C: "the_vault:vault_diamond",
-        D: "the_vault:vault_diamond_block",
-      },
-    )
-    .id("the_vault:bottle_brew_time");
-
-  event
-    .shaped(
-      Item.of("the_vault:bottle", {
-        charges: 6,
-        recharge: "time",
-        type: "potion",
-      }),
-      ["DFD", "ABA", "CIC"],
-      {
-        F: "#minecraft:small_flowers",
-        B: "minecraft:glass_bottle",
-        I: "the_vault:vault_diamond",
-        A: "minecraft:golden_apple",
-        C: "the_vault:vault_diamond",
-        D: "the_vault:vault_essence",
-      },
-    )
-    .id("the_vault:bottle_potion_time");
-
-  event
-    .shaped(
-      Item.of("the_vault:bottle", {
-        charges: 6,
-        recharge: "time",
-        type: "mixture",
-      }),
-      ["DFD", "ABA", "CIC"],
-      {
-        F: "#minecraft:small_flowers",
-        B: "minecraft:glass_bottle",
-        I: "the_vault:gem_pog",
-        A: "minecraft:golden_apple",
-        C: "the_vault:vault_diamond",
-        D: "the_vault:vault_diamond",
-      },
-    )
-    .id("the_vault:bottle_mixture_time");
-
-  event
     .shaped(Item.of("the_vault:crystal_budding"), ["AEA", "ECE", "AEA"], {
       C: "the_vault:living_rock_block_cobble",
       E: "the_vault:gem_larimar",
@@ -141,15 +68,6 @@ onEvent("recipes", (event) => {
     .id("the_vault:vault_charm_controller");
 
   event
-    .shaped(Item.of("the_vault:shard_pouch"), ["ADA", "BCB", "BBB"], {
-      A: "minecraft:iron_nugget",
-      B: "#minecraft:wool",
-      C: "minecraft:ender_pearl",
-      D: "minecraft:string",
-    })
-    .id("the_vault:shard_pouch");
-
-  event
     .shaped(Item.of("the_vault:crystal_block", 32), ["AAA", "ACA", "AAA"], {
       A: "minecraft:stone",
       C: "the_vault:gemstone",
@@ -191,41 +109,6 @@ onEvent("recipes", (event) => {
       "the_vault:burger_chili",
     ])
     .id("woldsvaults:cheeseburger_feast_upgrade");
-  event
-    .shapeless(
-      Item.of(
-        "woldsvaults:chiseling_focus",
-        '{modifier:"the_vault:gilded_affinity"}',
-      ),
-      [
-        "the_vault:nullifying_focus",
-        "woldsvaults:smashed_vault_gem_cluster",
-        "the_vault:gilded_ingot",
-      ],
-    )
-    .id("woldsvaults:chiseling_focus_gilded");
-  event.shapeless(
-    Item.of(
-      "woldsvaults:chiseling_focus",
-      '{modifier:"the_vault:ornate_affinity"}',
-    ),
-    [
-      "the_vault:nullifying_focus",
-      "woldsvaults:smashed_vault_gem_cluster",
-      "the_vault:ornate_ingot",
-    ],
-  );
-  event.shapeless(
-    Item.of(
-      "woldsvaults:chiseling_focus",
-      '{modifier:"the_vault:living_affinity"}',
-    ),
-    [
-      "the_vault:nullifying_focus",
-      "woldsvaults:smashed_vault_gem_cluster",
-      "the_vault:mossy_bone",
-    ],
-  );
   event.shapeless(
     Item.of(
       "woldsvaults:chiseling_focus",
@@ -234,18 +117,18 @@ onEvent("recipes", (event) => {
     [
       "the_vault:nullifying_focus",
       "woldsvaults:smashed_vault_gem_cluster",
-      "the_vault:wooden_chunk",
+      "minecraft:oak_log",
     ],
   );
   event.shapeless(
     Item.of(
       "woldsvaults:chiseling_focus",
-      '{modifier:"the_vault:coin_affinity"}',
+      '{modifier:"the_vault:looter_affinity"}',
     ),
     [
       "the_vault:nullifying_focus",
       "woldsvaults:smashed_vault_gem_cluster",
-      "the_vault:vault_bronze",
+      "minecraft:gold_nugget",
     ],
   );
   event.shapeless(
@@ -437,4 +320,93 @@ onEvent("recipes", (event) => {
     "woldsvaults:smashed_vault_gem_cluster",
     "minecraft:diamond",
   ]);
+
+  event
+    .shaped(Item.of("the_vault:wooden_chest"), 
+     ["MEM", 
+      "ESE", 
+      "MEM"], {
+      S: "the_vault:wooden_chest_scroll",
+      E: "the_vault:perfect_larimar",
+      M: "the_vault:chromatic_iron_ingot",
+    })
+    .id("the_vault:wooden_chest");
+
+    event
+    .shaped(Item.of("the_vault:hardened_chest"), 
+     ["MEM", 
+      "ESE", 
+      "MEM"], {
+      S: "the_vault:hardened_chest_scroll",
+      E: "the_vault:perfect_larimar",
+      M: "the_vault:chromatic_iron_ingot",
+    })
+    .id("the_vault:hardened_chest");
+
+    event
+    .shaped(Item.of("the_vault:enigma_chest"), 
+     ["MEM", 
+      "ESE", 
+      "MEM"], {
+      S: "the_vault:enigma_chest_scroll",
+      E: "the_vault:gem_echo",
+      M: "the_vault:black_chromatic_steel_ingot",
+    })
+    .id("the_vault:enigma_chest");
+
+    event
+    .shaped(Item.of("the_vault:flesh_chest"), 
+     ["MEM", 
+      "ESE", 
+      "MEM"], {
+      S: "the_vault:flesh_chest_scroll",
+      E: "the_vault:perfect_painite",
+      M: "the_vault:vault_meat_block",
+    })
+    .id("the_vault:flesh_chest");
+
+    event
+    .shaped(Item.of("the_vault:gilded_chest"), 
+     ["MEM", 
+      "ESE", 
+      "MEM"], {
+      S: "the_vault:gilded_chest_scroll",
+      E: "the_vault:gemstone",
+      M: "woldsvaults:chromatic_gold_ingot",
+    })
+    .id("the_vault:gilded_chest");
+
+     event
+    .shaped(Item.of("the_vault:ornate_chest"), 
+     ["MEM", 
+      "ESE", 
+      "MEM"], {
+      S: "the_vault:ornate_chest_scroll",
+      E: "the_vault:vaulterite_ingot",
+      M: "the_vault:chromatic_steel_ingot",
+    })
+    .id("the_vault:ornate_chest");
+
+    event
+    .shaped(Item.of("the_vault:treasure_chest"), 
+     ["MEM", 
+      "ESE", 
+      "MEM"], {
+      S: "the_vault:treasure_chest_scroll",
+      E: "woldsvaults:chromatic_gold_ingot",
+      M: "woldsvaults:chromatic_gold_block",
+    })
+    .id("the_vault:treasure_chest");
+
+    event
+    .shaped(Item.of("the_vault:living_chest"), 
+     ["MEM", 
+      "ESE", 
+      "MEM"], {
+      S: "the_vault:living_chest_scroll",
+      E: "the_vault:perfect_alexandrite",
+      M: "the_vault:vault_meat_block",
+    })
+    .id("the_vault:living_chest");
+  
 });
