@@ -183,6 +183,10 @@ onEvent('jei.hide.items', event => {
     event.hide(/dyenamicsandfriends:botanypots_.*/)
     event.hide(/^justdirethings:upgrade_/)
     event.hide('justdirethings:generatort1')
+    event.hide('advanced_ae:adv_pattern_provider_part')
+    event.hide('advanced_ae:small_adv_pattern_provider_part')
+    event.hide('advanced_ae:adv_pattern_provider')
+    event.hide('advanced_ae:small_adv_pattern_provider')
 
     event.hide(Item.of('minecraft:potion', {Potion: "the_vault:time_acceleration_x2"}))
     event.hide(Item.of('minecraft:potion', {Potion: "the_vault:time_acceleration_x3"}))
