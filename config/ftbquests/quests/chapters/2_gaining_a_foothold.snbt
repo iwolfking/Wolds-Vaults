@@ -511,7 +511,7 @@
 		{
 			title: "Alchemy Augmented"
 			x: -8.25d
-			y: -3.5d
+			y: -3.0d
 			shape: "rsquare"
 			description: [
 				"&5Vault Potions (vials, mixes, brews) can be further augmented by using the Alchemy Table."
@@ -521,7 +521,7 @@
 				"&5Many of the really good potion abilities can only be found inside Vaults. But those won't be available to find until at least level 20."
 			]
 			hide_dependency_lines: true
-			dependencies: ["600061B7D508477A"]
+			dependencies: ["5E574242513BE343"]
 			hide: true
 			id: "347572D8EA734FDC"
 			tasks: [{
@@ -1027,47 +1027,6 @@
 				item: "woldsvaults:vault_rock_candy"
 				count: 16
 			}]
-		}
-		{
-			title: "A Couple Sippies"
-			x: -8.25d
-			y: -2.5d
-			shape: "rsquare"
-			subtitle: "Only Approved Drinks Allowed"
-			description: [
-				"&5So you probably haven't tried it, but I wouldn't suggest taking in normal potions like Potions of Healing or the like."
-				""
-				"&5Most outside healing is disabled in the Vaults, and either doesn't work or causes something to happen."
-				""
-				"&5Instead, you can make Vault Vials, Potions, or Brews. These have limited uses, but can regain uses on them one of three ways : "
-				""
-				"&5Pacifist recharges over time. Slaughterer recharges when you kill enough enemies. And Goblin recharges when you loot enough chests."
-				""
-				"&5They also fully recharge between Vault runs, thankfully. For now, you can only make Vials, but with the proper Research you can make bigger, better ones."
-			]
-			hide_dependency_lines: true
-			dependencies: ["5E574242513BE343"]
-			hide: true
-			id: "600061B7D508477A"
-			tasks: [{
-				id: "356CD721DA1624B4"
-				type: "item"
-				title: "Any Vial"
-				item: "the_vault:bottle"
-			}]
-			rewards: [
-				{
-					id: "6A767BCF51D6B70C"
-					type: "item"
-					item: "the_vault:chromatic_iron_ingot"
-					count: 16
-				}
-				{
-					id: "3213DD6390D807DF"
-					type: "item"
-					item: "minecraft:ender_pearl"
-				}
-			]
 		}
 		{
 			title: "Shining Knowledge"
@@ -2776,6 +2735,7 @@
 			shape: "square"
 			subtitle: "A mage's tool"
 			description: ["&5Vault Scepters are one of a variety of weapon types you can use. All weapons gain a broader range of Suffixes and Prefixes as you level up.\\n\\nVault Scepters are a pretty unique gear piece that is great for the aspiring Mage, it offers Ability Power enhanced melee strikes, a chargeable Beam attack, or can Invoke one of the variety of Vault Hunters abilities after charging it. "]
+			dependencies: ["5E574242513BE343"]
 			id: "7D8AF01A1AD89FC6"
 			tasks: [{
 				id: "06FFFF757CAD63CD"
@@ -2813,6 +2773,7 @@
 			shape: "square"
 			subtitle: "Slice n Dice (mini edition)"
 			description: ["&5Vault Swords are one of a variety of weapon types you can use. All weapons gain a broader range of Suffixes and Prefixes as you level up.\\n\\nVault Daggers are fast attacking weapons designed around dual wielding! Give them a try!"]
+			dependencies: ["5E574242513BE343"]
 			id: "2E34EB8E8338657A"
 			tasks: [{
 				id: "0A6472ED36B0B52A"

@@ -11,6 +11,7 @@
 	quests: [
 		{
 			title: "Hunt and Scavenge"
+			icon: "the_vault:scavenger_altar"
 			x: -9.75d
 			y: 0.25d
 			shape: "hexagon"
@@ -28,19 +29,14 @@
 				""
 				"&5If you don't get enough in time, you'll want to leave via the Portal before the time runs out."
 				""
-				"&5To make carrying all these Scav items easier, you should make a Scavenger Bag. It will hold all the items you might collect in Scavenger type Vaults."
 			]
 			dependencies: ["148669A61C9EFBF4"]
 			hide: true
 			id: "1881243BF68F0FAC"
 			tasks: [{
-				id: "123D636E3B672089"
-				type: "item"
-				item: {
-					id: "woldsvaults:scavenger_pouch"
-					Count: 1b
-					tag: { }
-				}
+				id: "7BC3C99B0C8B165E"
+				type: "woldsvaults:vault_level"
+				value: 20
 			}]
 			rewards: [{
 				id: "6F0925C1B31FC8B5"
