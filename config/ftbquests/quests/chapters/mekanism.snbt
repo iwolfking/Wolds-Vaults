@@ -20,7 +20,7 @@
 				""
 				"This is also how you get Steel Ingots."
 			]
-			dependencies: ["0650996C7818ADB5"]
+			dependencies: ["6F62B5510FA881CD"]
 			size: 1.5d
 			id: "162CE44400A63575"
 			tasks: [{
@@ -54,8 +54,6 @@
 			subtitle: "Breaks Raw Ores into Dusts"
 			description: [
 				"This machine works like a Macerator or Pulverizer, and will break ores down into dusts."
-				""
-				"In ATM7, it breaks 3 raw ores down into 4 dusts."
 				""
 				"This is the start of your Ore Factory. It can also be upgraded to a factory machine, increasing the slots of use."
 			]
@@ -233,33 +231,6 @@
 				}
 				{
 					id: "733BA4015C409DBE"
-					type: "xp"
-					xp: 100
-				}
-			]
-		}
-		{
-			x: -6.875d
-			y: 3.125d
-			shape: "hexagon"
-			subtitle: "Requires Hydrogen to Work!"
-			hide_dependency_lines: true
-			dependencies: ["162CE44400A63575"]
-			size: 1.25d
-			id: "37D4E5ACB35D8BF1"
-			tasks: [{
-				id: "71E922FC5BBF154C"
-				type: "item"
-				item: "mekanism:jetpack"
-			}]
-			rewards: [
-				{
-					id: "2556E1661DDDC8CA"
-					type: "random"
-					table_id: 7197061527498167330L
-				}
-				{
-					id: "1D7E982934705158"
 					type: "xp"
 					xp: 100
 				}
@@ -509,7 +480,7 @@
 			y: -3.5d
 			shape: "hexagon"
 			subtitle: "The Basic Alloy for Crafting Items"
-			description: ["Infusing Iron with Redstone in a Metallurgic Infuser will get you one of these."]
+			description: ["Infusing Chromatic Iron with Larimar in a Metallurgic Infuser will get you one of these."]
 			hide_dependency_lines: true
 			dependencies: ["162CE44400A63575"]
 			id: "166971866A9234C7"
@@ -520,14 +491,15 @@
 			}]
 			rewards: [
 				{
-					id: "553CF82B4CDE5085"
-					type: "item"
-					item: "minecraft:redstone"
-				}
-				{
 					id: "7A2076948F93E6D6"
 					type: "xp"
 					xp: 10
+				}
+				{
+					id: "4F170009B8D8BAF1"
+					type: "item"
+					item: "the_vault:gem_larimar"
+					count: 4
 				}
 			]
 		}
@@ -584,7 +556,7 @@
 			y: -3.5d
 			shape: "hexagon"
 			subtitle: "The Basic Control Circuit"
-			description: ["Infusing Osmium with Redstone in a Metallurgic Infuser will create you one of these."]
+			description: ["Infusing Chromatic Steel with Larimar in a Metallurgic Infuser will create you one of these."]
 			hide_dependency_lines: true
 			dependencies: ["162CE44400A63575"]
 			id: "0498A578D0EC3254"
@@ -595,14 +567,15 @@
 			}]
 			rewards: [
 				{
-					id: "44A42C932205CED3"
-					type: "item"
-					item: "minecraft:redstone"
-				}
-				{
 					id: "36DA06D55E5BB49C"
 					type: "xp"
 					xp: 10
+				}
+				{
+					id: "6E7292D8FA6F4628"
+					type: "item"
+					item: "the_vault:chromatic_steel_ingot"
+					count: 4
 				}
 			]
 		}
@@ -1396,15 +1369,17 @@
 			]
 		}
 		{
-			x: -2.0d
-			y: -4.0d
+			x: 9.75d
+			y: 5.25d
+			shape: "octagon"
 			subtitle: "Burn Gases into Power!"
 			description: [
 				"This generator can burn both Hydrogen and Ethylene to produce power."
 				""
 				"Note: Burning Hydrogen will not produce more power than it costs to run an Electrolytic Separator. Use for Ethylene instead."
 			]
-			dependencies: ["407EFAF528871014"]
+			dependencies: ["7B086DD8583DADED"]
+			size: 1.5d
 			id: "3EC9D0DA61B45328"
 			tasks: [{
 				id: "2C13E8B67BC61E34"
@@ -2189,39 +2164,6 @@
 			]
 		}
 		{
-			x: -8.875d
-			y: -1.975d
-			shape: "octagon"
-			subtitle: "Basic Power Gen"
-			description: [
-				"The Heat Generator has 2 modes to generate power:"
-				""
-				"&9Passive:&r Surrounding the generator with lava source or flowing blocks creates passive power by creating heat. Place one lava source block on top, and let it flow over the sides. Make sure to connect pipes first!"
-				""
-				"&9Active:&r Placing combustible materials such as coal or wood into the generator will burn the fuel to create power."
-			]
-			dependencies: ["6F62B5510FA881CD"]
-			size: 1.25d
-			id: "0650996C7818ADB5"
-			tasks: [{
-				id: "7BA12BAB8271E170"
-				type: "item"
-				item: "mekanismgenerators:heat_generator"
-			}]
-			rewards: [
-				{
-					id: "7072D079156C2A44"
-					type: "item"
-					item: "alltheores:osmium_ingot"
-				}
-				{
-					id: "6D2DD795F34A4177"
-					type: "xp"
-					xp: 10
-				}
-			]
-		}
-		{
 			x: 10.5d
 			y: 4.0d
 			shape: "octagon"
@@ -2724,7 +2666,6 @@
 				"A basic layout of your factory should be: "
 				""
 				"Raw ore goes into your Chemical Dissolution Chamber > pumps A GAS to Chemical Washer > pumps A GAS to Chemical Crystallizer >  outputs crystals to Chemical Injection Chamber > outputs shards to Purification Chamber > outputs clumps to Crusher > outputs dirty dusts to Enrichment Chamber > outputs clean dust to Smelter."
-				"{image:atm:textures/mekanism_flowchart.png width:1000 height:600 align:1 fit:true}"
 			]
 			dependencies: ["3999760881C855FA"]
 			size: 1.5d

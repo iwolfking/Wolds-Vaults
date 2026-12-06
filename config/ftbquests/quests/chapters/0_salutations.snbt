@@ -252,8 +252,8 @@
 				tag: {
 					CrystalData: {
 						Properties: {
-							size: 0b
 							exhausted: 0b
+							size: 0b
 							type: "capacity"
 						}
 						Version: 3b
@@ -331,6 +331,7 @@
 				id: "the_vault:trinket"
 				Count: 1b
 				tag: {
+					vaultUses: 28
 					vaultGearData: [L;
 						-8527086985746807220L
 						-5867191529188746856L
@@ -351,7 +352,6 @@
 						colors: [B; ]
 						rarity: [B; ]
 					}
-					vaultUses: 28
 				}
 			}
 			x: 3.0d
@@ -399,11 +399,8 @@
 				""
 				"&5For those very much used to Vanilla combat, like myself, the change can feel jarring and out of place. But I suggest giving the mod a chance through a couple Vaults first. "
 				""
-				"You can disable Better Combat by going into your Config folder, and finding the woldsvaults-client.toml file. Edit it and change the following : "
+				"You can disable Better Combat by going into the Vault Hunter options -> Wold's Vaults tab and turning off \"Enable Better Combat Animations\", alternatively you can quick-toggle this setting by pressing the period (\".\") key by default."
 				""
-				"&6weaponsShouldntBeBetter = false"
-				""
-				"Change false to true to return to Vanilla Minecraft combat."
 			]
 			dependencies: ["1C67908469019A64"]
 			hide: false
@@ -544,23 +541,11 @@
 		{
 			title: "Syncronized Vaulting"
 			icon: "pneumaticcraft:coordinate_tracker_upgrade"
-			x: 1.9107142857142847d
+			x: 2.0d
 			y: 3.0d
 			shape: "rsquare"
 			subtitle: "All Together Now!"
-			description: [
-				"&5If you are in a group that would like to stay at the same level, even if you aren't all playing at the same time, you can use the new Vault Level Sync feature."
-				""
-				"&5You will need to create a separate team using the command : &r&6/the_vault level_sync invite player_name &r&5 which will create your team and invite that player. You can use the command to invite more players to your Level Sync team."
-				""
-				"&5The other players will need to type: &r&6/the_vault level_sync accept"
-				""
-				"&5All players within the Level Sync team will stay on equal level."
-				""
-				"&5If a player wants to leave the team, they can use: &r&6/the_vault level_sync leave"
-				""
-				"&5The Level Sync party leader can break the group apart with: &r&6/the_vault level_sync disband"
-			]
+			description: ["If you play with a group of friends or other players, you can utilize the Vault Team system to sync your researches, levels, and other things together. Check it out under the Vault Hunters player menu (\"H\" key to open by default) and opening the \"Teams\" tab on the right-hand side."]
 			dependencies: ["40E4E5113E933B44"]
 			hide: false
 			id: "72D348A77152625D"

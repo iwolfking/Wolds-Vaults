@@ -151,37 +151,21 @@
 			}]
 		}
 		{
-			title: "Pocket Souls"
-			icon: {
-				id: "the_vault:shard_pouch"
-				Count: 1b
-				tag: {
-					Inventory: { }
-				}
-			}
+			title: "Vault Pouch"
+			icon: "the_vault:coin_pouch"
 			x: -4.0d
 			y: -2.5d
 			shape: "rsquare"
-			subtitle: "Soulful"
-			description: [
-				"&5You've probably been through a Vault or two already, and you've already gotten quite a few Soul Shards, yes?"
-				""
-				"&5Even though they stack up to the max, the better you are at fighting the Vault's monsters, the more inventory they'll fill up."
-				""
-				"&5But you can make a special storage item JUST for Soul Shards, with its own spot in your Curios : The Shard Pouch!"
-				""
-				"&5As long as this Shard Pouch is in your main inventory (not stuck in a backpack), it should collect all the Soul Shards you get."
-				""
-				"&5Seems a few recipes still need Soul Shards, so you'll need to grab them out yourself. But things like The Black Market can pull out Shards for you."
-			]
+			subtitle: "Hold all your stuffs"
+			description: ["Tired of holding all your Vault currency and Soul Shards in one place? That's the power of the Vault Pouch! It can also provide what's inside to Vault Workstations and Shop Pedestals, no need to ever open it up!"]
 			hide_dependency_lines: true
 			dependencies: ["5E574242513BE343"]
 			hide: true
 			id: "287AFB08CA4CC848"
 			tasks: [{
-				id: "3091F35A6756D661"
+				id: "5CF2A5EE591B33BB"
 				type: "item"
-				item: "the_vault:shard_pouch"
+				item: "the_vault:coin_pouch"
 			}]
 			rewards: [
 				{
@@ -198,13 +182,13 @@
 						Count: 1b
 						tag: {
 							inventorySlots: 27
+							upgradeSlots: 2
 							contentsUuid: [I;
 								-1981972490
 								2142717551
 								-1342277617
 								-773253991
 							]
-							upgradeSlots: 2
 						}
 					}
 				}
@@ -697,240 +681,41 @@
 			}]
 			rewards: [
 				{
-					id: "0AA0B3C9070A56C7"
-					type: "item"
-					item: {
-						id: "the_vault:jewel"
-						Count: 1b
-						tag: {
-							vaultGearData: [L;
-								-1574540980042615408L
-								-1076939057758820498L
-								1482810177311768960L
-								1488813722600603730L
-								305261898154327L
-								56857945295552512L
-								-9151314442816847872L
-								23103573977989121L
-								-4515117383921086378L
-								21837796096L
-								0L
-								7106869330744781184L
-								4946642901492388520L
-								43L
-								3602879701946925312L
-								-7878939105864670167L
-								1310759148522351689L
-								72057594032857383L
-								2147483648L
-								4294967296L
-							]
-							clientCache: {
-								"presentthe_vault:weapon_type": 0b
-								gearName: [B; ]
-								"presentthe_vault:living": 0b
-								jcolors: [I;7536449]
-								hasModifierUNUSUAL: 0b
-								model: [B; ]
-								hasModifierGREATER: 0b
-								hasModifierETCHING: 0b
-								state: 2
-								hasModifierLEGENDARY: 0b
-								hasModifierCORRUPTED: 0b
-								rarity: 4
-							}
-						}
-					}
-				}
-				{
-					id: "2BFCF4AA8455D992"
-					type: "item"
-					item: {
-						id: "the_vault:jewel"
-						Count: 1b
-						tag: {
-							vaultGearData: [L;
-								7088846493985878928L
-								8283106568290517381L
-								1482810177311769010L
-								1488813722600603730L
-								305261898154327L
-								56857945295552512L
-								-9151314442816847872L
-								23103573977989121L
-								-4515117383921086378L
-								21837796096L
-								0L
-								7106869330744781184L
-								4946642901492388520L
-								43L
-								3602879701946925312L
-								-961410078223588311L
-								1310759149442834042L
-								72057594032857383L
-								2147483648L
-								4294967296L
-							]
-							clientCache: {
-								"presentthe_vault:weapon_type": 0b
-								gearName: [B; ]
-								"presentthe_vault:living": 0b
-								jcolors: [I;11233838]
-								hasModifierUNUSUAL: 0b
-								model: [B; ]
-								hasModifierGREATER: 0b
-								hasModifierETCHING: 0b
-								state: 2
-								hasModifierLEGENDARY: 0b
-								hasModifierCORRUPTED: 0b
-								rarity: 4
-							}
-						}
-					}
-				}
-				{
-					id: "02BCFEA8F25B76A3"
-					type: "item"
-					item: {
-						id: "the_vault:jewel"
-						Count: 1b
-						tag: {
-							vaultGearData: [L;
-								4491855583892945040L
-								-2742325920550130317L
-								1482810177311768964L
-								1488813722600603730L
-								305261898154327L
-								56857945295552512L
-								-9151314442816847872L
-								23103573977989121L
-								-4515117383921086378L
-								21837796096L
-								0L
-								7106869330744781184L
-								4946642901492388520L
-								43L
-								3602879701946925312L
-								-961410078223588311L
-								1310759148266232977L
-								72057594032857383L
-								2147483648L
-								4294967296L
-							]
-							clientCache: {
-								"presentthe_vault:weapon_type": 0b
-								gearName: [B; ]
-								"presentthe_vault:living": 0b
-								jcolors: [I;15476005]
-								hasModifierUNUSUAL: 0b
-								model: [B; ]
-								hasModifierGREATER: 0b
-								hasModifierETCHING: 0b
-								state: 2
-								hasModifierLEGENDARY: 0b
-								hasModifierCORRUPTED: 0b
-								rarity: 4
-							}
-						}
-					}
-				}
-				{
-					id: "56BD9D07C506C08B"
-					type: "item"
-					item: {
-						id: "the_vault:jewel"
-						Count: 1b
-						tag: {
-							vaultGearData: [L;
-								246957028076165776L
-								5572209682723015362L
-								1482810177311768986L
-								1488813722600603730L
-								305261898154327L
-								56857945295552512L
-								-9151314442816847872L
-								23103573977989121L
-								-4515117383921086378L
-								21837796096L
-								0L
-								7106869330744781184L
-								4946642901492388520L
-								43L
-								3314649325795213568L
-								8261961958631187497L
-								1328881899632267896L
-								17592186043178L
-								524288L
-								1048576L
-							]
-							clientCache: {
-								"presentthe_vault:weapon_type": 0b
-								gearName: [B; ]
-								"presentthe_vault:living": 0b
-								jcolors: [I;15704086]
-								hasModifierUNUSUAL: 0b
-								model: [B; ]
-								hasModifierGREATER: 0b
-								hasModifierETCHING: 0b
-								state: 2
-								hasModifierLEGENDARY: 0b
-								hasModifierCORRUPTED: 0b
-								rarity: 4
-							}
-						}
-					}
-				}
-				{
-					id: "4369369C13342B5F"
-					type: "item"
-					item: {
-						id: "the_vault:jewel"
-						Count: 1b
-						tag: {
-							vaultGearData: [L;
-								-7165283178452533360L
-								1263871849671110154L
-								1482810177311768986L
-								1488813722600603730L
-								305261898154327L
-								56857945295552512L
-								-9151314442816847872L
-								23103573977989121L
-								-4515117383921086378L
-								21837796096L
-								0L
-								7106869330744781184L
-								4946642901492388520L
-								43L
-								3602879701946925312L
-								-961410078223588311L
-								1310759148100655176L
-								72057594032857383L
-								2147483648L
-								4294967296L
-							]
-							clientCache: {
-								"presentthe_vault:weapon_type": 0b
-								gearName: [B; ]
-								"presentthe_vault:living": 0b
-								jcolors: [I;16770092]
-								hasModifierUNUSUAL: 0b
-								model: [B; ]
-								hasModifierGREATER: 0b
-								hasModifierETCHING: 0b
-								state: 2
-								hasModifierLEGENDARY: 0b
-								hasModifierCORRUPTED: 0b
-								rarity: 4
-							}
-						}
-					}
-				}
-				{
 					id: "08A79D52D2E447E1"
 					type: "item"
 					item: "the_vault:chromatic_steel_ingot"
 					count: 4
+				}
+				{
+					id: "7DE6BA1DF5690C1A"
+					type: "item"
+					item: {
+						id: "the_vault:jewel"
+						Count: 1b
+						tag: {
+							vaultGearData: [L;
+								146L
+								0L
+								1483936077218611456L
+								1475302923718492242L
+								455990300046263425L
+								7957699383372514837L
+								661424963584L
+								423311976693760L
+								5788814723563913216L
+								5980992884900975665L
+								-281474976705118L
+								36028797019029503L
+								72057594037927936L
+								-6617703201862843645L
+								2195947545226685440L
+								-6834473908914057046L
+								1099511627698L
+								32768L
+								65536L
+							]
+						}
+					}
 				}
 			]
 		}
@@ -1095,9 +880,9 @@
 								32896L
 							]
 							clientCache: {
-								"presentthe_vault:weapon_type": 0b
 								rollType: [B; ]
 								state: 0
+								"presentthe_vault:weapon_type": 0b
 							}
 						}
 					}
@@ -1117,9 +902,9 @@
 								32896L
 							]
 							clientCache: {
-								"presentthe_vault:weapon_type": 0b
 								rollType: [B; ]
 								state: 0
+								"presentthe_vault:weapon_type": 0b
 							}
 						}
 					}
@@ -1139,9 +924,9 @@
 								32896L
 							]
 							clientCache: {
-								"presentthe_vault:weapon_type": 0b
 								rollType: [B; ]
 								state: 0
+								"presentthe_vault:weapon_type": 0b
 							}
 						}
 					}
@@ -1161,9 +946,9 @@
 								32896L
 							]
 							clientCache: {
-								"presentthe_vault:weapon_type": 0b
 								rollType: [B; ]
 								state: 0
+								"presentthe_vault:weapon_type": 0b
 							}
 						}
 					}
@@ -1325,9 +1110,7 @@
 			shape: "gear"
 			subtitle: "Breaking, Slicing, and Dicing"
 			description: [
-				"&5One thing to note is that Vault Tools are able to break Vault Chests. But only if they have the Affinity for it."
-				""
-				"&5You'll want to make and apply the Affinity for every chest on your Vault Tool, as it greatly speeds up yer looting."
+				"&5One thing to note is that Vault Tools are able to break Vault Chests. But only if they have the Looting Affinity jewel."
 				""
 				"&5Though an important thing : Wood Chests and all other chests 'break' differently. Wooden Chests have to be broken as a whole, and take time."
 				""
@@ -1612,7 +1395,7 @@
 			rewards: [{
 				id: "0F234AC92C9A7BAB"
 				type: "item"
-				item: "woldsvaults:augment_piece"
+				item: "the_vault:augment_piece"
 				count: 8
 			}]
 		}
@@ -3009,9 +2792,9 @@
 							32896L
 						]
 						clientCache: {
-							"presentthe_vault:weapon_type": 0b
 							rollType: [B; ]
 							state: 0
+							"presentthe_vault:weapon_type": 0b
 						}
 					}
 				}
@@ -3046,9 +2829,9 @@
 							32896L
 						]
 						clientCache: {
-							"presentthe_vault:weapon_type": 0b
 							rollType: [B; ]
 							state: 0
+							"presentthe_vault:weapon_type": 0b
 						}
 					}
 				}

@@ -71,7 +71,7 @@
 				""
 				"To start collecting data on a specific mob, you'll want to make one of these then &9right click&r the mob you'd like to gather data on. When done properly, the Model Framework will turn into the Data Model of the mob you clicked on."
 				""
-				"To \"gather data\" for that mob, place the newly created Data Model inside of a &aDeep Learner&r, then start killing that specific mob with the Deep Learner in your inventory."
+				"The normal way of upgrading data models is not present in this pack. To upgrade your Faulty Data model, use the recipes that use Spawn Eggs of the mob to upgrade it to different tiers!"
 			]
 			dependencies: ["37EBB8E0D6E5F821"]
 			hide: true
@@ -138,49 +138,6 @@
 					id: "71538E4CC7F261BD"
 					type: "xp"
 					xp: 100
-				}
-			]
-		}
-		{
-			icon: {
-				id: "hostilenetworks:data_model"
-				Count: 1b
-				tag: {
-					data_model: {
-						id: "hostilenetworks:blaze"
-					}
-				}
-			}
-			x: 0.0d
-			y: 1.5d
-			shape: "diamond"
-			description: [
-				"Once you make your first Data Model, you'll need to level it up to be useful."
-				""
-				"Data Models start out at the first tier: &7Faulty&r. You'll need to at least level it to &aBasic&r if you'd like to run some simulations on it!"
-				""
-				"Once placed inside of the Deep Learner, the HUD will tell you how many kills are required to level it up. You can also see this info in the tooltip of the Model itself, although you'll have to do math."
-			]
-			hide_dependency_lines: false
-			dependencies: ["58C2ABED43B2EA61"]
-			hide: true
-			optional: true
-			id: "34CD54347E9821B5"
-			tasks: [{
-				id: "7CEA92391454DDD3"
-				type: "checkmark"
-				title: "Leveling Up Data Models"
-			}]
-			rewards: [
-				{
-					id: "76BA8FBE648B067F"
-					type: "item"
-					item: "hostilenetworks:empty_prediction"
-				}
-				{
-					id: "24AC88E214212942"
-					type: "xp"
-					xp: 10
 				}
 			]
 		}
