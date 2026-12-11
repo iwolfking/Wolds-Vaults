@@ -70,10 +70,7 @@
 				""
 				"&5This is called Light the Braziers. There is a Brazier in every room. You need to activate a set amount before exiting the Vault in time."
 				""
-				"&5Each Brazier will give you one good and one bad modifier to the Vault when you light it. Usually. Sometimes its only one or the other!"
-				""
-				"&5But once you have the set number of Braziers, you can activate more to Pillage them for possible rare loot. But these will usually only have a bad Modifier as well."
-				""
+				"&5Lighting a Brazier will task you with defending it for a small amount of time from waves of mobs, after which, you'll get the Vault Modifier display on the Brazier added to your Vault! The higher the heat builds, the better the modifiers can be.\\n"
 				"&5To complete the Vault properly, you'll need to exit out of the Portal."
 			]
 			dependencies: ["69C663CDD23190A9"]
@@ -119,7 +116,7 @@
 		}
 		{
 			title: "Recycling and Reusing"
-			x: -6.5d
+			x: -6.0d
 			y: -3.5d
 			shape: "rsquare"
 			subtitle: "Repurposed"
@@ -182,13 +179,13 @@
 						Count: 1b
 						tag: {
 							inventorySlots: 27
-							upgradeSlots: 2
 							contentsUuid: [I;
 								-1981972490
 								2142717551
 								-1342277617
 								-773253991
 							]
+							upgradeSlots: 2
 						}
 					}
 				}
@@ -248,11 +245,9 @@
 			description: [
 				"&5Vault Tools start with only the type of tool they are. So Pickaxes start with +Picking, Axes with +Axing, etc."
 				""
-				"&5To add other tool types to a Vault Tool, you'll need to craft Jewels with the Jewel Crafting Table."
+				"&5To add other tool types to a Vault Tool, you'll need to craft Jewels with the Tool Station."
 				""
 				"&5Inside the Vault, usually in Gilded Chests, you can find Jewel Pouches.  These contain a random Jewel with special modifiers on it (We'll go over that next). You can take the Jewels you don't want and put them in a Vault Recycler for a chance at a Gemstone."
-				""
-				"&5Using this Jewel Crafting Table and the gemstones you get from Recycling unused Jewels, you can craft and add more Tool types and special abilities to your Vault Tools."
 			]
 			hide_dependency_lines: true
 			dependencies: [
@@ -262,9 +257,9 @@
 			hide: true
 			id: "5F19CA4A2A21E708"
 			tasks: [{
-				id: "0ECCE31A31699702"
+				id: "357AD7A56159270C"
 				type: "item"
-				item: "the_vault:jewel_crafting_table"
+				item: "the_vault:tool_station"
 			}]
 			rewards: [
 				{
@@ -504,8 +499,8 @@
 			rewards: [{
 				id: "6FDD65410164D376"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -661,8 +656,6 @@
 				""
 				"&5You find them in Gilded Chests usually, and holding and Right Clicking them will give you a random Jewel with an ability on it."
 				""
-				"&5Sometimes the Jewels have more than one ability on them, but all of the Jewels from Pouches will be Size 10, while Jewels from the Jewel Crafting Table can be 5 to 20, depending on what it adds."
-				""
 				"&5If you look at your Vault Tools, they have a Capacity. You put Jewels on with this Jewel Applicator by putting the Tool and all the Jewels in."
 				""
 				"&5You can see the final stats of the tool before applying all the Jewels in the table."
@@ -675,9 +668,9 @@
 			hide: true
 			id: "5252A91CF03F9FFB"
 			tasks: [{
-				id: "3986068B1C8453DE"
+				id: "7C9233236C70AAAE"
 				type: "item"
-				item: "the_vault:vault_jewel_application_station"
+				item: "the_vault:tool_station"
 			}]
 			rewards: [
 				{
@@ -881,8 +874,8 @@
 							]
 							clientCache: {
 								rollType: [B; ]
-								state: 0
 								"presentthe_vault:weapon_type": 0b
+								state: 0
 							}
 						}
 					}
@@ -903,8 +896,8 @@
 							]
 							clientCache: {
 								rollType: [B; ]
-								state: 0
 								"presentthe_vault:weapon_type": 0b
+								state: 0
 							}
 						}
 					}
@@ -925,8 +918,8 @@
 							]
 							clientCache: {
 								rollType: [B; ]
-								state: 0
 								"presentthe_vault:weapon_type": 0b
+								state: 0
 							}
 						}
 					}
@@ -947,8 +940,8 @@
 							]
 							clientCache: {
 								rollType: [B; ]
-								state: 0
 								"presentthe_vault:weapon_type": 0b
+								state: 0
 							}
 						}
 					}
@@ -963,30 +956,19 @@
 			shape: "rsquare"
 			subtitle: "Extra Effort, Extra Loot"
 			description: [
-				"&5See those Bounty Pearls you've been finding in Wooden Chests? They're quite useful for creating and using the Bounty Table."
+				"&5The Bounty Table is a place to obtain \"bounties\" that will task you to complete a certain task in vault(s). You can earn various rewards this way! Your rewards will improve as you complete bounties and progress in level."
 				""
-				"&5The Bounty Table is a pretty good way to get some extra resources and gear. It'll ask you to either do something, or submit something to the table for the reward."
-				""
-				"&5Doing things like killing certain types of monsters in Vaults, or looting an amount of a specific item."
-				""
-				"&5Though it only counts if the item is from an 'unlooted' chest, mind you. No gaming the system with a loophole."
-				""
-				"&5Submitting things is easy too. Just hold the item in your hand and Right Click the Bounty Table."
-				""
-				"&5Oh, and the Table has a slot to store all your Bounty Pearls. You use these to 'reroll' a bounty you don't want by selecting it, the hitting the circular arrow."
 			]
 			hide_dependency_lines: true
 			dependencies: ["5E574242513BE343"]
 			hide: true
 			hide_text_until_complete: false
 			id: "1A438987A9D3D7AD"
-			tasks: [
-				{
-					id: "034F61DB02AC6A7D"
-					type: "item"
-					item: "the_vault:bounty_block"
-				}
-			]
+			tasks: [{
+				id: "034F61DB02AC6A7D"
+				type: "item"
+				item: "the_vault:bounty_block"
+			}]
 			rewards: [{
 				id: "19CE366F2C32E6AF"
 				type: "item"
@@ -1053,7 +1035,7 @@
 				id: "0DAAC7F1E4B785C5"
 				type: "item"
 				item: "the_vault:mod_box"
-				count: 3
+				count: 12
 			}]
 		}
 		{
@@ -1146,14 +1128,14 @@
 				{
 					id: "6A7B3EFAD9CA3060"
 					type: "item"
-					item: "the_vault:vault_alloy"
+					item: "the_vault:vault_scrap"
 					count: 9
 				}
 				{
 					id: "40C3F3BF528E4091"
 					type: "item"
 					item: "the_vault:vault_gold"
-					count: 3
+					count: 12
 				}
 			]
 		}
@@ -1229,27 +1211,6 @@
 			tasks: [{
 				id: "4A4FC759292A8025"
 				type: "checkmark"
-			}]
-		}
-		{
-			title: "Box of Mystery"
-			x: -2.0d
-			y: 1.0d
-			shape: "rsquare"
-			subtitle: "What Do You Hold?"
-			description: [
-				"&5A semi uncommon bit of loot to find is the Mystery Box."
-				""
-				"&5These can contain a few useful resources. "
-			]
-			hide_dependency_lines: true
-			dependencies: ["69C663CDD23190A9"]
-			hide: false
-			id: "589513669CDDE01C"
-			tasks: [{
-				id: "1527D2FB9D7D99D5"
-				type: "item"
-				item: "the_vault:mystery_box"
 			}]
 		}
 		{
@@ -1427,8 +1388,8 @@
 			rewards: [{
 				id: "29EDFEFA6A4118D8"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -1459,8 +1420,8 @@
 			rewards: [{
 				id: "7B046FA866BE481B"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -1513,8 +1474,8 @@
 			rewards: [{
 				id: "06313319F4380D91"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -1567,8 +1528,8 @@
 			rewards: [{
 				id: "1C7061F8827345B2"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -1621,8 +1582,8 @@
 			rewards: [{
 				id: "373E2FF600280879"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -1675,8 +1636,8 @@
 			rewards: [{
 				id: "38D25AC30DFBAAC0"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -1729,8 +1690,8 @@
 			rewards: [{
 				id: "7562FAA7418032EB"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -1785,8 +1746,8 @@
 			rewards: [{
 				id: "334E6A01BCB2DEEE"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -1839,8 +1800,8 @@
 			rewards: [{
 				id: "6620F48EBD2A4936"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -1895,8 +1856,8 @@
 			rewards: [{
 				id: "321DAD408B334C66"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -1949,8 +1910,8 @@
 			rewards: [{
 				id: "163B6BAD24C9676B"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -2003,8 +1964,8 @@
 			rewards: [{
 				id: "21DF3F7B99DD663C"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -2059,8 +2020,8 @@
 			rewards: [{
 				id: "2A941B939C07EF4D"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -2115,8 +2076,8 @@
 			rewards: [{
 				id: "435DD31EEBABB23A"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -2253,34 +2214,6 @@
 				type: "item"
 				item: "the_vault:mystery_box"
 				count: 2
-			}]
-		}
-		{
-			title: "Adapt Or Perish"
-			x: -5.5d
-			y: -3.5d
-			shape: "rsquare"
-			subtitle: "A Worthy Sacrifice"
-			description: [
-				"&5The Adaptive Focus is a rare Focus you can only obtain by recycling Omega rarity gear. There's a 1 in 4 chance of getting an Adaptive Focus when you scrap one, but can be very powerful."
-				""
-				"&5When you apply an Adaptive Focus to a piece of gear in the Artisan Station, it will upgrade the tier of EVERY modifier on it."
-				""
-				"&5The downside is twofold, though : It is very expensive to apply, and it will consume a Repair Slot on the piece of gear."
-			]
-			hide_dependency_lines: true
-			dependencies: ["5E574242513BE343"]
-			hide: true
-			id: "66FBB145605DD232"
-			tasks: [{
-				id: "155AF24522E6CF48"
-				type: "item"
-				item: "the_vault:adaptive_focus"
-			}]
-			rewards: [{
-				id: "5C41B8163B826451"
-				type: "item"
-				item: "the_vault:adaptive_focus"
 			}]
 		}
 		{
@@ -2731,6 +2664,7 @@
 			subtitle: "A mage's tool"
 			description: ["&5Vault Scepters are one of a variety of weapon types you can use. All weapons gain a broader range of Suffixes and Prefixes as you level up.\\n\\nVault Scepters are a pretty unique gear piece that is great for the aspiring Mage, it offers Ability Power enhanced melee strikes, a chargeable Beam attack, or can Invoke one of the variety of Vault Hunters abilities after charging it. "]
 			dependencies: ["5E574242513BE343"]
+			hide: true
 			id: "7D8AF01A1AD89FC6"
 			tasks: [{
 				id: "06FFFF757CAD63CD"
@@ -2748,8 +2682,8 @@
 						]
 						clientCache: {
 							rollType: [B; ]
-							state: 0
 							"presentthe_vault:weapon_type": 0b
+							state: 0
 						}
 					}
 				}
@@ -2757,8 +2691,8 @@
 			rewards: [{
 				id: "0E10523FFEB5216E"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 		{
@@ -2786,8 +2720,8 @@
 						]
 						clientCache: {
 							rollType: [B; ]
-							state: 0
 							"presentthe_vault:weapon_type": 0b
+							state: 0
 						}
 					}
 				}
@@ -2795,8 +2729,8 @@
 			rewards: [{
 				id: "03DE28D0D1F7BBBF"
 				type: "item"
-				item: "the_vault:vault_alloy"
-				count: 3
+				item: "the_vault:vault_scrap"
+				count: 12
 			}]
 		}
 	]
