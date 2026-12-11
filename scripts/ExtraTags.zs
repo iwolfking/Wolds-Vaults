@@ -153,6 +153,7 @@ Updated for Version 3.14.3 */
 <tag:items:the_vault:capstones>.add(<item:woldsvaults:capstone_prosperous>);
 <tag:items:the_vault:capstones>.add(<item:woldsvaults:capstone_all_seeing_eye>);
 <tag:items:the_vault:capstones>.add(<item:woldsvaults:capstone_frenzy>);
+<tag:items:the_vault:capstones>.add(<item:woldsvaults:capstone_enchanted>);
 <tag:items:the_vault:capstones>.add(<item:the_vault:eye_of_avarice>);
 <tag:items:the_vault:capstones>.add(<item:the_vault:phoenix_feather>);
 
