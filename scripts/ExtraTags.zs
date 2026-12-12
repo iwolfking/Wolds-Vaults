@@ -153,6 +153,7 @@ Updated for Version 3.14.3 */
 <tag:items:the_vault:capstones>.add(<item:woldsvaults:capstone_prosperous>);
 <tag:items:the_vault:capstones>.add(<item:woldsvaults:capstone_all_seeing_eye>);
 <tag:items:the_vault:capstones>.add(<item:woldsvaults:capstone_frenzy>);
+<tag:items:the_vault:capstones>.add(<item:woldsvaults:capstone_enchanted>);
 <tag:items:the_vault:capstones>.add(<item:the_vault:eye_of_avarice>);
 <tag:items:the_vault:capstones>.add(<item:the_vault:phoenix_feather>);
 
@@ -250,6 +251,9 @@ Updated for Version 3.14.3 */
 <tag:items:the_vault:ornate_chest_loot>.add(<item:the_vault:shield>);
 <tag:items:the_vault:ornate_chest_loot>.add(<item:the_vault:trident>);
 <tag:items:the_vault:ornate_chest_loot>.add(<item:the_vault:battlestaff>);
+<tag:items:the_vault:ornate_chest_loot>.add(<item:the_vault:scepter>);
+<tag:items:the_vault:ornate_chest_loot>.add(<item:the_vault:rod>);
+<tag:items:the_vault:ornate_chest_loot>.add(<item:the_vault:dagger>);
 <tag:items:the_vault:ornate_chest_loot>.add(<item:the_vault:vault_alloy>);
 <tag:items:the_vault:ornate_chest_loot>.add(<item:the_vault:wand>);
 <tag:items:the_vault:ornate_chest_loot>.add(<item:the_vault:focus>);
@@ -461,7 +465,6 @@ Updated for Version 3.14.3 */
 <tag:items:the_vault:treasure_sand_treasure>.add(<item:the_vault:vault_diamond>);
 
 // Treasure Sand (Digsite)
-<tag:items:the_vault:treasure_sand_digsite>.add(<item:the_vault:bounty_pearl>);
 <tag:items:the_vault:treasure_sand_digsite>.add(<item:the_vault:vault_catalyst_fragment>);
 <tag:items:the_vault:treasure_sand_digsite>.add(<item:the_vault:chromatic_iron_ingot>);
 <tag:items:the_vault:treasure_sand_digsite>.add(<item:the_vault:dreamstone>);
