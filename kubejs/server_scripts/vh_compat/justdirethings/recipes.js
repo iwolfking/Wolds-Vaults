@@ -1,4 +1,5 @@
 onEvent("recipes", event => {
+    event.remove({id: 'justdirethings:paradoxmachine'})
 
     event.shaped(Item.of('justdirethings:gooblock_tier1'),
         [
