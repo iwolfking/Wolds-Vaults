@@ -1,0 +1,1119 @@
+{
+  "horde": {
+    "rosterBase": 20,
+    "rosterPerWave": 5,
+    "rosterSharePerExtraPlayer": 0.6,
+    "spawnsPerSecond": 1.5,
+    "spawnsPerSecondPerWave": 0.12,
+    "spawnsPerSecondCap": 3.5,
+    "aliveCap": 18,
+    "aliveCapPerExtraPlayer": 4,
+    "openGates": 4,
+    "maxOpenGates": 8,
+    "gateSafeRadius": 10.0,
+    "gateShiftSeconds": 12,
+    "gateShiftWhenPlayerWithin": 8.0,
+    "gateGlowSeconds": 2.0,
+    "riseSeconds": 1.0,
+    "mobPowerPercentPerWave": 5,
+    "stuckSeconds": 15,
+    "cardsPerPick": 3
+  },
+  "curtain": {
+    "radius": 45.0,
+    "heightAboveFloor": 16.0,
+    "heightSeconds": 2.0,
+    "damagePercentOfMaxHealthPerSecond": 10.0,
+    "squeezedRadius": 28.0,
+    "squeezedSeconds": 30.0,
+    "crimsonFogEnd": 24.0,
+    "bottomRgb": 13114900,
+    "topRgb": 5900806,
+    "rimRgb": 16734780
+  },
+  "warlord": {
+    "firstWave": 8,
+    "everyWaves": 4,
+    "action": "add_vindicator",
+    "name": "The Warlord",
+    "healthMultiplier": 22.0,
+    "damageMultiplier": 3.0,
+    "sizeScale": 1.6,
+    "uniqueChancePercent": 25,
+    "uniqueChancePercentPerLaterWarlord": 10,
+    "bountySeconds": 60
+  },
+  "cashOutAfterWave": 8,
+  "baseRoster": [
+    {
+      "action": "add_vindicator",
+      "weight": 85
+    },
+    {
+      "action": "add_pillager",
+      "weight": 15
+    }
+  ],
+  "mobGroups": [
+    {
+      "action": "add_pillager",
+      "name": "Pillagers",
+      "count": 4,
+      "weight": 3
+    },
+    {
+      "action": "add_vindicator",
+      "name": "Vindicators",
+      "count": 6,
+      "weight": 6
+    },
+    {
+      "action": "add_ravager",
+      "name": "Ravager",
+      "count": 2,
+      "weight": 6
+    },
+    {
+      "action": "add_healer",
+      "name": "Healers",
+      "count": 2,
+      "weight": 6
+    },
+    {
+      "action": "add_evoker",
+      "name": "Evokers",
+      "count": 2,
+      "weight": 6
+    },
+    {
+      "action": "add_vex",
+      "name": "Vexes",
+      "count": 4,
+      "weight": 6
+    },
+    {
+      "action": "add_vindicator_champion",
+      "name": "Vindicator Champion",
+      "count": 1,
+      "weight": 3
+    },
+    {
+      "action": "add_vex_champion",
+      "name": "Vex Champion",
+      "count": 1,
+      "weight": 3
+    },
+    {
+      "action": "add_pillager_champion",
+      "name": "Pillager Champion",
+      "count": 1,
+      "weight": 3
+    },
+    {
+      "action": "add_ravager_champion",
+      "name": "Ravager Champion",
+      "count": 1,
+      "weight": 3
+    },
+    {
+      "action": "add_grenadier",
+      "name": "Grenadiers",
+      "count": 2,
+      "weight": 6
+    },
+    {
+      "action": "add_illusioner",
+      "name": "Illusioners",
+      "count": 2,
+      "weight": 5
+    }
+  ],
+  "boons": [
+    {
+      "key": "chest_tribute",
+      "name": "Chest Tribute",
+      "card": "",
+      "detail": "14-24 chests of one kind go into the Hoard (Wooden Chests come twice as many: 28-48)",
+      "icon": "the_vault:gui/modifiers/gilded_chests",
+      "color": "#FFE7A0",
+      "weight": 100,
+      "fromWave": 1,
+      "oncePerRaid": false,
+      "value": 2.0,
+      "countMin": 14,
+      "countMax": 24,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "coin_tribute",
+      "name": "Coin Tribute",
+      "card": "",
+      "detail": "18-30 Coin Piles go into the Hoard",
+      "icon": "the_vault:gui/modifiers/wealthy",
+      "color": "#FFE7A0",
+      "weight": 100,
+      "fromWave": 1,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 18,
+      "countMax": 30,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "jewel_pouches",
+      "name": "Jewel Pouches",
+      "card": "",
+      "detail": "3 Jewel Pouches go into the Hoard",
+      "icon": "the_vault:gui/modifiers/gemstone_frenzy",
+      "color": "#FFE7A0",
+      "weight": 60,
+      "fromWave": 1,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 3,
+      "countMax": 3,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "legendary_loot",
+      "name": "Legendary Loot",
+      "card": "",
+      "detail": "A Legendary gear piece goes into the Hoard",
+      "icon": "the_vault:gui/modifiers/legendary_modifier",
+      "color": "#FFB400",
+      "weight": 30,
+      "fromWave": 4,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "raid_relic",
+      "name": "Raid Relic",
+      "card": "",
+      "detail": "One of the nine raid uniques goes into the Hoard",
+      "icon": "the_vault:gui/modifiers/raid",
+      "color": "#ED7B24",
+      "weight": 12,
+      "fromWave": 6,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "raid_rock",
+      "name": "Raid Vault Rock",
+      "card": "",
+      "detail": "Another raid: a Raid Vault Rock goes into the Hoard",
+      "icon": "the_vault:gui/modifiers/raid",
+      "color": "#FF381D",
+      "weight": 50,
+      "fromWave": 5,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "booster_pack",
+      "name": "Booster Pack",
+      "card": "",
+      "detail": "A booster pack goes into the Hoard",
+      "icon": "the_vault:gui/modifiers/item_quant_2",
+      "color": "#FFE7A0",
+      "weight": 25,
+      "fromWave": 3,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "focus",
+      "name": "Focus",
+      "card": "",
+      "detail": "A Pyretic, Cryonic or Empowered Chaotic Focus goes into the Hoard",
+      "icon": "the_vault:gui/modifiers/item_rarity_2",
+      "color": "#FFB400",
+      "weight": 25,
+      "fromWave": 3,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "catalyst_crate",
+      "name": "Catalyst Crate",
+      "card": "",
+      "detail": "A crate with 4-9 catalysts goes into the Hoard. From wave 6 it also holds a rare catalyst",
+      "icon": "the_vault:gui/modifiers/more_catalyst",
+      "color": "#B276E8",
+      "weight": 40,
+      "fromWave": 2,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 6,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "war_chest",
+      "name": "Glory",
+      "card": "+20% All Loot",
+      "detail": "Everything in the Hoard pays 20% more at Cash Out",
+      "icon": "the_vault:gui/modifiers/hoard",
+      "color": "#FFD34E",
+      "weight": 40,
+      "fromWave": 2,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 20,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "floodgates",
+      "name": "Floodgates",
+      "card": "Gates spawn 25% faster",
+      "detail": "Mobs pour out 25% faster for the rest of the raid. Shorter waves, more pressure",
+      "icon": "the_vault:gui/modifiers/rush",
+      "color": "#9FD0FF",
+      "weight": 40,
+      "fromWave": 2,
+      "oncePerRaid": false,
+      "value": 0.25,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "scouts_report",
+      "name": "Scout's Report",
+      "card": "Next pick: 4 pacts",
+      "detail": "A fourth pact rises at the next pick",
+      "icon": "the_vault:gui/modifiers/door_hunter",
+      "color": "#9FD0FF",
+      "weight": 30,
+      "fromWave": 2,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "second_opinion",
+      "name": "Second Opinion",
+      "card": "Re-deal once",
+      "detail": "Sneak and click a pact to re-deal all of them, once",
+      "icon": "the_vault:gui/modifiers/shuffle",
+      "color": "#9FD0FF",
+      "weight": 30,
+      "fromWave": 2,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "phoenix",
+      "name": "Phoenix",
+      "card": "Cheat death once",
+      "detail": "If you die you revive, and the Phoenix is used up",
+      "icon": "the_vault:gui/modifiers/phoenix",
+      "color": "#FF8900",
+      "weight": 20,
+      "fromWave": 4,
+      "oncePerRaid": true,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "the_vault:phoenix",
+      "display": "count",
+      "explain": true
+},
+    {
+      "key": "refresh",
+      "name": "Refresh",
+      "card": "Heal up between waves",
+      "detail": "Every cleared wave heals the party to full, fills mana and readies every cooldown",
+      "icon": "the_vault:gui/modifiers/ultimate_regeneration",
+      "color": "#7BE36B",
+      "weight": 30,
+      "fromWave": 2,
+      "oncePerRaid": true,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "war_horn",
+      "name": "War Horn",
+      "card": "+25% damage at wave start",
+      "detail": "Every wave starts with a horn: the party deals 25% more damage for 15 s",
+      "icon": "the_vault:gui/modifiers/stronk",
+      "color": "#FF6B6B",
+      "weight": 30,
+      "fromWave": 2,
+      "oncePerRaid": false,
+      "value": 0.25,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 15,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "glowing",
+      "name": "Glowing",
+      "card": "Raid mobs glow",
+      "detail": "Every raid mob glows, so you see the horde through walls",
+      "icon": "the_vault:gui/modifiers/kill_hunter",
+      "color": "#F2E6A0",
+      "weight": 40,
+      "fromWave": 2,
+      "oncePerRaid": true,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+},
+    {
+      "key": "blast_wave",
+      "name": "Blast Wave",
+      "card": "You blast the horde around you",
+      "detail": "During waves you blast every mob within 5 blocks every 8 s for 400% of your attack damage",
+      "icon": "the_vault:gui/modifiers/kill_nuke",
+      "color": "#FF8A1F",
+      "weight": 5,
+      "fromWave": 6,
+      "oncePerRaid": false,
+      "value": 4.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 8,
+      "radius": 5.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "double_everything",
+      "name": "Double Rewards & Modifiers",
+      "card": "Doubles everything so far",
+      "detail": "Doubles the Hoard, every bane and every mob group picked so far",
+      "icon": "the_vault:gui/modifiers/item_quant_4",
+      "color": "#FF78DD",
+      "weight": 5,
+      "fromWave": 10,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "etching",
+      "name": "Etching",
+      "card": "",
+      "detail": "An etching of the raid's Greed Tier goes into the Hoard",
+      "icon": "the_vault:gui/modifiers/greedy",
+      "color": "#C98BFF",
+      "weight": 25,
+      "fromWave": 3,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+    },
+    {
+      "key": "greed_crate",
+      "name": "Greed Crate",
+      "card": "",
+      "detail": "A Greed Crate of the raid's Greed Tier goes into the Hoard",
+      "icon": "the_vault:gui/modifiers/greed",
+      "color": "#F2C94C",
+      "weight": 8,
+      "fromWave": 6,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+    }
+  ],
+  "banes": [
+    {
+      "key": "brutes",
+      "name": "Brutes",
+      "card": "+25% mob health",
+      "detail": "Mobs have 25% more health",
+      "icon": "the_vault:gui/modifiers/chunky",
+      "color": "#FF5544",
+      "weight": 100,
+      "fromWave": 1,
+      "oncePerRaid": false,
+      "value": 0.25,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "effect",
+      "explain": false
+},
+    {
+      "key": "bloodthirsty",
+      "name": "Bloodthirsty",
+      "card": "+25% mob damage",
+      "detail": "Mobs deal 25% more damage",
+      "icon": "the_vault:gui/modifiers/furious_mobs",
+      "color": "#FF5544",
+      "weight": 100,
+      "fromWave": 1,
+      "oncePerRaid": false,
+      "value": 0.25,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "effect",
+      "explain": false
+},
+    {
+      "key": "quickened",
+      "name": "Quickened",
+      "card": "+5% mob speed",
+      "detail": "Mobs move 5% faster",
+      "icon": "the_vault:gui/modifiers/rapid_mobs",
+      "color": "#FF5544",
+      "weight": 100,
+      "fromWave": 1,
+      "oncePerRaid": false,
+      "value": 0.05,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "effect",
+      "explain": false
+},
+    {
+      "key": "frantic",
+      "name": "Frantic",
+      "card": "+25% mob attack speed",
+      "detail": "Mobs attack 25% faster and archers fire sooner after reloading",
+      "icon": "the_vault:gui/modifiers/frenzy",
+      "color": "#FF5544",
+      "weight": 60,
+      "fromWave": 2,
+      "oncePerRaid": false,
+      "value": 0.25,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "effect",
+      "explain": false
+},
+    {
+      "key": "restless",
+      "name": "Restless",
+      "card": "The dead get back up",
+      "detail": "Killed mobs have a 25% chance to rise again where they fell. A riser joins the wave",
+      "icon": "the_vault:gui/modifiers/chaos_restless",
+      "color": "#FF5544",
+      "weight": 50,
+      "fromWave": 5,
+      "oncePerRaid": false,
+      "value": 0.25,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "lethal",
+      "name": "Lethal",
+      "card": "Mobs always crit",
+      "detail": "Every mob hit is a critical hit",
+      "icon": "the_vault:gui/modifiers/destructive",
+      "color": "#FF5544",
+      "weight": 40,
+      "fromWave": 5,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "the_vault:crit_mobs",
+      "display": "effect",
+      "explain": false
+},
+    {
+      "key": "grievous",
+      "name": "Grievous Wounds",
+      "card": "You heal 20% less",
+      "detail": "You heal 20% less",
+      "icon": "the_vault:gui/modifiers/antiheal2",
+      "color": "#FF5544",
+      "weight": 50,
+      "fromWave": 2,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "the_vault:grievous_wounds",
+      "display": "effect",
+      "explain": false
+},
+    {
+      "key": "champion",
+      "name": "Champion",
+      "card": "+1 Champion every wave",
+      "detail": "A Champion with a random aura joins every wave",
+      "icon": "the_vault:gui/modifiers/champion_increase",
+      "color": "#FF5544",
+      "weight": 50,
+      "fromWave": 4,
+      "oncePerRaid": false,
+      "value": 1.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "effect",
+      "explain": true
+},
+    {
+      "key": "breach",
+      "name": "Breach",
+      "card": "+1 open gate",
+      "detail": "One more gate opens every wave: mobs from more sides",
+      "icon": "the_vault:gui/modifiers/crowded",
+      "color": "#FF5544",
+      "weight": 60,
+      "fromWave": 3,
+      "oncePerRaid": false,
+      "value": 1.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "skyfall",
+      "name": "Skyfall",
+      "card": "Fire falls from the sky",
+      "detail": "During waves, burning rocks fall on red circles that warn you 1.5 s ahead: 15% of your max health",
+      "icon": "the_vault:gui/modifiers/volcanic",
+      "color": "#FF5544",
+      "weight": 50,
+      "fromWave": 5,
+      "oncePerRaid": false,
+      "value": 15.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 3,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "squeezed",
+      "name": "Squeezed",
+      "card": "The curtain closes in",
+      "detail": "During each wave the curtain slides in from 45 to 28 blocks. It opens again when the wave is cleared",
+      "icon": "the_vault:gui/modifiers/trapped",
+      "color": "#FF5544",
+      "weight": 40,
+      "fromWave": 9,
+      "oncePerRaid": true,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "bloodrage",
+      "name": "Bloodrage",
+      "card": "Old mobs enrage",
+      "detail": "A mob alive for 15 s turns red: 50% more damage and speed",
+      "icon": "the_vault:gui/modifiers/furious",
+      "color": "#FF5544",
+      "weight": 50,
+      "fromWave": 5,
+      "oncePerRaid": false,
+      "value": 0.5,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 15,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "martyrs",
+      "name": "Martyrs",
+      "card": "The dead burst",
+      "detail": "1 s after dying a mob bursts on a red circle: 25% of your max health within 4 blocks",
+      "icon": "the_vault:gui/modifiers/curse_explosive",
+      "color": "#FF5544",
+      "weight": 40,
+      "fromWave": 6,
+      "oncePerRaid": false,
+      "value": 25.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 4.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "splitters",
+      "name": "Splitters",
+      "card": "Some mobs split",
+      "detail": "20% of mobs split into two small copies when they die. Each split adds two to the wave",
+      "icon": "the_vault:gui/modifiers/daycare",
+      "color": "#FF5544",
+      "weight": 30,
+      "fromWave": 9,
+      "oncePerRaid": false,
+      "value": 0.2,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "crimson_fog",
+      "name": "Crimson Fog",
+      "card": "The red fog thickens",
+      "detail": "The fog closes in to 24 blocks for the rest of the raid",
+      "icon": "the_vault:gui/modifiers/haunted",
+      "color": "#FF5544",
+      "weight": 30,
+      "fromWave": 9,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+},
+    {
+      "key": "gate_surge",
+      "name": "Gate Surge",
+      "card": "Gates spit in bursts",
+      "detail": "Gates spawn mobs in bursts of 3 (same total): bigger clumps, more danger",
+      "icon": "the_vault:gui/modifiers/mob_increase",
+      "color": "#FF5544",
+      "weight": 40,
+      "fromWave": 3,
+      "oncePerRaid": false,
+      "value": 3.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": true
+}
+  ],
+  "rewards": {
+    "jewelPouch": {
+      "name": "Jewel Pouches",
+      "item": {
+        "item": "the_vault:jewel_pouch",
+        "amount": 1
+      }
+    },
+    "raidRock": {
+      "name": "Raid Vault Rock",
+      "item": {
+        "item": "the_vault:crystal_seal_raid",
+        "amount": 1
+      }
+    },
+    "legendaryGear": [
+      {
+        "name": "Helmet",
+        "item": {
+          "item": "the_vault:helmet",
+          "nbt": "{\"the_vault:is_legendary\":\"true\",\"the_vault:gear_roll_type_pool\":\"gear_treasure\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Chestplate",
+        "item": {
+          "item": "the_vault:chestplate",
+          "nbt": "{\"the_vault:is_legendary\":\"true\",\"the_vault:gear_roll_type_pool\":\"gear_treasure\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Leggings",
+        "item": {
+          "item": "the_vault:leggings",
+          "nbt": "{\"the_vault:is_legendary\":\"true\",\"the_vault:gear_roll_type_pool\":\"gear_treasure\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Boots",
+        "item": {
+          "item": "the_vault:boots",
+          "nbt": "{\"the_vault:is_legendary\":\"true\",\"the_vault:gear_roll_type_pool\":\"gear_treasure\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Sword",
+        "item": {
+          "item": "the_vault:sword",
+          "nbt": "{\"the_vault:is_legendary\":\"true\",\"the_vault:gear_roll_type_pool\":\"gear_treasure\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Axe",
+        "item": {
+          "item": "the_vault:axe",
+          "nbt": "{\"the_vault:is_legendary\":\"true\",\"the_vault:gear_roll_type_pool\":\"gear_treasure\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Shield",
+        "item": {
+          "item": "the_vault:shield",
+          "nbt": "{\"the_vault:is_legendary\":\"true\",\"the_vault:gear_roll_type_pool\":\"gear_treasure\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Wand",
+        "item": {
+          "item": "the_vault:wand",
+          "nbt": "{\"the_vault:is_legendary\":\"true\",\"the_vault:gear_roll_type_pool\":\"gear_treasure\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Focus",
+        "item": {
+          "item": "the_vault:focus",
+          "nbt": "{\"the_vault:is_legendary\":\"true\",\"the_vault:gear_roll_type_pool\":\"gear_treasure\"}",
+          "amount": 1
+        }
+      }
+    ],
+    "raidUniques": [
+      {
+        "name": "The Castle Chestplate",
+        "item": {
+          "item": "the_vault:chestplate",
+          "nbt": "{\"the_vault:gear_unique_pool\":\"the_vault:castle\",\"the_vault:gear_roll_type\":\"Unique\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Helmet of the Warbound",
+        "item": {
+          "item": "the_vault:helmet",
+          "nbt": "{\"the_vault:gear_unique_pool\":\"the_vault:warbound_helmet\",\"the_vault:gear_roll_type\":\"Unique\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Inferno Reach",
+        "item": {
+          "item": "the_vault:wand",
+          "nbt": "{\"the_vault:gear_unique_pool\":\"the_vault:inferno_reach\",\"the_vault:gear_roll_type\":\"Unique\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Frozen Orb",
+        "item": {
+          "item": "the_vault:focus",
+          "nbt": "{\"the_vault:gear_unique_pool\":\"the_vault:frozen_orb\",\"the_vault:gear_roll_type\":\"Unique\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "The Grim Shield",
+        "item": {
+          "item": "the_vault:shield",
+          "nbt": "{\"the_vault:gear_unique_pool\":\"the_vault:grim_shield\",\"the_vault:gear_roll_type\":\"Unique\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Starforge",
+        "item": {
+          "item": "the_vault:axe",
+          "nbt": "{\"the_vault:gear_unique_pool\":\"the_vault:starforge\",\"the_vault:gear_roll_type\":\"Unique\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Swarmwalkers",
+        "item": {
+          "item": "the_vault:leggings",
+          "nbt": "{\"the_vault:gear_unique_pool\":\"the_vault:swarmwalkers\",\"the_vault:gear_roll_type\":\"Unique\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Stormcrown",
+        "item": {
+          "item": "the_vault:helmet",
+          "nbt": "{\"the_vault:gear_unique_pool\":\"the_vault:stormcrown\",\"the_vault:gear_roll_type\":\"Unique\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Inflated Justice",
+        "item": {
+          "item": "the_vault:sword",
+          "nbt": "{\"the_vault:gear_unique_pool\":\"the_vault:inflated_justice\",\"the_vault:gear_roll_type\":\"Unique\"}",
+          "amount": 1
+        }
+      }
+    ],
+    "boosterPacks": [
+      {
+        "name": "Mega Mixed Booster Pack",
+        "item": {
+          "item": "the_vault:booster_pack",
+          "nbt": "{id:\"the_vault:mega_mix_pack\"}",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Foil Pack",
+        "item": {
+          "item": "the_vault:booster_pack",
+          "nbt": "{id:\"the_vault:shiny_pack\"}",
+          "amount": 1
+        }
+      }
+    ],
+    "foci": [
+      {
+        "name": "Pyretic Focus",
+        "item": {
+          "item": "the_vault:pyretic_focus",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Cryonic Focus",
+        "item": {
+          "item": "the_vault:cryonic_focus",
+          "amount": 1
+        }
+      },
+      {
+        "name": "Empowered Chaotic Focus",
+        "item": {
+          "item": "the_vault:empowered_chaotic_focus",
+          "amount": 1
+        }
+      }
+    ],
+    "catalystCrateKind": "catalyst",
+    "exitPortalFrame": "the_vault:polished_vault_stone"
+  }
+}

@@ -1,0 +1,1883 @@
+{
+  "default_set": "cave",
+  "sets": {
+    "beach": {
+      "groups": {
+        "horde": {
+          "weight": 47,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:drowned", "weight": 1}]},
+            {"level": 20, "entries": [{"family": "the_vault:drowned", "weight": 3}]},
+            {"level": 50, "entries": [{"family": "the_vault:drowned", "weight": 6}]},
+            {"level": 65, "entries": [{"family": "the_vault:drowned", "weight": 2}]},
+            {"level": 90, "entries": [{"family": "the_vault:drowned", "weight": 5}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 80,
+              "rolls": [{"weight": 1, "attempts": 7, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 9, "waves": 2, "pause": 30}]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 36,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:skeleton_pirate", "weight": 1}, {"entity": "the_vault:crab", "weight": 1}]},
+            {"level": 20, "entries": [{"family": "the_vault:skeleton_pirate", "weight": 3}, {"entity": "the_vault:crab", "weight": 3}]},
+            {"level": 65, "entries": [{"family": "the_vault:skeleton_pirate", "weight": 6}, {"entity": "the_vault:crab", "weight": 6}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 12,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:t3_drowned", "weight": 1}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 1, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 5,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "blood": {
+      "groups": {
+        "horde": {
+          "weight": 58,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:blood_horde", "weight": 1}]},
+            {"level": 20, "entries": [{"family": "the_vault:blood_horde", "weight": 5}]},
+            {"level": 65, "entries": [{"family": "the_vault:blood_horde", "weight": 7}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 2, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 2, "pause": 30}]
+            },
+            {"level": 40, "rolls": [{"weight": 1, "attempts": 4, "waves": 2, "pause": 30}]},
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 5, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 2, "pause": 30}]
+            },
+            {"level": 80, "rolls": [{"weight": 1, "attempts": 6, "waves": 2, "pause": 30}]},
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 6, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 7, "waves": 2, "pause": 30}]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 26,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:blood_skeleton", "weight": 1}]},
+            {"level": 20, "entries": [{"family": "the_vault:blood_skeleton", "weight": 3}]},
+            {"level": 65, "entries": [{"family": "the_vault:blood_skeleton", "weight": 7}]},
+            {"level": 100, "entries": [{"family": "the_vault:blood_skeleton", "weight": 5}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 2, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]
+            },
+            {"level": 20, "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]},
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 5, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 7,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:blood_tank", "weight": 10}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 9,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "cave": {
+      "groups": {
+        "horde": {
+          "weight": 50,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:miner_zombie", "weight": 1}]},
+            {"level": 20, "entries": [{"family": "the_vault:miner_zombie", "weight": 3}]},
+            {"level": 65, "entries": [{"family": "the_vault:miner_zombie", "weight": 9}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 11, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 13, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 15, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 33,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:cave_skeleton", "weight": 2}]},
+            {
+              "level": 20,
+              "entries": [{"family": "the_vault:cave_skeleton", "weight": 15}, {"entity": "the_vault:vault_wraith_white", "weight": 5}]
+            },
+            {
+              "level": 50,
+              "entries": [
+                {"family": "the_vault:cave_skeleton", "weight": 15},
+                {"entity": "the_vault:vault_wraith_white", "weight": 5},
+                {"entity": "the_vault:vault_wraith_yellow", "weight": 1}
+              ]
+            },
+            {
+              "level": 65,
+              "entries": [
+                {"family": "the_vault:cave_skeleton", "weight": 22},
+                {"entity": "the_vault:vault_wraith_white", "weight": 9},
+                {"entity": "the_vault:vault_wraith_yellow", "weight": 1}
+              ]
+            },
+            {
+              "level": 90,
+              "entries": [
+                {"family": "the_vault:cave_skeleton", "weight": 21},
+                {"entity": "the_vault:vault_wraith_white", "weight": 10},
+                {"entity": "the_vault:vault_wraith_yellow", "weight": 1}
+              ]
+            }
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 12,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:t3_zombie", "weight": 10}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 1, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 5,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "desert": {
+      "groups": {
+        "horde": {
+          "weight": 52,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:husk", "weight": 1}]},
+            {"level": 20, "entries": [{"family": "the_vault:husk", "weight": 4}]},
+            {"level": 50, "entries": [{"family": "the_vault:husk", "weight": 6}]},
+            {"level": 65, "entries": [{"family": "the_vault:husk", "weight": 2}]},
+            {"level": 90, "entries": [{"family": "the_vault:husk", "weight": 5}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 80,
+              "rolls": [{"weight": 1, "attempts": 7, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 9, "waves": 2, "pause": 30}]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 33,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:creeper", "weight": 1}, {"family": "the_vault:skeleton", "weight": 4}]},
+            {"level": 20, "entries": [{"family": "the_vault:creeper", "weight": 3}, {"family": "the_vault:skeleton", "weight": 14}]},
+            {"level": 50, "entries": [{"family": "the_vault:creeper", "weight": 4}, {"family": "the_vault:skeleton", "weight": 16}]},
+            {"level": 65, "entries": [{"family": "the_vault:creeper", "weight": 5}, {"family": "the_vault:skeleton", "weight": 10}]},
+            {"level": 90, "entries": [{"family": "the_vault:creeper", "weight": 6}, {"family": "the_vault:skeleton", "weight": 8}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 6,
+          "mobs": [
+            {"level": 0, "entries": [{"entity": "the_vault:t3_husk", "weight": 11}]},
+            {"level": 20, "entries": [{"family": "the_vault:mummy", "weight": 1}, {"entity": "the_vault:t3_husk", "weight": 11}]}
+          ],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 9,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "easter": {
+      "groups": {
+        "horde": {
+          "weight": 55,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:vault_yellow_gummy_soldier", "weight": 1}]}],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 6, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 8, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 7, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 8, "waves": 2, "pause": 30}]
+            },
+            {
+              "level": 80,
+              "rolls": [{"weight": 1, "attempts": 8, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 9, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 30,
+          "mobs": [
+            {
+              "level": 0,
+              "entries": [
+                {"entity": "minecraft:rabbit{RabbitType:99}", "weight": 5},
+                {"entity": "the_vault:vault_blue_gummy_soldier", "weight": 49},
+                {"entity": "the_vault:vault_green_gummy_soldier", "weight": 50}
+              ]
+            }
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 5, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 7, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 10,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:vault_red_gummy_soldier", "weight": 1}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 5,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "festive": {
+      "groups": {
+        "horde": {
+          "weight": 55,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:grinch", "weight": 1}]}],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 6, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 8, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 7, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 8, "waves": 2, "pause": 30}]
+            },
+            {
+              "level": 80,
+              "rolls": [{"weight": 1, "attempts": 8, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 9, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 23,
+          "mobs": [
+            {
+              "level": 0,
+              "entries": [
+                {"entity": "auxiliaryblocks:gingerbread_man", "weight": 8},
+                {"entity": "auxiliaryblocks:gingerbread_man_small", "weight": 1},
+                {"entity": "auxiliaryblocks:snowdood", "weight": 2}
+              ]
+            }
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 5, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 7, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 15,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:yeti", "weight": 10}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 80,
+              "rolls": [{"weight": 1, "attempts": 2, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 2, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 8,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "gloom": {
+      "groups": {
+        "horde": {
+          "weight": 40,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:jack", "weight": 15}, {"entity": "the_vault:jack_poison", "weight": 1}]}],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 5, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 8, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 6, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 6, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 8, "waves": 2, "pause": 30}]
+            },
+            {
+              "level": 80,
+              "rolls": [{"weight": 1, "attempts": 7, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 9, "waves": 2, "pause": 30}]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 6, "waves": 3, "pause": 30}, {"weight": 1, "attempts": 9, "waves": 2, "pause": 30}]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 20,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:grimwick", "weight": 1}, {"entity": "the_vault:jack_o_web", "weight": 15}]}],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 2, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]
+            },
+            {"level": 20, "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]},
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 5, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 8,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:craftenstein", "weight": 1}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 3,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "ice": {
+      "groups": {
+        "horde": {
+          "weight": 59,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:winterwalker", "weight": 1}]},
+            {"level": 20, "entries": [{"family": "the_vault:winterwalker", "weight": 3}]},
+            {"level": 65, "entries": [{"family": "the_vault:winterwalker", "weight": 5}]},
+            {"level": 90, "entries": [{"family": "the_vault:winterwalker", "weight": 10}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 80,
+              "rolls": [{"weight": 1, "attempts": 7, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 9, "waves": 2, "pause": 30}]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 28,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:stray", "weight": 6}, {"entity": "the_vault:winter_wolf", "weight": 6}]},
+            {"level": 20, "entries": [{"family": "the_vault:stray", "weight": 14}, {"entity": "the_vault:winter_wolf", "weight": 14}]},
+            {"level": 50, "entries": [{"family": "the_vault:stray", "weight": 13}, {"entity": "the_vault:winter_wolf", "weight": 13}]},
+            {"level": 65, "entries": [{"family": "the_vault:stray", "weight": 11}, {"entity": "the_vault:winter_wolf", "weight": 11}]},
+            {"level": 90, "entries": [{"family": "the_vault:stray", "weight": 9}, {"entity": "the_vault:winter_wolf", "weight": 9}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 2, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]
+            },
+            {"level": 20, "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]},
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 5, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 8,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:shiver", "weight": 1}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 5,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "lush_cave": {
+      "groups": {
+        "horde": {
+          "weight": 60,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:overgrown_zombie", "weight": 1}]},
+            {"level": 20, "entries": [{"family": "the_vault:overgrown_zombie", "weight": 3}]},
+            {"level": 65, "entries": [{"family": "the_vault:overgrown_zombie", "weight": 9}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 3, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}
+              ]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 7, "waves": 3, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 11, "waves": 2, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 8, "waves": 3, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 27,
+          "mobs": [
+            {"level": 0, "entries": [{"entity": "minecraft:slime", "weight": 1}, {"entity": "the_vault:vault_spider", "weight": 4}]},
+            {
+              "level": 20,
+              "entries": [
+                {"entity": "minecraft:slime", "weight": 4},
+                {"entity": "the_vault:swamp_zombie", "weight": 2},
+                {"entity": "the_vault:vault_spider", "weight": 6}
+              ]
+            }
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 2, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]
+            },
+            {"level": 20, "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]},
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 5, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 10,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:overgrown_tank", "weight": 1}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 3,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "mushroom": {
+      "groups": {
+        "horde": {
+          "weight": 64,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:mushroom", "weight": 1}]},
+            {"level": 20, "entries": [{"family": "the_vault:mushroom", "weight": 3}]},
+            {"level": 65, "entries": [{"family": "the_vault:mushroom", "weight": 9}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 3, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}
+              ]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 7, "waves": 3, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 11, "waves": 2, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 8, "waves": 3, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 19,
+          "mobs": [{"level": 0, "entries": [{"entity": "minecraft:slime", "weight": 1}, {"entity": "the_vault:levishroom", "weight": 4}]}],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 2, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]
+            },
+            {"level": 20, "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]},
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 60,
+              "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [{"weight": 1, "attempts": 5, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 12,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:deathcap", "weight": 1}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 1, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 5,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "nether": {
+      "groups": {
+        "horde": {
+          "weight": 55,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:piglin", "weight": 64}]},
+            {"level": 50, "entries": [{"family": "the_vault:piglin", "weight": 42}]},
+            {"level": 55, "entries": [{"family": "the_vault:piglin", "weight": 45}]},
+            {"level": 60, "entries": [{"family": "the_vault:piglin", "weight": 46}]},
+            {"level": 65, "entries": [{"family": "the_vault:piglin", "weight": 42}]},
+            {"level": 70, "entries": [{"family": "the_vault:piglin", "weight": 45}]},
+            {"level": 80, "entries": [{"family": "the_vault:piglin", "weight": 60}]},
+            {"level": 90, "entries": [{"family": "the_vault:piglin", "weight": 75}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 2, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 2, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 3, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 32,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:wither_skeleton", "weight": 4}]},
+            {
+              "level": 100,
+              "entries": [{"family": "the_vault:wither_skeleton", "weight": 4}, {"entity": "the_vault:t3_piglin", "weight": 1}]
+            }
+          ],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 40,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            },
+            {"level": 80, "rolls": [{"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]}
+          ]
+        },
+        "tank": {
+          "weight": 8,
+          "mobs": [{"level": 0, "entries": [{"entity": "minecraft:piglin_brute", "weight": 1}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 5,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "plastic": {
+      "groups": {
+        "horde": {
+          "weight": 39,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:plastic_horde", "weight": 1}]},
+            {"level": 20, "entries": [{"family": "the_vault:plastic_horde", "weight": 7}]},
+            {"level": 40, "entries": [{"family": "the_vault:plastic_horde", "weight": 8}]},
+            {"level": 60, "entries": [{"family": "the_vault:plastic_horde", "weight": 10}]},
+            {"level": 100, "entries": [{"family": "the_vault:plastic_horde", "weight": 7}]}
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 80,
+              "rolls": [{"weight": 1, "attempts": 7, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 9, "waves": 2, "pause": 30}]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 18,
+          "mobs": [
+            {
+              "level": 0,
+              "entries": [{"family": "the_vault:plastic_skeleton", "weight": 8}, {"entity": "the_vault:plastic_creeper", "weight": 2}]
+            }
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 18,
+          "mobs": [
+            {
+              "level": 0,
+              "entries": [{"entity": "the_vault:plastic_tank", "weight": 1}, {"entity": "the_vault:plastic_villager_tank", "weight": 1}]
+            }
+          ],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 1, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 25,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "sweet": {
+      "groups": {
+        "horde": {
+          "weight": 60,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:vault_yellow_gummy_soldier", "weight": 1}]}],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 5, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 14, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 14, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 3, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 16, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 29,
+          "mobs": [
+            {
+              "level": 0,
+              "entries": [
+                {"entity": "minecraft:rabbit{RabbitType:99}", "weight": 5},
+                {"entity": "the_vault:vault_blue_gummy_soldier", "weight": 49},
+                {"entity": "the_vault:vault_green_gummy_soldier", "weight": 50}
+              ]
+            }
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 8,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:vault_red_gummy_soldier", "weight": 1}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 3,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "void": {
+      "groups": {
+        "horde": {
+          "weight": 44,
+          "mobs": [
+            {
+              "level": 0,
+              "entries": [{"entity": "the_vault:deep_dark_skeleton", "weight": 25}, {"entity": "the_vault:deep_dark_zombie", "weight": 60}]
+            }
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 10, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 11, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 80,
+              "rolls": [
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 12, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 13, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 7, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 9, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 15, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "assassin": {
+          "weight": 31,
+          "mobs": [
+            {
+              "level": 0,
+              "entries": [{"entity": "the_vault:deep_dark_piglin", "weight": 31}, {"entity": "the_vault:deep_dark_silverfish", "weight": 9}]
+            }
+          ],
+          "spawning": [
+            {
+              "level": 0,
+              "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+            },
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 60,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 100,
+              "rolls": [
+                {"weight": 1, "attempts": 3, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 5, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 6, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "tank": {
+          "weight": 22,
+          "mobs": [{"level": 0, "entries": [{"entity": "the_vault:deep_dark_horror", "weight": 1}]}],
+          "spawning": [
+            {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 30}]},
+            {
+              "level": 20,
+              "rolls": [
+                {"weight": 1, "attempts": 1, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30}
+              ]
+            },
+            {
+              "level": 40,
+              "rolls": [
+                {"weight": 1, "attempts": 2, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 2, "waves": 2, "pause": 30},
+                {"weight": 1, "attempts": 3, "waves": 1, "pause": 30},
+                {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}
+              ]
+            }
+          ]
+        },
+        "dwellers": {
+          "weight": 3,
+          "mobs": [
+            {"level": 0, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]},
+            {"level": 20, "entries": [{"family": "the_vault:vault_fighter", "weight": 30}]},
+            {"level": 100, "entries": [{"family": "the_vault:vault_fighter", "weight": 15}]}
+          ]
+        }
+      }
+    },
+    "white": {
+      "groups": {
+        "standard": {
+          "weight": 1,
+          "mobs": [
+            {
+              "level": 0,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter", "weight": 20}
+              ]
+            },
+            {
+              "level": 20,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter", "weight": 19},
+                {"entity": "the_vault:vault_fighter_1", "weight": 1}
+              ]
+            },
+            {
+              "level": 25,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter", "weight": 15},
+                {"entity": "the_vault:vault_fighter_1", "weight": 5}
+              ]
+            },
+            {
+              "level": 30,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter", "weight": 10},
+                {"entity": "the_vault:vault_fighter_1", "weight": 10}
+              ]
+            },
+            {
+              "level": 40,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter", "weight": 2},
+                {"entity": "the_vault:vault_fighter_1", "weight": 18}
+              ]
+            },
+            {
+              "level": 50,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter_1", "weight": 19},
+                {"entity": "the_vault:vault_fighter_2", "weight": 1}
+              ]
+            },
+            {
+              "level": 55,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter_1", "weight": 15},
+                {"entity": "the_vault:vault_fighter_2", "weight": 5}
+              ]
+            },
+            {
+              "level": 60,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter_1", "weight": 10},
+                {"entity": "the_vault:vault_fighter_2", "weight": 10}
+              ]
+            },
+            {
+              "level": 65,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter_1", "weight": 5},
+                {"entity": "the_vault:vault_fighter_2", "weight": 15},
+                {"entity": "the_vault:vault_fighter_4", "weight": 5}
+              ]
+            },
+            {
+              "level": 70,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter_2", "weight": 20},
+                {"entity": "the_vault:vault_fighter_4", "weight": 10},
+                {"entity": "the_vault:t3_piglin", "weight": 1}
+              ]
+            },
+            {
+              "level": 80,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter_2", "weight": 20},
+                {"entity": "the_vault:vault_fighter_4", "weight": 20},
+                {"entity": "the_vault:t3_piglin", "weight": 2}
+              ]
+            },
+            {
+              "level": 90,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter_2", "weight": 10},
+                {"entity": "the_vault:vault_fighter_4", "weight": 20},
+                {"entity": "the_vault:t3_piglin", "weight": 3}
+              ]
+            },
+            {
+              "level": 100,
+              "entries": [
+                {"entity": "the_vault:vault_horse{Variant:0,SaddleItem:{id:saddle,Count:1}}", "weight": 60},
+                {"entity": "the_vault:vault_horse{Variant:1,SaddleItem:{id:saddle,Count:1}}", "weight": 4},
+                {"entity": "minecraft:shulker", "weight": 10},
+                {"entity": "the_vault:vault_fighter_4", "weight": 20},
+                {"entity": "the_vault:t3_piglin", "weight": 4}
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

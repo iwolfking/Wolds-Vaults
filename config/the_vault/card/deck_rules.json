@@ -1,0 +1,672 @@
+{
+  "cardShareOfLine": 0.2232,
+  "tierShares": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "foilBonus": 0.1,
+  "linkStepPerCard": {
+    "COLUMN": 0.06,
+    "SURROUNDING": 0.06,
+    "ADJACENT": 0.075,
+    "DIAGONAL": 0.075,
+    "RAINBOW": 0.155
+  },
+  "greaterFallback": 1.25,
+  "legendaryFallback": 2.0,
+  "defaultShape": "standard",
+  "starterLook": "starter",
+  "shapes": [
+    {
+      "id": "wide",
+      "name": "Long Deck",
+      "look": "expanded",
+      "rows": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "perk": {
+        "kind": "fruit",
+        "perCard": 0.01,
+        "icon": "the_vault:sweet_kiwi"
+      }
+    },
+    {
+      "id": "standard",
+      "name": "Box Deck",
+      "look": "starter",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "chest_loot",
+        "perCard": 0.01,
+        "target": "wooden",
+        "icon": "the_vault:wooden_chest"
+      }
+    },
+    {
+      "id": "bishop",
+      "name": "Bishop Deck",
+      "look": "bishop",
+      "layout": [
+        "XXOXOXX",
+        "XOXOXOX",
+        "OXOOOXO",
+        "XOOOOOX",
+        "OXOOOXO",
+        "XOXOXOX",
+        "XXOXOXX"
+      ]
+    },
+    {
+      "id": "stair",
+      "name": "Pillager Deck",
+      "look": "pillager",
+      "rows": [
+        5,
+        5,
+        4,
+        4,
+        3,
+        3
+      ],
+      "perk": {
+        "kind": "glory",
+        "perCard": 0.01,
+        "icon": "the_vault:vault_crate_raid"
+      }
+    },
+    {
+      "id": "tall",
+      "name": "Villager Deck",
+      "look": "villager",
+      "rows": [
+        5,
+        5,
+        5,
+        3,
+        3,
+        3
+      ],
+      "align": "CCCCCC"
+    },
+    {
+      "id": "skull",
+      "name": "Skull Deck",
+      "look": "skull",
+      "layout": [
+        "XOOOOOX",
+        "OXOOOXO",
+        "OOOXOOO",
+        "XOOOOOX",
+        "XXOOOXX"
+      ]
+    },
+    {
+      "id": "twin_peaks",
+      "name": "Mutant Deck",
+      "look": "mutant",
+      "rows": [
+        6,
+        4,
+        4,
+        4,
+        6
+      ],
+      "align": "LLRLL"
+    },
+    {
+      "id": "anvil",
+      "name": "Anvil Deck",
+      "look": "anvil",
+      "rows": [
+        7,
+        5,
+        3,
+        3,
+        5
+      ],
+      "align": "CCCCC"
+    },
+    {
+      "id": "twin_spires",
+      "name": "Runic Deck",
+      "look": "runic",
+      "rows": [
+        7,
+        3,
+        3,
+        4,
+        7
+      ],
+      "align": "LLRLL"
+    },
+    {
+      "id": "bridge",
+      "name": "Arcanic Deck",
+      "look": "arcane",
+      "rows": [
+        4,
+        7,
+        7,
+        4
+      ]
+    },
+    {
+      "id": "cactus",
+      "name": "Cactus Deck",
+      "look": "cactus",
+      "layout": [
+        "OXOOOXO",
+        "OOOOOOO",
+        "XXOOOXX",
+        "XXOOOXX",
+        "XXOOOXX",
+        "XXOOOXX"
+      ]
+    },
+    {
+      "id": "puzzle",
+      "name": "Puzzle Deck",
+      "look": "puzzle",
+      "layout": [
+        "XOOXOOX",
+        "XOOOOOX",
+        "XOOOOOO",
+        "XOOOOOX",
+        "XOOXOOX"
+      ]
+    },
+    {
+      "id": "ornate",
+      "name": "Ornate Deck",
+      "look": "ornate",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "chest_loot",
+        "perCard": 0.01,
+        "target": "ornate",
+        "icon": "the_vault:ornate_chest"
+      }
+    },
+    {
+      "id": "gilded",
+      "name": "Gilded Deck",
+      "look": "gilded",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "chest_loot",
+        "perCard": 0.01,
+        "target": "gilded",
+        "icon": "the_vault:gilded_chest"
+      }
+    },
+    {
+      "id": "living",
+      "name": "Living Deck",
+      "look": "living",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "chest_loot",
+        "perCard": 0.01,
+        "target": "living",
+        "icon": "the_vault:living_chest"
+      }
+    },
+    {
+      "id": "treasure",
+      "name": "Treasure Deck",
+      "look": "treasure",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "item_rarity",
+        "perCard": 0.01,
+        "icon": "the_vault:treasure_chest"
+      }
+    },
+    {
+      "id": "merchant",
+      "name": "Merchant Deck",
+      "look": "merchant",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "bartering",
+        "perCard": 0.01,
+        "icon": "the_vault:vault_gold"
+      }
+    },
+    {
+      "id": "soul",
+      "name": "Soul Deck",
+      "look": "shadow",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "soul_quantity",
+        "perCard": 0.02,
+        "icon": "the_vault:soul_shard"
+      }
+    },
+    {
+      "id": "large",
+      "name": "Large Deck",
+      "look": "large",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "durability",
+        "perCard": 0.01,
+        "icon": "minecraft:anvil"
+      }
+    },
+    {
+      "id": "coin",
+      "name": "Coin Deck",
+      "look": "belt",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "coin_drop",
+        "perCard": 0.01,
+        "icon": "the_vault:vault_bronze"
+      }
+    },
+    {
+      "id": "idona",
+      "name": "Idona Deck",
+      "look": "idona",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "altar_double",
+        "perCard": 0.02,
+        "target": "idona",
+        "icon": "the_vault:god_altar"
+      }
+    },
+    {
+      "id": "velara",
+      "name": "Velara Deck",
+      "look": "velara",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "altar_double",
+        "perCard": 0.02,
+        "target": "velara",
+        "icon": "the_vault:god_altar"
+      }
+    },
+    {
+      "id": "wendarr",
+      "name": "Wendarr Deck",
+      "look": "wendarr",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "altar_double",
+        "perCard": 0.02,
+        "target": "wendarr",
+        "icon": "the_vault:god_altar"
+      }
+    },
+    {
+      "id": "tenos",
+      "name": "Tenos Deck",
+      "look": "tenos",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "altar_double",
+        "perCard": 0.02,
+        "target": "tenos",
+        "icon": "the_vault:god_altar"
+      }
+    },
+    {
+      "id": "champion",
+      "name": "Champion Deck",
+      "look": "champion",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "champion_double",
+        "perCard": 0.02,
+        "icon": "the_vault:vault_crate_champion"
+      }
+    },
+    {
+      "id": "lost",
+      "name": "Lost Deck",
+      "look": "lost",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "renown",
+        "perCard": 0.02,
+        "icon": "the_vault:bounty_block"
+      }
+    },
+    {
+      "id": "cake",
+      "name": "Cake Deck",
+      "look": "cake",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "perk": {
+        "kind": "cake",
+        "perCard": 0.01,
+        "icon": "minecraft:cake"
+      }
+    },
+    {
+      "id": "mystery",
+      "name": "Mystery Deck",
+      "look": "mystery",
+      "rows": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "perk": {
+        "kind": "mystery",
+        "perCard": 0.0,
+        "icon": "the_vault:unknown_item"
+      }
+    },
+    {
+      "id": "double",
+      "name": "Double Deck",
+      "look": "double",
+      "layout": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "XXX",
+        "XXX",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "perk": {
+        "kind": "artifact_double",
+        "perCard": 0.01,
+        "icon": "the_vault:unidentified_artifact"
+      }
+    }
+  ],
+  "lines": {
+    "the_vault:attack_damage": {
+      "card": "attack_damage",
+      "affix": "mod_attack_damage",
+      "share": 0.9
+    },
+    "the_vault:damage_increase": {
+      "card": "damage_increase",
+      "affix": "mod_damage_increase",
+      "share": 1.0
+    },
+    "the_vault:attack_speed_percent": {
+      "card": "attack_speed",
+      "affix": "mod_attack_speed_percent",
+      "share": 1.0
+    },
+    "the_vault:ability_power": {
+      "card": "apflat",
+      "affix": "mod_ability_power",
+      "share": 0.5
+    },
+    "the_vault:ability_power_percent": {
+      "card": "ability_power_percent",
+      "affix": "mod_ability_increase",
+      "share": 1.0
+    },
+    "the_vault:cooldown_speed": {
+      "card": "cooldown_reduction",
+      "affix": "mod_cooldown_speed",
+      "share": 1.0
+    },
+    "the_vault:area_of_effect": {
+      "card": "area_of_effect",
+      "affix": "mod_area_of_effect",
+      "share": 1.0
+    },
+    "the_vault:mana_additive": {
+      "card": "mana_flat",
+      "affix": "mod_mana_additive",
+      "share": 1.0
+    },
+    "the_vault:mana_regen": {
+      "card": "mana_regeneration",
+      "affix": "mod_mana_regen",
+      "share": 1.0
+    },
+    "the_vault:health": {
+      "card": "health",
+      "affix": "mod_health",
+      "share": 1.0
+    },
+    "the_vault:armor": {
+      "card": "armor",
+      "affix": "base_armor",
+      "share": 1.0
+    },
+    "the_vault:magic_resistance": {
+      "card": "resistance",
+      "affix": "mod_magic_resistance",
+      "share": 1.0
+    },
+    "the_vault:critical_hit_mitigation": {
+      "card": "crit_hit_resistance",
+      "affix": "mod_critical_hit_mitigation",
+      "share": 1.0
+    },
+    "the_vault:knockback_resistance": {
+      "card": "knockback_resistance",
+      "affix": "mod_knockback_resistance",
+      "share": 1.0
+    },
+    "the_vault:healing_effectiveness": {
+      "card": "healing_effectiveness",
+      "affix": "mod_healing_efficiency",
+      "share": 1.0
+    },
+    "the_vault:thorns_damage_flat": {
+      "card": "thorns_flat",
+      "affix": "mod_thorns_damage",
+      "share": 1.0
+    },
+    "the_vault:lucky_hit_chance": {
+      "card": "lucky_hit_chance",
+      "affix": "mod_lucky_hit_chance",
+      "share": 1.0
+    },
+    "the_vault:item_quantity": {
+      "card": "item_quantity",
+      "affix": "mod_item_quantity",
+      "share": 1.0
+    },
+    "the_vault:item_rarity": {
+      "card": "item_rarity",
+      "affix": "mod_item_rarity",
+      "share": 1.0
+    },
+    "the_vault:copiously": {
+      "card": "copiously",
+      "affix": "copiously",
+      "share": 1.0
+    },
+    "the_vault:soul_chance": {
+      "card": "soul_chance",
+      "affix": "mod_soul_chance",
+      "share": 1.0
+    },
+    "the_vault:movement_speed": {
+      "card": "movement_speed",
+      "affix": "mod_movement",
+      "share": 1.0
+    },
+    "the_vault:mining_speed": {
+      "card": "mining_speed_flat",
+      "affix": "mod_mining_speed",
+      "share": 1.0
+    },
+    "the_vault:trap_disarming": {
+      "card": "trap_disarm",
+      "affix": "mod_trap_disarming",
+      "share": 1.0
+    }
+  },
+  "forge": {
+    "price": 5,
+    "foilChance": 0.02,
+    "linkedChance": 0.22,
+    "juiceForThree": 1
+  },
+  "cardConversions": {
+    "amp_ability_power_percent": "ability_power_percent",
+    "amp_apflat": "apflat",
+    "amp_area_of_effect": "area_of_effect",
+    "amp_armor_percent": "armor",
+    "amp_attack_damage": "attack_damage",
+    "amp_attack_speed": "attack_speed",
+    "amp_cooldown_reduction": "cooldown_reduction",
+    "amp_copiously": "copiously",
+    "amp_crit_hit_resistance": "crit_hit_resistance",
+    "amp_damage_increase": "damage_increase",
+    "amp_healing_effectiveness": "healing_effectiveness",
+    "amp_health": "health",
+    "amp_health_percentile": "health",
+    "amp_item_quantity": "item_quantity",
+    "amp_item_rarity": "item_rarity",
+    "amp_knockback_resistance": "knockback_resistance",
+    "amp_lucky_hit_chance": "lucky_hit_chance",
+    "amp_mana_additive_percentile": "mana_flat",
+    "amp_mana_flat": "mana_flat",
+    "amp_mana_regeneration": "mana_regeneration",
+    "amp_mining_speed_flat": "mining_speed_flat",
+    "amp_movement_speed": "movement_speed",
+    "amp_resistance": "resistance",
+    "amp_soul_chance": "soul_chance",
+    "amp_thorns_flat": "thorns_flat",
+    "amp_trap_disarm": "trap_disarm",
+    "armor_percent": "armor",
+    "health_percentile": "health",
+    "mana_additive_percentile": "mana_flat"
+  }
+}

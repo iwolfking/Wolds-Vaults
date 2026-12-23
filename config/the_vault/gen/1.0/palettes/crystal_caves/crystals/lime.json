@@ -1,0 +1,32 @@
+{
+    "tile_processors": [
+        {
+            "type": "reference",
+            "id": "the_vault:crystal_caves/crystals/geode"
+        },
+        {
+            "type": "weighted_target",
+            "target": "minecraft:black_wool",
+            "output": {
+                "auxiliaryblocks:lime_frameless_glass": 3,
+                "auxiliaryblocks:green_crystal": 3,
+                "auxiliaryblocks:lime_gelatin": 1
+            }
+        },
+        {
+            "type": "weighted_target",
+            "target": "minecraft:white_wool",
+            "output": {
+                "auxiliaryblocks:lime_frameless_glass": 3,
+                "auxiliaryblocks:green_crystal": 3,
+                "auxiliaryblocks:lime_gelatin": 1
+            }
+        },
+        {
+            "type": "reference",
+            "id": "the_vault:generic/spawners/challenge_crystal_green_mobs"
+        }
+    ],
+    "entity_processors": [],
+    "decorators": []
+}
