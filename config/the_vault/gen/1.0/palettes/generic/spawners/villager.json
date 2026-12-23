@@ -1,17 +1,17 @@
 {
     "tile_processors": [
-      {
-        "type": "leveled",
-        "levels": [
-          {
-            "level": 0,
-            "type": "weighted_target",
-            "target": "ispawner:spawner",
-            "output": {
-              "ispawner:spawner{ Inventory: { Stacks: [ {id: \"minecraft:villager_spawn_egg\", Count: 1}, {id: \"minecraft:zombie_villager_spawn_egg\", Count: 1} ] } }": 1
-            }
-          }
-        ]
-      }
+        {
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{mobs:[{entity:{id:\"minecraft:villager\"},weight:1.0d},{entity:{id:\"minecraft:zombie_villager\"},weight:1.0d}]}": 1
+                    }
+                }
+            ]
+        }
     ]
-  }
+}

@@ -5,17 +5,17 @@
             "id": "the_vault:generic/spawners/generic_settings"
         },
         {
-          "type": "leveled",
-          "levels": [
-            {
-              "level": 0,
-              "type": "weighted_target",
-              "target": "ispawner:spawner",
-              "output": {
-                "ispawner:spawner{ Manager:{ UsesLeft:3 } }": 1
-              }
-            }
-          ]
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{waves:3}": 1
+                    }
+                }
+            ]
         },
         {
             "type": "leveled",
@@ -23,41 +23,41 @@
                 {
                     "level": 0,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner",
+                    "target": "the_vault:vault_spawner",
                     "output": {
-                        "ispawner:spawner{ Manager: { Settings: { Attempts: 3 } } }": 1
+                        "the_vault:vault_spawner{attempts:3}": 1
                     }
                 },
                 {
                     "level": 30,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner",
+                    "target": "the_vault:vault_spawner",
                     "output": {
-                        "ispawner:spawner{ Manager: { Settings: { Attempts: 4 } } }": 1
+                        "the_vault:vault_spawner{attempts:4}": 1
                     }
                 },
                 {
                     "level": 50,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner",
+                    "target": "the_vault:vault_spawner",
                     "output": {
-                        "ispawner:spawner{ Manager: { Settings: { Attempts: 5 } } }": 1
+                        "the_vault:vault_spawner{attempts:5}": 1
                     }
                 },
                 {
                     "level": 65,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner",
+                    "target": "the_vault:vault_spawner",
                     "output": {
-                        "ispawner:spawner{ Manager: { Settings: { Attempts: 6 } } }": 1
+                        "the_vault:vault_spawner{attempts:6}": 1
                     }
                 },
                 {
                     "level": 90,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner",
+                    "target": "the_vault:vault_spawner",
                     "output": {
-                        "ispawner:spawner{ Manager: { Settings: { Attempts: 8 } } }": 1
+                        "the_vault:vault_spawner{attempts:8}": 1
                     }
                 }
             ]
@@ -68,9 +68,9 @@
                 {
                     "level": 0,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner",
+                    "target": "the_vault:vault_spawner",
                     "output": {
-                        "ispawner:spawner{ Manager: { Settings: { PlayerRadius: 0 } } }": 1
+                        "the_vault:vault_spawner{wake_radius:0}": 1
                     }
                 }
             ]
@@ -81,43 +81,17 @@
                 {
                     "level": 0,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner",
+                    "target": "the_vault:vault_spawner",
                     "output": {
-                        "ispawner:spawner{ Manager: { Settings: { CapRestrictions: [{Limit: -1, SpawnGroup: 0}, {Limit: 0, SpawnGroup: 7}, {Limit: 0, SpawnGroup: 5}, {Limit: 0, SpawnGroup: 4}, {Limit: 0, SpawnGroup: 3}, {Limit: 0, SpawnGroup: 1}, {Limit: 0, SpawnGroup: 6}, {Limit: 0, SpawnGroup: 2}] } } }": 1
-                    }
-                }
-            ]
-        },
-        {
-            "type": "leveled",
-            "levels": [
-                {
-                    "level": 0,
-                    "type": "weighted_target",
-                    "target": "ispawner:spawner",
-                    "output": {
-                        "ispawner:spawner{ Manager: { Settings: { CheckRadius: 0 } } }": 1
-                    }
-                }
-            ]
-        },
-        {
-            "type": "leveled",
-            "levels": [
-                {
-                    "level": 0,
-                    "type": "weighted_target",
-                    "target": "ispawner:spawner",
-                    "output": {
-                        "ispawner:spawner{ Manager: { Settings: { SpawnDelay: 180 } } }": 1
+                        "the_vault:vault_spawner{pause:180}": 1
                     }
                 },
                 {
                     "level": 30,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner",
+                    "target": "the_vault:vault_spawner",
                     "output": {
-                        "ispawner:spawner{ Manager: { Settings: {  Attempts: 6 } } }": 1
+                        "the_vault:vault_spawner{attempts:6}": 1
                     }
                 }
             ]

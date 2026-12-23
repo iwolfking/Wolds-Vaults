@@ -1,0 +1,226 @@
+{
+  "greaterWeight": 85,
+  "legendaryWeight": 15,
+  "requirements": [
+    {
+      "type": "foil",
+      "weight": 1,
+      "greater": {
+        "min": 4,
+        "max": 6
+      },
+      "legendary": {
+        "min": 8,
+        "max": 12
+      }
+    },
+    {
+      "type": "max_foil",
+      "weight": 1,
+      "greater": {
+        "min": 8,
+        "max": 10
+      },
+      "legendary": {
+        "min": 4,
+        "max": 6
+      }
+    },
+    {
+      "type": "linked",
+      "weight": 1,
+      "greater": {
+        "min": 3,
+        "max": 4
+      },
+      "legendary": {
+        "min": 6,
+        "max": 8
+      }
+    },
+    {
+      "type": "column",
+      "weight": 1
+    },
+    {
+      "type": "row_colour",
+      "weight": 1
+    },
+    {
+      "type": "rainbow",
+      "weight": 1
+    }
+  ],
+  "greedCore": {
+    "twoLinesFromGreedTier": 10,
+    "threeLinesFromGreedTier": 22,
+    "chance": 0.25,
+    "threeLinesChance": 0.2,
+    "extraLegendaryChance": 0.075
+  },
+  "income": {
+    "harvest": {
+      "min": 0.1,
+      "max": 0.3
+    },
+    "bountyCrateTiers": {
+      "min": 2,
+      "max": 4
+    },
+    "bountyResourceCards": {
+      "min": 6,
+      "max": 10
+    }
+  },
+  "colourLine": {
+    "bonus": 0.1,
+    "kinds": [
+      "stat",
+      "harvest",
+      "bounty"
+    ]
+  },
+  "kindsByOldId": {
+    "equilibrium": "stat",
+    "shiny": "stat",
+    "steadfast": "stat",
+    "crimson": "stat",
+    "azure": "stat",
+    "viridian": "stat",
+    "golden": "stat",
+    "empyreal": "stat",
+    "pure": "stat",
+    "harvest": "harvest",
+    "fortune": "harvest",
+    "bounty": "bounty"
+  },
+  "pools": {
+    "greed_core": [
+      {
+        "kind": "greed",
+        "weight": 1
+      }
+    ],
+    "default": [
+      {
+        "kind": "stat",
+        "weight": 8
+      },
+      {
+        "kind": "harvest",
+        "weight": 2
+      },
+      {
+        "kind": "bounty",
+        "weight": 1
+      }
+    ],
+    "greed": [
+      {
+        "kind": "stat",
+        "weight": 27
+      },
+      {
+        "kind": "harvest",
+        "weight": 7
+      },
+      {
+        "kind": "bounty",
+        "weight": 4
+      }
+    ],
+    "treasure_sand": [
+      {
+        "kind": "stat",
+        "weight": 8
+      },
+      {
+        "kind": "harvest",
+        "weight": 4
+      }
+    ],
+    "champions": [
+      {
+        "kind": "harvest",
+        "weight": 4
+      },
+      {
+        "kind": "stat",
+        "weight": 4
+      }
+    ],
+    "colour_cores": [
+      {
+        "kind": "stat",
+        "weight": 1
+      }
+    ],
+    "dungeon_boss": [
+      {
+        "kind": "stat",
+        "weight": 1
+      }
+    ],
+    "completion_crate": [
+      {
+        "kind": "bounty",
+        "weight": 1
+      }
+    ],
+    "bounty_epic": [
+      {
+        "kind": "stat",
+        "weight": 5
+      },
+      {
+        "kind": "harvest",
+        "weight": 2
+      }
+    ],
+    "bounty_omega": [
+      {
+        "kind": "stat",
+        "weight": 1
+      }
+    ]
+  },
+  "models": {
+    "greater": "the_vault:deck_cores/greater_core#inventory",
+    "legendary": "the_vault:deck_cores/legendary_core#inventory",
+    "greed": "the_vault:deck_cores/legendary_core#inventory",
+    "greater_greed": "the_vault:deck_cores/legendary_core#inventory",
+    "harvest": "the_vault:deck_cores/harvest_core#inventory",
+    "bounty": "the_vault:deck_cores/bounty_core#inventory"
+  },
+  "nameColours": {
+    "greater": 8378111,
+    "legendary": 16755200,
+    "greed": 16761370,
+    "greater_greed": 15239696,
+    "harvest": 16748120,
+    "bounty": 16748120
+  },
+  "recycleJuice": 16,
+  "layerTints": {
+    "greater": [
+      "gem",
+      "none",
+      "none"
+    ],
+    "legendary": [
+      "gem",
+      "none",
+      "none"
+    ],
+    "greed": [
+      "gem",
+      "#FFC21A",
+      "none"
+    ],
+    "greater_greed": [
+      "gem",
+      "#E88A10",
+      "none"
+    ]
+  }
+}

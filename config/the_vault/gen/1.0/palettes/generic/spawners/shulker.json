@@ -1,17 +1,17 @@
 {
-  "tile_processors": [
-    {
-      "type": "leveled",
-      "levels": [
+    "tile_processors": [
         {
-          "level": 0,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Inventory: { Stacks: [ {id: \"minecraft:shulker_spawn_egg\", Count: 1} ] } }": 1
-          }
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{mobs:[{entity:{id:\"minecraft:shulker\"},weight:1.0d}]}": 1
+                    }
+                }
+            ]
         }
-      ]
-    }
-  ]
+    ]
 }

@@ -1,0 +1,566 @@
+{
+  "group_defaults": {
+    "horde": [
+      {"level": 0, "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]},
+      {"level": 20, "rolls": [{"weight": 2, "attempts": 3, "waves": 2, "pause": 30}, {"weight": 3, "attempts": 6, "waves": 1, "pause": 30}]},
+      {"level": 35, "rolls": [{"weight": 1, "attempts": 4, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 8, "waves": 1, "pause": 30}]},
+      {
+        "level": 50,
+        "rolls": [
+          {"weight": 1, "attempts": 4, "waves": 3, "pause": 30},
+          {"weight": 1, "attempts": 6, "waves": 2, "pause": 30},
+          {"weight": 1, "attempts": 10, "waves": 1, "pause": 30}
+        ]
+      },
+      {
+        "level": 75,
+        "rolls": [
+          {"weight": 1, "attempts": 5, "waves": 3, "pause": 30},
+          {"weight": 1, "attempts": 8, "waves": 2, "pause": 30},
+          {"weight": 1, "attempts": 16, "waves": 1, "pause": 30}
+        ]
+      },
+      {
+        "level": 90,
+        "rolls": [
+          {"weight": 1, "attempts": 5, "waves": 4, "pause": 30},
+          {"weight": 1, "attempts": 7, "waves": 3, "pause": 30},
+          {"weight": 1, "attempts": 10, "waves": 2, "pause": 30}
+        ]
+      }
+    ],
+    "assassin": [
+      {"level": 0, "rolls": [{"weight": 1, "attempts": 2, "waves": 1, "pause": 30}]},
+      {"level": 20, "rolls": [{"weight": 1, "attempts": 3, "waves": 1, "pause": 30}]},
+      {"level": 35, "rolls": [{"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]},
+      {"level": 50, "rolls": [{"weight": 1, "attempts": 5, "waves": 1, "pause": 30}]},
+      {"level": 65, "rolls": [{"weight": 1, "attempts": 7, "waves": 1, "pause": 30}]}
+    ],
+    "tank": [
+      {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 50}]},
+      {"level": 35, "rolls": [{"weight": 2, "attempts": 1, "waves": 1, "pause": 50}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 50}]},
+      {"level": 50, "rolls": [{"weight": 3, "attempts": 1, "waves": 2, "pause": 50}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 50}]},
+      {"level": 75, "rolls": [{"weight": 2, "attempts": 1, "waves": 2, "pause": 40}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 40}]}
+    ],
+    "dwellers": [
+      {"level": 0, "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 50}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 50}]},
+      {
+        "level": 20,
+        "rolls": [
+          {"weight": 1, "attempts": 1, "waves": 1, "pause": 50},
+          {"weight": 1, "attempts": 2, "waves": 1, "pause": 50},
+          {"weight": 1, "attempts": 3, "waves": 1, "pause": 50}
+        ]
+      },
+      {
+        "level": 60,
+        "rolls": [
+          {"weight": 2, "attempts": 2, "waves": 1, "pause": 50},
+          {"weight": 1, "attempts": 2, "waves": 2, "pause": 50},
+          {"weight": 2, "attempts": 3, "waves": 1, "pause": 50}
+        ]
+      }
+    ]
+  },
+  "room_kinds": {
+    "common": {
+      "wake": [{"level": 0, "wake_radius": 10}],
+      "spawning": [
+        {
+          "level": 0,
+          "rolls": [{"weight": 1, "attempts": 1, "waves": 1, "pause": 20}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 20}]
+        },
+        {
+          "level": 5,
+          "rolls": [
+            {"weight": 3, "attempts": 2, "waves": 1, "pause": 20},
+            {"weight": 4, "attempts": 2, "waves": 1, "pause": 280},
+            {"weight": 3, "attempts": 3, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 10,
+          "rolls": [
+            {"weight": 3, "attempts": 2, "waves": 1, "pause": 20},
+            {"weight": 4, "attempts": 2, "waves": 1, "pause": 260},
+            {"weight": 3, "attempts": 3, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 30,
+          "rolls": [
+            {"weight": 4, "attempts": 2, "waves": 1, "pause": 240},
+            {"weight": 3, "attempts": 3, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 4, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 40,
+          "rolls": [
+            {"weight": 4, "attempts": 2, "waves": 1, "pause": 220},
+            {"weight": 3, "attempts": 3, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 4, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 50,
+          "rolls": [
+            {"weight": 4, "attempts": 2, "waves": 1, "pause": 200},
+            {"weight": 3, "attempts": 3, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 4, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 65,
+          "rolls": [
+            {"weight": 4, "attempts": 3, "waves": 1, "pause": 240},
+            {"weight": 3, "attempts": 4, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 5, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 80,
+          "rolls": [
+            {"weight": 4, "attempts": 3, "waves": 1, "pause": 220},
+            {"weight": 3, "attempts": 4, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 5, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 90,
+          "rolls": [
+            {"weight": 4, "attempts": 4, "waves": 1, "pause": 240},
+            {"weight": 3, "attempts": 5, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 6, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 100,
+          "rolls": [
+            {"weight": 4, "attempts": 4, "waves": 1, "pause": 220},
+            {"weight": 3, "attempts": 5, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 6, "waves": 1, "pause": 20}
+          ]
+        }
+      ]
+    },
+    "rare": {
+      "wake": [{"level": 0, "wake_radius": 10}],
+      "spawning": [
+        {
+          "level": 0,
+          "rolls": [
+            {"weight": 1, "attempts": 1, "waves": 1, "pause": 20},
+            {"weight": 2, "attempts": 2, "waves": 1, "pause": 20},
+            {"weight": 1, "attempts": 3, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 5,
+          "rolls": [
+            {"weight": 3, "attempts": 1, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 1, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 1, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 3, "waves": 1, "pause": 260}
+          ]
+        },
+        {
+          "level": 30,
+          "rolls": [
+            {"weight": 3, "attempts": 1, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 1, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 1, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 3, "waves": 1, "pause": 230}
+          ]
+        },
+        {
+          "level": 40,
+          "rolls": [
+            {"weight": 3, "attempts": 1, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 1, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 1, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 3, "waves": 1, "pause": 210}
+          ]
+        },
+        {
+          "level": 50,
+          "rolls": [
+            {"weight": 3, "attempts": 1, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 1, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 1, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 3, "waves": 1, "pause": 190}
+          ]
+        },
+        {
+          "level": 65,
+          "rolls": [
+            {"weight": 3, "attempts": 2, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 2, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 2, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 4, "waves": 1, "pause": 230}
+          ]
+        },
+        {
+          "level": 80,
+          "rolls": [
+            {"weight": 3, "attempts": 2, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 2, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 2, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 4, "waves": 1, "pause": 210}
+          ]
+        },
+        {
+          "level": 90,
+          "rolls": [
+            {"weight": 3, "attempts": 3, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 3, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 3, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 5, "waves": 1, "pause": 230}
+          ]
+        },
+        {
+          "level": 100,
+          "rolls": [
+            {"weight": 3, "attempts": 3, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 3, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 3, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 5, "waves": 1, "pause": 210}
+          ]
+        }
+      ]
+    },
+    "epic": {
+      "wake": [{"level": 0, "wake_radius": 12}],
+      "spawning": [
+        {
+          "level": 0,
+          "rolls": [{"weight": 1, "attempts": 2, "waves": 1, "pause": 40}, {"weight": 1, "attempts": 3, "waves": 1, "pause": 50}]
+        },
+        {
+          "level": 5,
+          "rolls": [
+            {"weight": 20, "attempts": 4, "waves": 1, "pause": 280},
+            {"weight": 1, "attempts": 4, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 4, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 4, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 10,
+          "rolls": [
+            {"weight": 20, "attempts": 4, "waves": 1, "pause": 260},
+            {"weight": 1, "attempts": 4, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 4, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 4, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 30,
+          "rolls": [
+            {"weight": 20, "attempts": 4, "waves": 1, "pause": 240},
+            {"weight": 1, "attempts": 4, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 4, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 4, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 40,
+          "rolls": [
+            {"weight": 20, "attempts": 4, "waves": 1, "pause": 220},
+            {"weight": 1, "attempts": 4, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 4, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 4, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 50,
+          "rolls": [
+            {"weight": 20, "attempts": 4, "waves": 1, "pause": 200},
+            {"weight": 1, "attempts": 4, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 4, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 4, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 65,
+          "rolls": [
+            {"weight": 20, "attempts": 5, "waves": 1, "pause": 240},
+            {"weight": 1, "attempts": 5, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 5, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 5, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 80,
+          "rolls": [
+            {"weight": 20, "attempts": 5, "waves": 1, "pause": 220},
+            {"weight": 1, "attempts": 5, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 5, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 5, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 90,
+          "rolls": [
+            {"weight": 20, "attempts": 6, "waves": 1, "pause": 240},
+            {"weight": 1, "attempts": 6, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 6, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 6, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 100,
+          "rolls": [
+            {"weight": 20, "attempts": 6, "waves": 1, "pause": 220},
+            {"weight": 1, "attempts": 6, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 6, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 6, "waves": 5, "pause": 50}
+          ]
+        }
+      ]
+    },
+    "common_highlighter": {
+      "wake": [{"level": 0, "wake_radius": 10}],
+      "spawning": [
+        {
+          "level": 0,
+          "rolls": [
+            {"weight": 3, "attempts": 2, "waves": 1, "pause": 20},
+            {"weight": 4, "attempts": 2, "waves": 1, "pause": 280},
+            {"weight": 3, "attempts": 3, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 10,
+          "rolls": [
+            {"weight": 3, "attempts": 2, "waves": 1, "pause": 20},
+            {"weight": 4, "attempts": 2, "waves": 1, "pause": 260},
+            {"weight": 3, "attempts": 3, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 30,
+          "rolls": [
+            {"weight": 4, "attempts": 2, "waves": 1, "pause": 240},
+            {"weight": 3, "attempts": 3, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 4, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 40,
+          "rolls": [
+            {"weight": 4, "attempts": 2, "waves": 1, "pause": 220},
+            {"weight": 3, "attempts": 3, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 4, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 50,
+          "rolls": [
+            {"weight": 4, "attempts": 2, "waves": 1, "pause": 200},
+            {"weight": 3, "attempts": 3, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 4, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 65,
+          "rolls": [
+            {"weight": 4, "attempts": 3, "waves": 1, "pause": 240},
+            {"weight": 3, "attempts": 4, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 5, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 80,
+          "rolls": [
+            {"weight": 4, "attempts": 4, "waves": 1, "pause": 220},
+            {"weight": 3, "attempts": 5, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 6, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 90,
+          "rolls": [
+            {"weight": 4, "attempts": 4, "waves": 1, "pause": 240},
+            {"weight": 3, "attempts": 5, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 6, "waves": 1, "pause": 20}
+          ]
+        },
+        {
+          "level": 100,
+          "rolls": [
+            {"weight": 4, "attempts": 4, "waves": 1, "pause": 220},
+            {"weight": 3, "attempts": 5, "waves": 1, "pause": 20},
+            {"weight": 3, "attempts": 6, "waves": 1, "pause": 20}
+          ]
+        }
+      ]
+    },
+    "rare_highlighter": {
+      "wake": [{"level": 0, "wake_radius": 10}],
+      "spawning": [
+        {
+          "level": 0,
+          "rolls": [
+            {"weight": 3, "attempts": 1, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 1, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 1, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 3, "waves": 1, "pause": 260}
+          ]
+        },
+        {
+          "level": 30,
+          "rolls": [
+            {"weight": 3, "attempts": 1, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 1, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 1, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 3, "waves": 1, "pause": 230}
+          ]
+        },
+        {
+          "level": 40,
+          "rolls": [
+            {"weight": 3, "attempts": 1, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 1, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 1, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 3, "waves": 1, "pause": 200}
+          ]
+        },
+        {
+          "level": 50,
+          "rolls": [
+            {"weight": 3, "attempts": 1, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 1, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 1, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 3, "waves": 1, "pause": 180}
+          ]
+        },
+        {
+          "level": 65,
+          "rolls": [
+            {"weight": 3, "attempts": 2, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 2, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 2, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 4, "waves": 1, "pause": 180}
+          ]
+        },
+        {
+          "level": 80,
+          "rolls": [
+            {"weight": 3, "attempts": 3, "waves": 3, "pause": 20},
+            {"weight": 6, "attempts": 3, "waves": 4, "pause": 20},
+            {"weight": 3, "attempts": 3, "waves": 5, "pause": 20},
+            {"weight": 8, "attempts": 5, "waves": 1, "pause": 180}
+          ]
+        }
+      ]
+    },
+    "epic_highlighter": {
+      "wake": [{"level": 0, "wake_radius": 12}],
+      "spawning": [
+        {
+          "level": 0,
+          "rolls": [
+            {"weight": 20, "attempts": 4, "waves": 1, "pause": 280},
+            {"weight": 1, "attempts": 4, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 4, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 4, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 10,
+          "rolls": [
+            {"weight": 20, "attempts": 4, "waves": 1, "pause": 260},
+            {"weight": 1, "attempts": 4, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 4, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 4, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 30,
+          "rolls": [
+            {"weight": 20, "attempts": 4, "waves": 1, "pause": 240},
+            {"weight": 1, "attempts": 4, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 4, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 4, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 40,
+          "rolls": [
+            {"weight": 20, "attempts": 4, "waves": 1, "pause": 220},
+            {"weight": 1, "attempts": 4, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 4, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 4, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 50,
+          "rolls": [
+            {"weight": 20, "attempts": 4, "waves": 1, "pause": 200},
+            {"weight": 1, "attempts": 4, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 4, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 4, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 65,
+          "rolls": [
+            {"weight": 20, "attempts": 5, "waves": 1, "pause": 240},
+            {"weight": 1, "attempts": 5, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 5, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 5, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 80,
+          "rolls": [
+            {"weight": 20, "attempts": 6, "waves": 1, "pause": 220},
+            {"weight": 1, "attempts": 6, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 6, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 6, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 90,
+          "rolls": [
+            {"weight": 20, "attempts": 6, "waves": 1, "pause": 240},
+            {"weight": 1, "attempts": 6, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 6, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 6, "waves": 5, "pause": 50}
+          ]
+        },
+        {
+          "level": 100,
+          "rolls": [
+            {"weight": 20, "attempts": 6, "waves": 1, "pause": 220},
+            {"weight": 1, "attempts": 6, "waves": 3, "pause": 40},
+            {"weight": 4, "attempts": 6, "waves": 4, "pause": 50},
+            {"weight": 1, "attempts": 6, "waves": 5, "pause": 50}
+          ]
+        }
+      ]
+    },
+    "dungeon": {
+      "wake": [{"level": 0, "wake_radius": 8}],
+      "spawning": [
+        {
+          "level": 0,
+          "rolls": [{"weight": 1, "attempts": 1, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 2, "waves": 1, "pause": 20}]
+        },
+        {
+          "level": 20,
+          "rolls": [{"weight": 1, "attempts": 2, "waves": 2, "pause": 40}, {"weight": 1, "attempts": 4, "waves": 1, "pause": 30}]
+        },
+        {
+          "level": 50,
+          "rolls": [{"weight": 1, "attempts": 2, "waves": 2, "pause": 30}, {"weight": 1, "attempts": 5, "waves": 1, "pause": 40}]
+        },
+        {
+          "level": 90,
+          "rolls": [{"weight": 1, "attempts": 2, "waves": 3, "pause": 30}, {"weight": 1, "attempts": 3, "waves": 2, "pause": 40}]
+        }
+      ]
+    }
+  }
+}

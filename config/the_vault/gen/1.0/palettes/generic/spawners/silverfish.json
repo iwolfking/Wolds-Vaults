@@ -1,23 +1,23 @@
 {
-  "tile_processors": [
-    {
-      "type": "leveled",
-      "levels": [
+    "tile_processors": [
         {
-          "level": 0,
-          "type": "spawner",
-          "target": "ispawner:spawner",
-          "output": [
-            {
-              "elements": {
-                "the_vault:butcher_bruiser_guardian": 70,
-                "the_vault:butcher_arbalist_guardian": 30
-              },
-              "weight": 1
-            }
-          ]
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "spawner",
+                    "target": "the_vault:vault_spawner",
+                    "output": [
+                        {
+                            "elements": {
+                                "the_vault:butcher_bruiser_guardian": 70,
+                                "the_vault:butcher_arbalist_guardian": 30
+                            },
+                            "weight": 1
+                        }
+                    ]
+                }
+            ]
         }
-      ]
-    }
-  ]
+    ]
 }

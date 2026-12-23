@@ -1,87 +1,87 @@
 {
     "tile_processors": [
-      {
-        "type": "reference",
-        "id": "the_vault:generic/spawners/generic_settings"
-      },
-      {
-        "type": "leveled",
-        "levels": [
-          {
-            "level": 0,
-            "type": "weighted_target",
-            "target": "ispawner:spawner",
-            "output": {
-              "ispawner:spawner{ Manager: { Settings: { SpawnDelay: 20 } } }": 1
-            }
-          }
-        ]
-      },
-      {
-        "type": "leveled",
-        "levels": [
-          {
-            "level": 0,
-            "type": "weighted_target",
-            "target": "ispawner:spawner",
-            "output": {
-              "ispawner:spawner{ Manager: { Settings: { Attempts: 2 } } }": 1
-            }
-          },
-          {
-            "level": 65,
-            "type": "weighted_target",
-            "target": "ispawner:spawner",
-            "output": {
-              "ispawner:spawner{ Manager: { Settings: { Attempts: 2 } } }": 2,
-              "ispawner:spawner{ Manager: { Settings: { Attempts: 3 } } }": 1
-            }
-          },
-          {
-            "level": 90,
-            "type": "weighted_target",
-            "target": "ispawner:spawner",
-            "output": {
-              "ispawner:spawner{ Manager: { Settings: { Attempts: 3 } } }": 1
-            }
-          }
-        ]
-      },
-      {
-        "type": "leveled",
-        "levels": [
-          {
-            "level": 0,
-            "type": "weighted_target",
-            "target": "ispawner:spawner",
-            "output": {
-              "ispawner:spawner{ Manager: { Settings: { PlayerRadius: 10 } } }": 1
-            }
-          }
-        ]
-      },
-      {
-        "type": "leveled",
-        "levels": [
-            {
-                "level": 0,
-                "type": "weighted_target",
-                "target": "ispawner:spawner",
-                "output": {
-                    "ispawner:spawner{ Manager:{ UsesLeft:1 } }": 1
+        {
+            "type": "reference",
+            "id": "the_vault:generic/spawners/generic_settings"
+        },
+        {
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{pause:20}": 1
+                    }
                 }
-            },
-            {
-              "level": 20,
-              "type": "weighted_target",
-              "target": "ispawner:spawner",
-              "output": {
-                  "ispawner:spawner{ Manager:{ UsesLeft:2 } }": 1
-              }
-            }
-          ]
-      }
+            ]
+        },
+        {
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:2}": 1
+                    }
+                },
+                {
+                    "level": 65,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:2}": 2,
+                        "the_vault:vault_spawner{attempts:3}": 1
+                    }
+                },
+                {
+                    "level": 90,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:3}": 1
+                    }
+                }
+            ]
+        },
+        {
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{wake_radius:10}": 1
+                    }
+                }
+            ]
+        },
+        {
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{waves:1}": 1
+                    }
+                },
+                {
+                    "level": 20,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{waves:2}": 1
+                    }
+                }
+            ]
+        }
     ],
     "entity_processors": [],
     "decorators": []
-  }
+}

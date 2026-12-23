@@ -1,72 +1,71 @@
 {
-  "tile_processors": [
-    {
-      "type": "reference",
-      "id": "the_vault:generic/spawners/silverfish"
-    },
-    {
-      "type": "leveled",
-      "levels": [
+    "tile_processors": [
         {
-          "level": 0,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { Attempts: 2 } } }": 1
-          }
+            "type": "reference",
+            "id": "the_vault:generic/spawners/silverfish"
         },
         {
-          "level": 30,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { Attempts: 3 } } }": 1
-          }
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:2}": 1
+                    }
+                },
+                {
+                    "level": 30,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:3}": 1
+                    }
+                },
+                {
+                    "level": 65,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:4}": 1
+                    }
+                },
+                {
+                    "level": 80,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:5}": 1
+                    }
+                }
+            ]
         },
         {
-          "level": 65,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { Attempts: 4 } } }": 1
-          }
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{wake_radius:8}": 1
+                    }
+                }
+            ]
         },
         {
-          "level": 80,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { Attempts: 5 } } }": 1
-          }
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{waves:1,pause:20}": 3
+                    }
+                }
+            ]
         }
-      ]
-    },
-    {
-      "type": "leveled",
-      "levels": [
-        {
-          "level": 0,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { PlayerRadius: 8 } } }": 1
-          }
-        }
-      ]
-    },
-    {
-      "type": "leveled",
-      "levels": [
-          {
-              "level": 0,
-              "type": "weighted_target",
-              "target": "ispawner:spawner",
-              "output": {
-                  "ispawner:spawner{ Manager:{ UsesLeft:1, Settings: { SpawnDelay: 20 } } }": 3
-                  
-              }
-          }
-      ]
-    }
-  ]
+    ]
 }

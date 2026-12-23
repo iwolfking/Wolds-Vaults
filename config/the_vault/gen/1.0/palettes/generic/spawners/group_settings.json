@@ -6,36 +6,36 @@
                 {
                     "level": 0,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:tank}",
+                    "target": "the_vault:vault_spawner{group:\"tank\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 1, SpawnDelay: 50 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:1,pause:50}": 1
                     }
                 },
                 {
                     "level": 35,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:tank}",
+                    "target": "the_vault:vault_spawner{group:\"tank\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 1, SpawnDelay: 50 } } }": 2
+                        "the_vault:vault_spawner{waves:1,attempts:2,pause:50}": 1,
+                        "the_vault:vault_spawner{waves:1,attempts:1,pause:50}": 2
                     }
                 },
                 {
                     "level": 50,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:tank}",
+                    "target": "the_vault:vault_spawner{group:\"tank\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 1, SpawnDelay: 50 } } }": 3,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 1
+                        "the_vault:vault_spawner{waves:2,attempts:1,pause:50}": 3,
+                        "the_vault:vault_spawner{waves:1,attempts:2,pause:50}": 1
                     }
                 },
                 {
                     "level": 75,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:tank}",
+                    "target": "the_vault:vault_spawner{group:\"tank\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 1, SpawnDelay: 40 } } }": 2,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 2, SpawnDelay: 40 } } }": 1
+                        "the_vault:vault_spawner{waves:2,attempts:1,pause:40}": 2,
+                        "the_vault:vault_spawner{waves:1,attempts:2,pause:40}": 1
                     }
                 }
             ]
@@ -46,60 +46,60 @@
                 {
                     "level": 0,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:dwellers}",
+                    "target": "the_vault:vault_spawner{group:\"dwellers\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 1, SpawnDelay: 50 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:1,pause:50}": 1,
+                        "the_vault:vault_spawner{waves:1,attempts:2,pause:50}": 1
                     }
                 },
                 {
                     "level": 20,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:dwellers}",
+                    "target": "the_vault:vault_spawner{group:\"dwellers\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 1, SpawnDelay: 50 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 3, SpawnDelay: 50 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:1,pause:50}": 1,
+                        "the_vault:vault_spawner{waves:1,attempts:2,pause:50}": 1,
+                        "the_vault:vault_spawner{waves:1,attempts:3,pause:50}": 1
                     }
                 },
                 {
                     "level": 40,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:dwellers}",
+                    "target": "the_vault:vault_spawner{group:\"dwellers\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 1, SpawnDelay: 50 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 3, SpawnDelay: 50 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:1,pause:50}": 1,
+                        "the_vault:vault_spawner{waves:1,attempts:2,pause:50}": 1,
+                        "the_vault:vault_spawner{waves:1,attempts:3,pause:50}": 1
                     }
                 },
                 {
                     "level": 60,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:dwellers}",
+                    "target": "the_vault:vault_spawner{group:\"dwellers\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 2,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 3, SpawnDelay: 50 } } }": 2,
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:2,pause:50}": 2,
+                        "the_vault:vault_spawner{waves:1,attempts:3,pause:50}": 2,
+                        "the_vault:vault_spawner{waves:2,attempts:2,pause:50}": 1
                     }
                 },
                 {
                     "level": 80,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:dwellers}",
+                    "target": "the_vault:vault_spawner{group:\"dwellers\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 2,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 3, SpawnDelay: 50 } } }": 2,
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:2,pause:50}": 2,
+                        "the_vault:vault_spawner{waves:1,attempts:3,pause:50}": 2,
+                        "the_vault:vault_spawner{waves:2,attempts:2,pause:50}": 1
                     }
                 },
                 {
                     "level": 100,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:dwellers}",
+                    "target": "the_vault:vault_spawner{group:\"dwellers\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 2,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 3, SpawnDelay: 50 } } }": 2,
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 2, SpawnDelay: 50 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:2,pause:50}": 2,
+                        "the_vault:vault_spawner{waves:1,attempts:3,pause:50}": 2,
+                        "the_vault:vault_spawner{waves:2,attempts:2,pause:50}": 1
                     }
                 }
             ]
@@ -110,49 +110,49 @@
                 {
                     "level": 0,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:assassin}",
+                    "target": "the_vault:vault_spawner{group:\"assassin\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 2, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:2,pause:30}": 1
                     }
                 },
                 {
                     "level": 20,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:assassin}",
+                    "target": "the_vault:vault_spawner{group:\"assassin\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 3, SpawnDelay: 30 } } }": 2
+                        "the_vault:vault_spawner{waves:1,attempts:3,pause:30}": 2
                     }
                 },
                 {
                     "level": 35,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:assassin}",
+                    "target": "the_vault:vault_spawner{group:\"assassin\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 4, SpawnDelay: 30 } } }": 2
+                        "the_vault:vault_spawner{waves:1,attempts:4,pause:30}": 2
                     }
                 },
                 {
                     "level": 50,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:assassin}",
+                    "target": "the_vault:vault_spawner{group:\"assassin\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 5, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:5,pause:30}": 1
                     }
                 },
                 {
                     "level": 65,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:assassin}",
+                    "target": "the_vault:vault_spawner{group:\"assassin\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 7, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:7,pause:30}": 1
                     }
                 },
                 {
                     "level": 75,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:assassin}",
+                    "target": "the_vault:vault_spawner{group:\"assassin\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 7, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:7,pause:30}": 1
                     }
                 }
             ]
@@ -163,57 +163,57 @@
                 {
                     "level": 0,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:horde}",
+                    "target": "the_vault:vault_spawner{group:\"horde\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 4, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:4,pause:30}": 1
                     }
                 },
                 {
                     "level": 20,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:horde}",
+                    "target": "the_vault:vault_spawner{group:\"horde\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 6, SpawnDelay: 30 } } }": 3,
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 3, SpawnDelay: 30 } } }": 2
+                        "the_vault:vault_spawner{waves:1,attempts:6,pause:30}": 3,
+                        "the_vault:vault_spawner{waves:2,attempts:3,pause:30}": 2
                     }
                 },
                 {
                     "level": 35,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:horde}",
+                    "target": "the_vault:vault_spawner{group:\"horde\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 8, SpawnDelay: 30 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 4, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:8,pause:30}": 1,
+                        "the_vault:vault_spawner{waves:2,attempts:4,pause:30}": 1
                     }
                 },
                 {
                     "level": 50,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:horde}",
+                    "target": "the_vault:vault_spawner{group:\"horde\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 10, SpawnDelay: 30 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 6, SpawnDelay: 30 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:3, Settings: { Attempts: 4, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:10,pause:30}": 1,
+                        "the_vault:vault_spawner{waves:2,attempts:6,pause:30}": 1,
+                        "the_vault:vault_spawner{waves:3,attempts:4,pause:30}": 1
                     }
                 },
                 {
                     "level": 75,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:horde}",
+                    "target": "the_vault:vault_spawner{group:\"horde\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 16, SpawnDelay: 30 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 8, SpawnDelay: 30 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:3, Settings: { Attempts: 5, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:16,pause:30}": 1,
+                        "the_vault:vault_spawner{waves:2,attempts:8,pause:30}": 1,
+                        "the_vault:vault_spawner{waves:3,attempts:5,pause:30}": 1
                     }
                 },
                 {
                     "level": 90,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:horde}",
+                    "target": "the_vault:vault_spawner{group:\"horde\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 10, SpawnDelay: 30 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:3, Settings: { Attempts: 7, SpawnDelay: 30 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:4, Settings: { Attempts: 5, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:2,attempts:10,pause:30}": 1,
+                        "the_vault:vault_spawner{waves:3,attempts:7,pause:30}": 1,
+                        "the_vault:vault_spawner{waves:4,attempts:5,pause:30}": 1
                     }
                 }
             ]
@@ -224,38 +224,38 @@
                 {
                     "level": 0,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:standard}",
+                    "target": "the_vault:vault_spawner{group:\"standard\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 3, SpawnDelay: 30 } } }": 1,
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 1, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:1,attempts:3,pause:30}": 1,
+                        "the_vault:vault_spawner{waves:2,attempts:1,pause:30}": 1
                     }
                 },
                 {
                     "level": 10,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:standard}",
+                    "target": "the_vault:vault_spawner{group:\"standard\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 2, SpawnDelay: 30 } } }": 3,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 4, SpawnDelay: 30 } } }": 3
+                        "the_vault:vault_spawner{waves:2,attempts:2,pause:30}": 3,
+                        "the_vault:vault_spawner{waves:1,attempts:4,pause:30}": 3
                     }
                 },
                 {
                     "level": 50,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:standard}",
+                    "target": "the_vault:vault_spawner{group:\"standard\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 2, SpawnDelay: 30 } } }": 2,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 5, SpawnDelay: 30 } } }": 3,
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 3, SpawnDelay: 30 } } }": 1
+                        "the_vault:vault_spawner{waves:2,attempts:2,pause:30}": 2,
+                        "the_vault:vault_spawner{waves:1,attempts:5,pause:30}": 3,
+                        "the_vault:vault_spawner{waves:2,attempts:3,pause:30}": 1
                     }
                 },
                 {
                     "level": 75,
                     "type": "weighted_target",
-                    "target": "ispawner:spawner{group:standard}",
+                    "target": "the_vault:vault_spawner{group:\"standard\"}",
                     "output": {
-                        "ispawner:spawner{ Manager: { UsesLeft:2, Settings: { Attempts: 3, SpawnDelay: 30 } } }": 2,
-                        "ispawner:spawner{ Manager: { UsesLeft:1, Settings: { Attempts: 6, SpawnDelay: 30 } } }": 3
+                        "the_vault:vault_spawner{waves:2,attempts:3,pause:30}": 2,
+                        "the_vault:vault_spawner{waves:1,attempts:6,pause:30}": 3
                     }
                 }
             ]

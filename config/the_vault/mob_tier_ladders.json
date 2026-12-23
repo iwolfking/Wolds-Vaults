@@ -1,0 +1,271 @@
+{
+  "families": {
+    "the_vault:vault_fighter": {
+      "tiers": [
+        "the_vault:vault_fighter",
+        "the_vault:vault_fighter_1",
+        "the_vault:vault_fighter_2",
+        "the_vault:vault_fighter_3",
+        "the_vault:vault_fighter_4"
+      ],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:vault_fighter": 1}},
+        {"level": 20, "weights": {"the_vault:vault_fighter": 1, "the_vault:vault_fighter_1": 1}},
+        {"level": 40, "weights": {"the_vault:vault_fighter_1": 1, "the_vault:vault_fighter_2": 1}},
+        {"level": 60, "weights": {"the_vault:vault_fighter_2": 1, "the_vault:vault_fighter_3": 1}},
+        {"level": 80, "weights": {"the_vault:vault_fighter_3": 1, "the_vault:vault_fighter_4": 1}},
+        {"level": 100, "weights": {"the_vault:vault_fighter_4": 1}}
+      ]
+    },
+    "the_vault:drowned": {
+      "tiers": ["minecraft:drowned", "the_vault:t1_drowned", "the_vault:t2_drowned"],
+      "ladder": [
+        {"level": 0, "weights": {"minecraft:drowned": 1}},
+        {"level": 20, "weights": {"minecraft:drowned": 2, "the_vault:t1_drowned": 1}},
+        {"level": 50, "weights": {"minecraft:drowned": 1, "the_vault:t1_drowned": 3, "the_vault:t2_drowned": 2}},
+        {"level": 65, "weights": {"the_vault:t1_drowned": 1, "the_vault:t2_drowned": 1}},
+        {"level": 90, "weights": {"the_vault:t1_drowned": 1, "the_vault:t2_drowned": 4}}
+      ]
+    },
+    "the_vault:skeleton_pirate": {
+      "tiers": [
+        "the_vault:skeleton_pirate_t0",
+        "the_vault:skeleton_pirate_t1",
+        "the_vault:skeleton_pirate_t2",
+        "the_vault:skeleton_pirate_t3",
+        "the_vault:skeleton_pirate_t4",
+        "the_vault:skeleton_pirate_t5"
+      ],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:skeleton_pirate_t0": 1}},
+        {"level": 20, "weights": {"the_vault:skeleton_pirate_t0": 2, "the_vault:skeleton_pirate_t1": 1}},
+        {"level": 50, "weights": {"the_vault:skeleton_pirate_t1": 2, "the_vault:skeleton_pirate_t2": 1}},
+        {"level": 65, "weights": {"the_vault:skeleton_pirate_t2": 3, "the_vault:skeleton_pirate_t3": 2, "the_vault:skeleton_pirate_t4": 1}},
+        {"level": 90, "weights": {"the_vault:skeleton_pirate_t3": 3, "the_vault:skeleton_pirate_t4": 2, "the_vault:skeleton_pirate_t5": 1}}
+      ]
+    },
+    "the_vault:blood_skeleton": {
+      "tiers": [
+        "the_vault:blood_skeleton_t0",
+        "the_vault:blood_skeleton_t1",
+        "the_vault:blood_skeleton_t2",
+        "the_vault:blood_skeleton_t3",
+        "the_vault:blood_skeleton_t4",
+        "the_vault:blood_skeleton_t5"
+      ],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:blood_skeleton_t0": 1}},
+        {"level": 20, "weights": {"the_vault:blood_skeleton_t0": 2, "the_vault:blood_skeleton_t1": 1}},
+        {"level": 50, "weights": {"the_vault:blood_skeleton_t2": 2, "the_vault:blood_skeleton_t3": 1}},
+        {"level": 65, "weights": {"the_vault:blood_skeleton_t2": 3, "the_vault:blood_skeleton_t3": 3, "the_vault:blood_skeleton_t4": 1}},
+        {"level": 90, "weights": {"the_vault:blood_skeleton_t3": 3, "the_vault:blood_skeleton_t4": 3, "the_vault:blood_skeleton_t5": 1}},
+        {"level": 100, "weights": {"the_vault:blood_skeleton_t3": 2, "the_vault:blood_skeleton_t4": 2, "the_vault:blood_skeleton_t5": 1}}
+      ]
+    },
+    "the_vault:blood_horde": {
+      "tiers": [
+        "the_vault:blood_horde_t1",
+        "the_vault:blood_horde_t2",
+        "the_vault:blood_horde_t3",
+        "the_vault:blood_horde_t4",
+        "the_vault:blood_horde_t5"
+      ],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:blood_horde_t1": 1}},
+        {"level": 20, "weights": {"the_vault:blood_horde_t1": 3, "the_vault:blood_horde_t2": 2}},
+        {"level": 50, "weights": {"the_vault:blood_horde_t2": 3, "the_vault:blood_horde_t3": 2}},
+        {"level": 65, "weights": {"the_vault:blood_horde_t2": 3, "the_vault:blood_horde_t3": 3, "the_vault:blood_horde_t4": 1}},
+        {"level": 90, "weights": {"the_vault:blood_horde_t3": 3, "the_vault:blood_horde_t4": 3, "the_vault:blood_horde_t5": 1}}
+      ]
+    },
+    "the_vault:cave_skeleton": {
+      "tiers": [
+        "the_vault:t0_cave_skeleton",
+        "the_vault:t1_cave_skeleton",
+        "the_vault:t2_cave_skeleton",
+        "the_vault:t3_cave_skeleton",
+        "the_vault:t4_cave_skeleton",
+        "the_vault:t5_cave_skeleton"
+      ],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:t0_cave_skeleton": 1}},
+        {"level": 20, "weights": {"the_vault:t0_cave_skeleton": 3, "the_vault:t1_cave_skeleton": 2}},
+        {"level": 50, "weights": {"the_vault:t2_cave_skeleton": 3, "the_vault:t3_cave_skeleton": 2}},
+        {"level": 65, "weights": {"the_vault:t2_cave_skeleton": 9, "the_vault:t3_cave_skeleton": 9, "the_vault:t4_cave_skeleton": 4}},
+        {"level": 90, "weights": {"the_vault:t3_cave_skeleton": 13, "the_vault:t4_cave_skeleton": 5, "the_vault:t5_cave_skeleton": 3}}
+      ]
+    },
+    "the_vault:miner_zombie": {
+      "tiers": [
+        "the_vault:miner_zombie_t0",
+        "the_vault:miner_zombie_t1",
+        "the_vault:miner_zombie_t2",
+        "the_vault:miner_zombie_t3",
+        "the_vault:miner_zombie_t4",
+        "the_vault:miner_zombie_t5"
+      ],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:miner_zombie_t0": 1}},
+        {"level": 20, "weights": {"the_vault:miner_zombie_t0": 2, "the_vault:miner_zombie_t1": 1}},
+        {"level": 50, "weights": {"the_vault:miner_zombie_t1": 2, "the_vault:miner_zombie_t2": 1}},
+        {"level": 65, "weights": {"the_vault:miner_zombie_t2": 4, "the_vault:miner_zombie_t3": 4, "the_vault:miner_zombie_t4": 1}},
+        {"level": 90, "weights": {"the_vault:miner_zombie_t3": 4, "the_vault:miner_zombie_t4": 4, "the_vault:miner_zombie_t5": 1}}
+      ]
+    },
+    "the_vault:husk": {
+      "tiers": ["minecraft:husk", "the_vault:t1_husk", "the_vault:t2_husk"],
+      "ladder": [
+        {"level": 0, "weights": {"minecraft:husk": 1}},
+        {"level": 20, "weights": {"minecraft:husk": 3, "the_vault:t1_husk": 1}},
+        {"level": 50, "weights": {"minecraft:husk": 1, "the_vault:t1_husk": 3, "the_vault:t2_husk": 2}},
+        {"level": 65, "weights": {"the_vault:t2_husk": 1, "the_vault:t1_husk": 1}},
+        {"level": 90, "weights": {"the_vault:t1_husk": 1, "the_vault:t2_husk": 4}}
+      ]
+    },
+    "the_vault:mummy": {
+      "tiers": ["the_vault:mummy_t0", "the_vault:mummy_t1", "the_vault:mummy_t2"],
+      "ladder": [
+        {"level": 20, "weights": {"the_vault:mummy_t0": 1}},
+        {"level": 50, "weights": {"the_vault:mummy_t1": 1}},
+        {"level": 65, "weights": {"the_vault:mummy_t2": 1}}
+      ]
+    },
+    "the_vault:skeleton": {
+      "tiers": ["minecraft:skeleton", "the_vault:t1_skeleton", "the_vault:t2_skeleton"],
+      "ladder": [
+        {"level": 0, "weights": {"minecraft:skeleton": 1}},
+        {"level": 20, "weights": {"minecraft:skeleton": 5, "the_vault:t1_skeleton": 2}},
+        {"level": 50, "weights": {"the_vault:t1_skeleton": 3, "the_vault:t2_skeleton": 1}},
+        {"level": 65, "weights": {"the_vault:t2_skeleton": 1}}
+      ]
+    },
+    "the_vault:creeper": {
+      "tiers": ["minecraft:creeper", "the_vault:t1_creeper", "the_vault:t2_creeper", "the_vault:t3_creeper"],
+      "ladder": [
+        {"level": 0, "weights": {"minecraft:creeper": 1}},
+        {"level": 20, "weights": {"minecraft:creeper": 2, "the_vault:t1_creeper": 1}},
+        {"level": 50, "weights": {"the_vault:t1_creeper": 3, "the_vault:t2_creeper": 1}},
+        {"level": 65, "weights": {"the_vault:t2_creeper": 4, "the_vault:t3_creeper": 1}},
+        {"level": 90, "weights": {"the_vault:t3_creeper": 1, "the_vault:t2_creeper": 2}}
+      ]
+    },
+    "the_vault:stray": {
+      "tiers": ["minecraft:stray", "the_vault:t1_stray", "the_vault:t2_stray", "the_vault:t3_stray"],
+      "ladder": [
+        {"level": 0, "weights": {"minecraft:stray": 1}},
+        {"level": 20, "weights": {"minecraft:stray": 5, "the_vault:t1_stray": 2}},
+        {"level": 50, "weights": {"the_vault:t1_stray": 9, "the_vault:t2_stray": 4}},
+        {"level": 65, "weights": {"the_vault:t3_stray": 1, "the_vault:t2_stray": 10}},
+        {"level": 90, "weights": {"the_vault:t3_stray": 1, "the_vault:t2_stray": 2}}
+      ]
+    },
+    "the_vault:winterwalker": {
+      "tiers": [
+        "the_vault:winterwalker_t0",
+        "the_vault:winterwalker_t1",
+        "the_vault:winterwalker_t2",
+        "the_vault:winterwalker_t3",
+        "the_vault:winterwalker_t4",
+        "the_vault:winterwalker_t5"
+      ],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:winterwalker_t0": 1}},
+        {"level": 20, "weights": {"the_vault:winterwalker_t0": 2, "the_vault:winterwalker_t1": 1}},
+        {"level": 50, "weights": {"the_vault:winterwalker_t2": 2, "the_vault:winterwalker_t1": 1}},
+        {"level": 65, "weights": {"the_vault:winterwalker_t2": 2, "the_vault:winterwalker_t3": 2, "the_vault:winterwalker_t4": 1}},
+        {"level": 90, "weights": {"the_vault:winterwalker_t5": 1, "the_vault:winterwalker_t4": 2, "the_vault:winterwalker_t3": 2}}
+      ]
+    },
+    "the_vault:overgrown_zombie": {
+      "tiers": [
+        "the_vault:overgrown_zombie_t0",
+        "the_vault:overgrown_zombie_t1",
+        "the_vault:overgrown_zombie_t2",
+        "the_vault:overgrown_zombie_t3",
+        "the_vault:overgrown_zombie_t4",
+        "the_vault:overgrown_zombie_t5"
+      ],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:overgrown_zombie_t0": 1}},
+        {"level": 20, "weights": {"the_vault:overgrown_zombie_t0": 2, "the_vault:overgrown_zombie_t1": 1}},
+        {"level": 50, "weights": {"the_vault:overgrown_zombie_t1": 1, "the_vault:overgrown_zombie_t2": 2}},
+        {
+          "level": 65,
+          "weights": {"the_vault:overgrown_zombie_t2": 4, "the_vault:overgrown_zombie_t3": 4, "the_vault:overgrown_zombie_t4": 1}
+        },
+        {
+          "level": 90,
+          "weights": {"the_vault:overgrown_zombie_t3": 4, "the_vault:overgrown_zombie_t4": 4, "the_vault:overgrown_zombie_t5": 1}
+        }
+      ]
+    },
+    "the_vault:mushroom": {
+      "tiers": [
+        "the_vault:mushroom_t0",
+        "the_vault:mushroom_t1",
+        "the_vault:mushroom_t2",
+        "the_vault:mushroom_t3",
+        "the_vault:mushroom_t4",
+        "the_vault:mushroom_t5"
+      ],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:mushroom_t0": 1}},
+        {"level": 20, "weights": {"the_vault:mushroom_t0": 2, "the_vault:mushroom_t1": 1}},
+        {"level": 50, "weights": {"the_vault:mushroom_t1": 1, "the_vault:mushroom_t2": 2}},
+        {"level": 65, "weights": {"the_vault:mushroom_t2": 4, "the_vault:mushroom_t3": 4, "the_vault:mushroom_t4": 1}},
+        {"level": 90, "weights": {"the_vault:mushroom_t3": 4, "the_vault:mushroom_t4": 4, "the_vault:mushroom_t5": 1}}
+      ]
+    },
+    "the_vault:wither_skeleton": {
+      "tiers": ["minecraft:wither_skeleton", "the_vault:t1_wither_skeleton", "the_vault:t2_wither_skeleton", "the_vault:t3_wither_skeleton"],
+      "ladder": [
+        {"level": 0, "weights": {"minecraft:wither_skeleton": 1}},
+        {"level": 20, "weights": {"minecraft:wither_skeleton": 3, "the_vault:t1_wither_skeleton": 1}},
+        {"level": 50, "weights": {"the_vault:t1_wither_skeleton": 3, "the_vault:t2_wither_skeleton": 1}},
+        {"level": 65, "weights": {"the_vault:t2_wither_skeleton": 3, "the_vault:t3_wither_skeleton": 1}},
+        {"level": 90, "weights": {"the_vault:t2_wither_skeleton": 1, "the_vault:t3_wither_skeleton": 1}},
+        {"level": 100, "weights": {"the_vault:t2_wither_skeleton": 1, "the_vault:t3_wither_skeleton": 3}}
+      ]
+    },
+    "the_vault:piglin": {
+      "tiers": ["minecraft:piglin", "the_vault:t1_piglin", "the_vault:t2_piglin"],
+      "ladder": [
+        {"level": 0, "weights": {"minecraft:piglin": 1}},
+        {"level": 50, "weights": {"minecraft:piglin": 19, "the_vault:t1_piglin": 2}},
+        {"level": 55, "weights": {"minecraft:piglin": 2, "the_vault:t1_piglin": 1}},
+        {"level": 60, "weights": {"minecraft:piglin": 6, "the_vault:t1_piglin": 17}},
+        {"level": 65, "weights": {"the_vault:t2_piglin": 2, "the_vault:t1_piglin": 19}},
+        {"level": 70, "weights": {"the_vault:t2_piglin": 1, "the_vault:t1_piglin": 2}},
+        {"level": 80, "weights": {"the_vault:t1_piglin": 1, "the_vault:t2_piglin": 1}},
+        {"level": 90, "weights": {"the_vault:t1_piglin": 1, "the_vault:t2_piglin": 4}}
+      ]
+    },
+    "the_vault:plastic_skeleton": {
+      "tiers": ["the_vault:t1_plastic_skeleton", "the_vault:t2_plastic_skeleton", "the_vault:t3_plastic_skeleton"],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:t1_plastic_skeleton": 1}},
+        {"level": 20, "weights": {"the_vault:t1_plastic_skeleton": 3, "the_vault:t2_plastic_skeleton": 1}},
+        {"level": 50, "weights": {"the_vault:t1_plastic_skeleton": 1, "the_vault:t2_plastic_skeleton": 3}},
+        {"level": 65, "weights": {"the_vault:t2_plastic_skeleton": 3, "the_vault:t3_plastic_skeleton": 1}},
+        {"level": 90, "weights": {"the_vault:t2_plastic_skeleton": 1, "the_vault:t3_plastic_skeleton": 3}}
+      ]
+    },
+    "the_vault:plastic_horde": {
+      "tiers": [
+        "the_vault:t1_plastic_horde",
+        "the_vault:t2_plastic_horde",
+        "the_vault:t3_plastic_horde",
+        "the_vault:t4_plastic_horde",
+        "the_vault:t5_plastic_horde"
+      ],
+      "ladder": [
+        {"level": 0, "weights": {"the_vault:t1_plastic_horde": 1}},
+        {"level": 20, "weights": {"the_vault:t1_plastic_horde": 5, "the_vault:t2_plastic_horde": 2}},
+        {"level": 40, "weights": {"the_vault:t1_plastic_horde": 2, "the_vault:t2_plastic_horde": 5, "the_vault:t3_plastic_horde": 1}},
+        {"level": 60, "weights": {"the_vault:t2_plastic_horde": 4, "the_vault:t3_plastic_horde": 5, "the_vault:t4_plastic_horde": 1}},
+        {"level": 80, "weights": {"the_vault:t3_plastic_horde": 3, "the_vault:t4_plastic_horde": 5, "the_vault:t5_plastic_horde": 2}},
+        {"level": 100, "weights": {"the_vault:t4_plastic_horde": 2, "the_vault:t5_plastic_horde": 5}}
+      ]
+    }
+  }
+}

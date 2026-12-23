@@ -1,269 +1,594 @@
 {
     "tile_processors": [
         {
-            "type": "weighted_target",
-            "target": "the_vault:placeholder[type=objective]",
-            "output": [
+            "type": "leveled",
+            "levels": [
                 {
-                    "block": "the_vault:dragon_room_controller",
-                    "renderer": {
-                        "coreColor": "0xd6940f",
-                        "glyphColor": "0xd6940f",
-                        "particleColor": "0xd6940f"
-                    },
-                    "zone": {
-                        "min": [-23, -5, -23],
-                        "max": [23, 41, 23]
-                    },
-                    "curses": [
-                    ],
-                    "maxWaves": 4,
-                    "goblinVariants": [
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:placeholder[type=objective]",
+                    "output": [
                         {
-                            "variant": {
-                                "entityNbt": {
-                                    "GoblinType": "GOLD"
-                                },
-                                "dropLootTable": "the_vault:dragon_goblin/gold",
-                                "attributeOverrides": [
-                                    {
-                                        "name": "minecraft:generic.max_health",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 1.0,
-                                            "max": 1.0,
-                                            "step": 0.1
-                                        },
-                                        "operator": "MULTIPLY_TOTAL"
-                                    },
-                                    {
-                                        "name": "minecraft:generic.movement_speed",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 0.2,
-                                            "max": 0.3,
-                                            "step": 0.01
-                                        },
-                                        "operator": "MULTIPLY_TOTAL"
-                                    }
+                            "block": "the_vault:dragon_room_controller",
+                            "renderer": {
+                                "coreColor": "0xd6940f",
+                                "glyphColor": "0xd6940f",
+                                "particleColor": "0xd6940f"
+                            },
+                            "zone": {
+                                "min": [
+                                    -23,
+                                    -5,
+                                    -23
+                                ],
+                                "max": [
+                                    23,
+                                    41,
+                                    23
                                 ]
                             },
-                            "weight": 100
-                        },
-                        {
-                            "variant": {
-                                "entityNbt": {
-                                    "GoblinType": "GEAR"
-                                },
-                                "dropLootTable": "the_vault:dragon_goblin/gear",
-                                "attributeOverrides": [
-                                    {
-                                        "name": "minecraft:generic.max_health",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 0.2,
-                                            "max": 0.3,
-                                            "step": 0.1
+                            "curses": [
+                                "the_vault:nullify_area_of_effect"
+                            ],
+                            "maxWaves": 4,
+                            "goblinVariants": [
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "GOLD"
                                         },
-                                        "operator": "MULTIPLY_TOTAL"
+                                        "dropLootTable": "the_vault:dragon_goblin/gold",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 1.0,
+                                                    "max": 1.0,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.2,
+                                                    "max": 0.3,
+                                                    "step": 0.01
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
                                     },
-                                    {
-                                        "name": "minecraft:generic.movement_speed",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 0.25,
-                                            "max": 0.35,
-                                            "step": 0.01
-                                        },
-                                        "operator": "MULTIPLY_TOTAL"
-                                    }
-                                ]
-                            },
-                            "weight": 50
-                        },
-                        {
-                            "variant": {
-                                "entityNbt": {
-                                    "GoblinType": "JEWEL"
+                                    "weight": 100
                                 },
-                                "dropLootTable": "the_vault:dragon_goblin/jewel",
-                                "attributeOverrides": [
-                                    {
-                                        "name": "minecraft:generic.max_health",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 1.0,
-                                            "max": 1.2,
-                                            "step": 0.1
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "GEAR"
                                         },
-                                        "operator": "MULTIPLY_TOTAL"
+                                        "dropLootTable": "the_vault:dragon_goblin/gear",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.2,
+                                                    "max": 0.3,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.25,
+                                                    "max": 0.35,
+                                                    "step": 0.01
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
                                     },
-                                    {
-                                        "name": "minecraft:generic.movement_speed",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 0.4,
-                                            "max": 0.5,
-                                            "step": 0.01
-                                        },
-                                        "operator": "MULTIPLY_TOTAL"
-                                    }
-                                ]
-                            },
-                            "weight": 50
-                        },
-                        {
-                            "variant": {
-                                "entityNbt": {
-                                    "GoblinType": "SOUL"
+                                    "weight": 50
                                 },
-                                "dropLootTable": "the_vault:dragon_goblin/soul",
-                                "attributeOverrides": [
-                                    {
-                                        "name": "minecraft:generic.max_health",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 0.8,
-                                            "max": 1.0,
-                                            "step": 0.1
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "JEWEL"
                                         },
-                                        "operator": "MULTIPLY_TOTAL"
+                                        "dropLootTable": "the_vault:dragon_goblin/jewel",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 1.0,
+                                                    "max": 1.2,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.4,
+                                                    "max": 0.5,
+                                                    "step": 0.01
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
                                     },
-                                    {
-                                        "name": "minecraft:generic.movement_speed",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 0.4,
-                                            "max": 0.6,
-                                            "step": 0.1
-                                        },
-                                        "operator": "MULTIPLY_TOTAL"
-                                    }
-                                ]
-                            },
-                            "weight": 25
-                        },
-                        {
-                            "variant": {
-                                "entityNbt": {
-                                    "GoblinType": "CARDS"
+                                    "weight": 50
                                 },
-                                "dropLootTable": "the_vault:dragon_goblin/cards",
-                                "attributeOverrides": [
-                                    {
-                                        "name": "minecraft:generic.max_health",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 2.0,
-                                            "max": 3.0,
-                                            "step": 0.1
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "SOUL"
                                         },
-                                        "operator": "MULTIPLY_TOTAL"
+                                        "dropLootTable": "the_vault:dragon_goblin/soul",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.8,
+                                                    "max": 1.0,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.4,
+                                                    "max": 0.6,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
                                     },
-                                    {
-                                        "name": "minecraft:generic.movement_speed",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 0.4,
-                                            "max": 0.6,
-                                            "step": 0.1
-                                        },
-                                        "operator": "MULTIPLY_TOTAL"
-                                    }
-                                ]
-                            },
-                            "weight": 25
-                        },
-                        {
-                            "variant": {
-                                "entityNbt": {
-                                    "GoblinType": "UNIQUE"
+                                    "weight": 25
                                 },
-                                "dropLootTable": "the_vault:dragon_goblin/unique",
-                                "attributeOverrides": [
-                                    {
-                                        "name": "minecraft:generic.max_health",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 10.0,
-                                            "max": 20.0,
-                                            "step": 0.1
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "UNIQUE"
                                         },
-                                        "operator": "MULTIPLY_TOTAL"
+                                        "dropLootTable": "the_vault:dragon_goblin/unique",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 10.0,
+                                                    "max": 20.0,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.7,
+                                                    "max": 1.0,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
                                     },
-                                    {
-                                        "name": "minecraft:generic.movement_speed",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 0.7,
-                                            "max": 1.0,
-                                            "step": 0.1
+                                    "weight": 6
+                                },
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "FRUIT"
                                         },
-                                        "operator": "MULTIPLY_TOTAL"
-                                    }
+                                        "dropLootTable": "the_vault:dragon_goblin/fruit",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 2.5,
+                                                    "max": 3.5,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.6,
+                                                    "max": 0.8,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
+                                    },
+                                    "weight": 10
+                                }
+                            ],
+                            "completionAction": "dragon_success",
+                            "breathOrigins": [
+                                [
+                                    -22,
+                                    22,
+                                    0
+                                ],
+                                [
+                                    22,
+                                    22,
+                                    0
+                                ],
+                                [
+                                    0,
+                                    22,
+                                    -22
+                                ],
+                                [
+                                    0,
+                                    22,
+                                    22
                                 ]
-                            },
+                            ],
+                            "spawnPositions": [
+                                {
+                                    "position": [
+                                        -22,
+                                        -1,
+                                        0
+                                    ],
+                                    "key": "uno"
+                                },
+                                {
+                                    "position": [
+                                        22,
+                                        -1,
+                                        0
+                                    ],
+                                    "key": "thry"
+                                },
+                                {
+                                    "position": [
+                                        0,
+                                        -1,
+                                        -22
+                                    ],
+                                    "key": "two"
+                                },
+                                {
+                                    "position": [
+                                        0,
+                                        -1,
+                                        22
+                                    ],
+                                    "key": "four"
+                                }
+                            ],
+                            "ticksLeft": 3600,
                             "weight": 1
-                        },
+                        }
+                    ]
+                },
+                {
+                    "level": 50,
+                    "type": "weighted_target",
+                    "target": "the_vault:placeholder[type=objective]",
+                    "output": [
                         {
-                            "variant": {
-                                "entityNbt": {
-                                    "GoblinType": "FRUIT"
-                                },
-                                "dropLootTable": "the_vault:dragon_goblin/fruit",
-                                "attributeOverrides": [
-                                    {
-                                        "name": "minecraft:generic.max_health",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 2.5,
-                                            "max": 3.5,
-                                            "step": 0.1
-                                        },
-                                        "operator": "MULTIPLY_TOTAL"
-                                    },
-                                    {
-                                        "name": "minecraft:generic.movement_speed",
-                                        "roll": {
-                                            "type": "uniformed_step",
-                                            "min": 0.6,
-                                            "max": 0.8,
-                                            "step": 0.1
-                                        },
-                                        "operator": "MULTIPLY_TOTAL"
-                                    }
+                            "block": "the_vault:dragon_room_controller",
+                            "renderer": {
+                                "coreColor": "0xd6940f",
+                                "glyphColor": "0xd6940f",
+                                "particleColor": "0xd6940f"
+                            },
+                            "zone": {
+                                "min": [
+                                    -23,
+                                    -5,
+                                    -23
+                                ],
+                                "max": [
+                                    23,
+                                    41,
+                                    23
                                 ]
                             },
-                            "weight": 10
+                            "curses": [
+                                "the_vault:nullify_area_of_effect"
+                            ],
+                            "maxWaves": 4,
+                            "goblinVariants": [
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "GOLD"
+                                        },
+                                        "dropLootTable": "the_vault:dragon_goblin/gold",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 1.0,
+                                                    "max": 1.0,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.2,
+                                                    "max": 0.3,
+                                                    "step": 0.01
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
+                                    },
+                                    "weight": 100
+                                },
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "GEAR"
+                                        },
+                                        "dropLootTable": "the_vault:dragon_goblin/gear",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.2,
+                                                    "max": 0.3,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.25,
+                                                    "max": 0.35,
+                                                    "step": 0.01
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
+                                    },
+                                    "weight": 50
+                                },
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "JEWEL"
+                                        },
+                                        "dropLootTable": "the_vault:dragon_goblin/jewel",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 1.0,
+                                                    "max": 1.2,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.4,
+                                                    "max": 0.5,
+                                                    "step": 0.01
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
+                                    },
+                                    "weight": 50
+                                },
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "SOUL"
+                                        },
+                                        "dropLootTable": "the_vault:dragon_goblin/soul",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.8,
+                                                    "max": 1.0,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.4,
+                                                    "max": 0.6,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
+                                    },
+                                    "weight": 25
+                                },
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "CARDS"
+                                        },
+                                        "dropLootTable": "the_vault:dragon_goblin/cards",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 2.0,
+                                                    "max": 3.0,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.4,
+                                                    "max": 0.6,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
+                                    },
+                                    "weight": 25
+                                },
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "UNIQUE"
+                                        },
+                                        "dropLootTable": "the_vault:dragon_goblin/unique",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 10.0,
+                                                    "max": 20.0,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.7,
+                                                    "max": 1.0,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
+                                    },
+                                    "weight": 6
+                                },
+                                {
+                                    "variant": {
+                                        "entityNbt": {
+                                            "GoblinType": "FRUIT"
+                                        },
+                                        "dropLootTable": "the_vault:dragon_goblin/fruit",
+                                        "attributeOverrides": [
+                                            {
+                                                "name": "minecraft:generic.max_health",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 2.5,
+                                                    "max": 3.5,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            },
+                                            {
+                                                "name": "minecraft:generic.movement_speed",
+                                                "roll": {
+                                                    "type": "uniformed_step",
+                                                    "min": 0.6,
+                                                    "max": 0.8,
+                                                    "step": 0.1
+                                                },
+                                                "operator": "MULTIPLY_TOTAL"
+                                            }
+                                        ]
+                                    },
+                                    "weight": 10
+                                }
+                            ],
+                            "completionAction": "dragon_success",
+                            "breathOrigins": [
+                                [
+                                    -22,
+                                    22,
+                                    0
+                                ],
+                                [
+                                    22,
+                                    22,
+                                    0
+                                ],
+                                [
+                                    0,
+                                    22,
+                                    -22
+                                ],
+                                [
+                                    0,
+                                    22,
+                                    22
+                                ]
+                            ],
+                            "spawnPositions": [
+                                {
+                                    "position": [
+                                        -22,
+                                        -1,
+                                        0
+                                    ],
+                                    "key": "uno"
+                                },
+                                {
+                                    "position": [
+                                        22,
+                                        -1,
+                                        0
+                                    ],
+                                    "key": "thry"
+                                },
+                                {
+                                    "position": [
+                                        0,
+                                        -1,
+                                        -22
+                                    ],
+                                    "key": "two"
+                                },
+                                {
+                                    "position": [
+                                        0,
+                                        -1,
+                                        22
+                                    ],
+                                    "key": "four"
+                                }
+                            ],
+                            "ticksLeft": 3600,
+                            "weight": 1
                         }
-                    ],
-                    "completionAction": "dragon_success",
-                    "breathOrigins": [
-                        [-22, 22, 0],
-                        [22, 22, 0],
-                        [0, 22, -22],
-                        [0, 22, 22]
-                    ],
-                    "spawnPositions": [
-                        {
-                            "position": [-22, -1, 0],
-                            "key": "uno"
-                        },
-                        {
-                            "position": [22, -1, 0],
-                            "key": "thry"
-                        },
-                        {
-                            "position": [0, -1, -22],
-                            "key": "two"
-                        },
-                        {
-                            "position": [0, -1, 22],
-                            "key": "four"
-                        }
-                    ],
-                    "ticksLeft": 3600,
-                    "weight": 1
+                    ]
                 }
             ]
         },

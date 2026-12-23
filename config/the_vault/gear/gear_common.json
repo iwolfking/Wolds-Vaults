@@ -1,5 +1,5 @@
 {
-  "legendaryModifierChance": 0.02,
+  "legendaryModifierChance": 0.03,
   "craftingPotentialRanges": {
     "SCRAPPY": {
       "min": 48,
@@ -22,13 +22,20 @@
       "max": 280
     }
   },
-  "swapCooldown": 400,
+  "swapCooldown": 100,
+  "swapCooldownOverrides": {
+    "minecraft:elytra": 400
+  },
   "swapItems": {
     "FEET": [
+      "the_vault:boots"
     ],
     "CHEST": [
+      "the_vault:chestplate",
+      "minecraft:elytra"
     ],
     "LEGS": [
+      "the_vault:leggings"
     ],
     "OFFHAND": [
       "the_vault:focus",
@@ -37,12 +44,10 @@
       "the_vault:idol_benevolent",
       "the_vault:idol_malevolence",
       "the_vault:idol_timekeeper",
-      "the_vault:idol_omniscient",
-      "the_vault:plushie",
-      "the_vault:loot_sack",
-      "create:extendo_grip"
+      "the_vault:idol_omniscient"
     ],
     "HEAD": [
+      "the_vault:helmet"
     ]
   }
 }

@@ -844,6 +844,62 @@
       "tile": "the_vault:placeholder[type=coin_stacks,facing=up]{Hidden:1b}",
       "count": 12
     },
+    "gilded_chest_lab": {
+      "type": "tile_reward",
+      "name": "Gilded Chests",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=gilded_chest,facing=up]{Hidden:1b,template_tags:[\"no_trap\"]}",
+      "count": 20
+    },
+    "ornate_chest_lab": {
+      "type": "tile_reward",
+      "name": "Ornate Chests",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=ornate_chest,facing=up]{Hidden:1b,template_tags:[\"no_trap\"]}",
+      "count": 20
+    },
+    "living_chest_lab": {
+      "type": "tile_reward",
+      "name": "Living Chests",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=living_chest,facing=up]{Hidden:1b,template_tags:[\"no_trap\"]}",
+      "count": 20
+    },
+    "coin_pile_lab": {
+      "type": "tile_reward",
+      "name": "Coin Piles",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=coin_stacks,facing=up]{Hidden:1b}",
+      "count": 24
+    },
+    "gilded_chest_five": {
+      "type": "tile_reward",
+      "name": "Gilded Chests",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=gilded_chest,facing=up]{Hidden:1b,template_tags:[\"no_trap\"]}",
+      "count": 5
+    },
+    "ornate_chest_five": {
+      "type": "tile_reward",
+      "name": "Ornate Chests",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=ornate_chest,facing=up]{Hidden:1b,template_tags:[\"no_trap\"]}",
+      "count": 5
+    },
+    "living_chest_five": {
+      "type": "tile_reward",
+      "name": "Living Chests",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=living_chest,facing=up]{Hidden:1b,template_tags:[\"no_trap\"]}",
+      "count": 5
+    },
+    "coin_pile_five": {
+      "type": "tile_reward",
+      "name": "Coin Piles",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=coin_stacks,facing=up]{Hidden:1b}",
+      "count": 6
+    },
     "living_chest": {
       "type": "tile_reward",
 	    "name": "Living Chests",
@@ -1015,6 +1071,36 @@
       "count": 1,
       "spawner": "ground"
     },
+    "add_grenadier": {
+      "type": "mob_spawn",
+      "name": "Grenadier",
+      "entity": {
+        "id": "the_vault:grenadier",
+        "Tags": ["no_champion", "ethereal_immune"],
+        "modifierImmunity": [
+          "#the_vault:modifier_type/mob_frenzy",
+          "#the_vault:modifier_type/mob_attribute",
+          "#the_vault:modifier_type/entity_effect"
+        ]
+      },
+      "count": 1,
+      "spawner": "ground"
+    },
+    "add_illusioner": {
+      "type": "mob_spawn",
+      "name": "Illusioner",
+      "entity": {
+        "id": "minecraft:illusioner",
+        "Tags": ["no_champion", "ethereal_immune"],
+        "modifierImmunity": [
+          "#the_vault:modifier_type/mob_frenzy",
+          "#the_vault:modifier_type/mob_attribute",
+          "#the_vault:modifier_type/entity_effect"
+        ]
+      },
+      "count": 1,
+      "spawner": "ground"
+    },
     "add_zombie": {
       "type": "mob_spawn",
       "entity": {
@@ -1160,7 +1246,6 @@
           { "value": "swarmwalkers", "weight": 2 },
           { "value": "stormcrown", "weight": 2 },
           { "value": "inflated_justice", "weight": 2 },
-          { "value": "raid_rock_infinite", "weight": 40 },
           { "value": "double_everything", "weight": 4 }
         ]
         },
@@ -1207,83 +1292,63 @@
           { "value": "swarmwalkers", "weight": 2 },
           { "value": "stormcrown", "weight": 2 },
           { "value": "inflated_justice", "weight": 2 },
-          { "value": "raid_rock_infinite", "weight": 40 },
           { "value": "double_everything", "weight": 4 }
           ]
         }
       ]
     },
+    "raid_wooden_chests": {
+      "type": "tile_reward",
+      "name": "Wooden Chests",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=wooden_chest,facing=up]{Hidden:1b,template_tags:[\"no_trap\"]}",
+      "count": { "type": "uniform", "min": 14, "max": 22 }
+    },
+    "raid_gilded_chests": {
+      "type": "tile_reward",
+      "name": "Gilded Chests",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=gilded_chest,facing=up]{Hidden:1b,template_tags:[\"no_trap\"]}",
+      "count": { "type": "uniform", "min": 10, "max": 15 }
+    },
+    "raid_ornate_chests": {
+      "type": "tile_reward",
+      "name": "Ornate Chests",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=ornate_chest,facing=up]{Hidden:1b,template_tags:[\"no_trap\"]}",
+      "count": { "type": "uniform", "min": 10, "max": 15 }
+    },
+    "raid_living_chests": {
+      "type": "tile_reward",
+      "name": "Living Chests",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=living_chest,facing=up]{Hidden:1b,template_tags:[\"no_trap\"]}",
+      "count": { "type": "uniform", "min": 10, "max": 15 }
+    },
+    "raid_coin_piles": {
+      "type": "tile_reward",
+      "name": "Coin Piles",
+      "textColor": "0xFFfff0a9",
+      "tile": "the_vault:placeholder[type=coin_stacks,facing=up]{Hidden:1b}",
+      "count": { "type": "uniform", "min": 18, "max": 30 }
+    },
     "positive_base": {
       "type": "pool",
       "levels": [
         { "level": 0, "pool": [
-          { "value": "gilded_chest", "weight": 100 },
-          { "value": "gilded_chest_big", "weight": 100 },
-          { "value": "ornate_chest", "weight": 100 },
-          { "value": "ornate_chest_big", "weight": 100 },
-          { "value": "living_chest", "weight": 100 },
-          { "value": "living_chest_big", "weight": 100 },
-          { "value": "wooden_chest", "weight": 100 },
-          { "value": "wooden_chest_big", "weight": 100 },
-          { "value": "coin_pile", "weight": 100 },
-          { "value": "coin_pile_big", "weight": 100 },
-          { "value": "rare_helmet", "weight": 40 },
-          { "value": "rare_chestplate", "weight": 40 },
-          { "value": "rare_leggings", "weight": 40 },
-          { "value": "rare_boots", "weight": 40 },
-          { "value": "rare_sword", "weight": 40 },
-          { "value": "rare_axe", "weight": 40 },
-          { "value": "rare_shield", "weight": 40 },
-          { "value": "rare_focus", "weight": 40 },
-          { "value": "rare_wand", "weight": 40 },
-          { "value": "jewel_pouch", "weight": 100 },
-          { "value": "leg_helmet", "weight": 2 },
-          { "value": "leg_chestplate", "weight": 2 },
-          { "value": "leg_leggings", "weight": 2 },
-          { "value": "leg_boots", "weight": 2 },
-          { "value": "leg_sword", "weight": 2 },
-          { "value": "leg_axe", "weight": 2 },
-          { "value": "leg_shield", "weight": 2 },
-          { "value": "leg_wand", "weight": 2 },
-          { "value": "leg_focus", "weight": 2 },
-          { "value": "raid_rock", "weight": 40 }
+          { "value": "raid_wooden_chests", "weight": 100 },
+          { "value": "raid_gilded_chests", "weight": 100 },
+          { "value": "raid_ornate_chests", "weight": 100 },
+          { "value": "raid_living_chests", "weight": 100 },
+          { "value": "raid_coin_piles", "weight": 100 }
         ]
         },
         { "level": 50, "pool": [
-          { "value": "gilded_chest", "weight": 100 },
-          { "value": "gilded_chest_big", "weight": 100 },
-          { "value": "ornate_chest", "weight": 100 },
-          { "value": "ornate_chest_big", "weight": 100 },
-          { "value": "living_chest", "weight": 100 },
-          { "value": "living_chest_big", "weight": 100 },
-          { "value": "wooden_chest", "weight": 100 },
-          { "value": "wooden_chest_big", "weight": 100 },
-          { "value": "coin_pile", "weight": 100 },
-          { "value": "coin_pile_big", "weight": 100 },
-          { "value": "rare_helmet", "weight": 40 },
-          { "value": "rare_chestplate", "weight": 40 },
-          { "value": "rare_leggings", "weight": 40 },
-          { "value": "rare_boots", "weight": 40 },
-          { "value": "rare_sword", "weight": 40 },
-          { "value": "rare_axe", "weight": 40 },
-          { "value": "rare_shield", "weight": 40 },
-          { "value": "rare_focus", "weight": 40 },
-          { "value": "rare_wand", "weight": 40 },
-          { "value": "jewel_pouch", "weight": 100 },
-          { "value": "pyretic_focus", "weight": 50 },
-          { "value": "empowered_chaotic_focus", "weight": 70 },
-          { "value": "resource_booster_pack", "weight": 50 },
-          { "value": "arcane_booster_pack", "weight": 30 },
-          { "value": "leg_helmet", "weight": 2 },
-          { "value": "leg_chestplate", "weight": 2 },
-          { "value": "leg_leggings", "weight": 2 },
-          { "value": "leg_boots", "weight": 2 },
-          { "value": "leg_sword", "weight": 2 },
-          { "value": "leg_axe", "weight": 2 },
-          { "value": "leg_shield", "weight": 2 },
-          { "value": "leg_wand", "weight": 2 },
-          { "value": "leg_focus", "weight": 2 },
-          { "value": "raid_rock", "weight": 40 }
+          { "value": "raid_wooden_chests", "weight": 100 },
+          { "value": "raid_gilded_chests", "weight": 100 },
+          { "value": "raid_ornate_chests", "weight": 100 },
+          { "value": "raid_living_chests", "weight": 100 },
+          { "value": "raid_coin_piles", "weight": 100 }
           ]
         }
       ]
@@ -1327,12 +1392,10 @@
       "type": "pool",
       "levels": [
         { "level": 0, "pool": [
-          { "value": "gilded_chest_big", "weight": 100 },
-          { "value": "ornate_chest_big", "weight": 100 },
-          { "value": "living_chest_big", "weight": 100 },
-          { "value": "coin_pile_big", "weight": 100 },
-          { "value": "cryonic_focus", "weight": 80 },
-          { "value": "empowered_chaotic_focus", "weight": 40 }
+          { "value": "gilded_chest_lab", "weight": 100 },
+          { "value": "ornate_chest_lab", "weight": 100 },
+          { "value": "living_chest_lab", "weight": 100 },
+          { "value": "coin_pile_lab", "weight": 100 }
           ]
         }
       ]
@@ -1418,12 +1481,39 @@
       "type": "pool",
       "levels": [
         { "level": 0, "pool": [
-          { "value": "gilded_chest_big", "weight": 100 },
-          { "value": "ornate_chest_big", "weight": 100 },
-          { "value": "living_chest_big", "weight": 100 },
-          { "value": "coin_pile_big", "weight": 100 }
+          { "value": "gilded_chest_five", "weight": 100 },
+          { "value": "ornate_chest_five", "weight": 100 },
+          { "value": "living_chest_five", "weight": 100 },
+          { "value": "coin_pile_five", "weight": 100 }
         ] }
       ]
+    },
+    "memory_chests": {
+      "type": "pool",
+      "levels": [
+        { "level": 0, "pool": [
+          { "value": "gilded_chest_five", "weight": 100 },
+          { "value": "ornate_chest_five", "weight": 100 },
+          { "value": "living_chest_five", "weight": 100 },
+          { "value": "coin_pile_five", "weight": 100 }
+        ] }
+      ]
+    },
+    "memory_unique": {
+      "type": "pool",
+      "levels": [
+        { "level": 0, "pool": [
+          { "value": "nothing", "weight": 118 },
+          { "value": "frostwarden", "weight": 10 },
+          { "value": "quickstone", "weight": 10 },
+          { "value": "ender_rings", "weight": 10 },
+          { "value": "broodmother", "weight": 10 },
+          { "value": "sweetheart", "weight": 10 }
+        ] }
+      ]
+    },
+    "nothing": {
+      "type": "group"
     },
     "positive_temple": {
       "type": "pool",

@@ -1,47 +1,47 @@
 {
-  "tile_processors": [
-    {
-      "type": "reference",
-      "id": "the_vault:generic/spawners/potion_trap1"
-    },
-    {
-      "type": "leveled",
-      "levels": [
+    "tile_processors": [
         {
-          "level": 0,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { Mode: 0 } } }": 1
-          }
-        }
-      ]
-    },
-    {
-      "type": "leveled",
-      "levels": [
+            "type": "reference",
+            "id": "the_vault:generic/spawners/potion_trap1"
+        },
         {
-          "level": 0,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { Attempts: 1 } } }": 1
-          }
-        }
-      ]
-    },
-    {
-      "type": "leveled",
-      "levels": [
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{trigger:\"pulse\"}": 1
+                    }
+                }
+            ]
+        },
         {
-          "level": 0,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { PlayerRadius: 4 } } }": 1
-          }
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:1}": 1
+                    }
+                }
+            ]
+        },
+        {
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{wake_radius:4}": 1
+                    }
+                }
+            ]
         }
-      ]
-    }
-  ]
+    ]
 }

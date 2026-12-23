@@ -2,15 +2,162 @@
     "tile_processors": [
         {
             "type": "reference",
-            "id": "the_vault:crystal_caves/ore_placeholder"
-        },
-        {
-            "type": "reference",
             "id": "the_vault:generic/room_base"
         },
         {
-          "type": "reference",
-          "id": "the_vault:generic/challenge_elite_spawners"
+            "type": "reference",
+            "id": "the_vault:generic/challenge_elite_spawners"
+        },
+        {
+            "type": "weighted_target",
+            "target": "the_vault:placeholder[type=objective]",
+            "output": [
+                {
+                    "block": "the_vault:crystal_caves_controller",
+                    "renderer": {
+                        "coreColor": "0xB57BFF",
+                        "glyphColor": "0xB57BFF",
+                        "particleColor": "0xB57BFF"
+                    },
+                    "surgery": {
+                        "breakTicks": [
+                            20,
+                            12,
+                            7,
+                            4,
+                            2
+                        ],
+                        "lifeBasePops": 12,
+                        "lifeTailMeanPops": 22.0,
+                        "redMinPops": 2,
+                        "redMaxPops": 8,
+                        "redBurstOres": 3,
+                        "valuableBase": 0.1,
+                        "valuableSlope": 0.002,
+                        "valuableCap": 0.15,
+                        "valuableScale": 1.0,
+                        "levelFloor": 0.3,
+                        "chromaticShare": 0.07,
+                        "echoStartPop": 30,
+                        "echoSlope": 0.003333,
+                        "echoCap": 0.5,
+                        "redEchoMultiplier": 2.0,
+                        "redEchoCap": 0.6,
+                        "redLifeShare": 0.1667,
+                        "sounds": {
+                            "perfect": {
+                                "sound": "the_vault:crystal_caves_perfect",
+                                "volume": 1.0,
+                                "pitch": 1.0
+                            },
+                            "so_close": {
+                                "sound": "the_vault:crystal_caves_so_close",
+                                "volume": 1.0,
+                                "pitch": 1.0
+                            },
+                            "too_early": {
+                                "sound": "the_vault:crystal_caves_too_early",
+                                "volume": 1.0,
+                                "pitch": 1.0
+                            },
+                            "weak": {
+                                "sound": "the_vault:crystal_caves_weak",
+                                "volume": 1.0,
+                                "pitch": 1.0
+                            },
+                            "too_greedy": {
+                                "sound": "the_vault:crystal_caves_too_greedy",
+                                "volume": 1.0,
+                                "pitch": 1.0
+                            },
+                            "stage_yellow": {
+                                "sound": "minecraft:block.note_block.pling",
+                                "volume": 0.7,
+                                "pitch": 1.0
+                            },
+                            "stage_orange": {
+                                "sound": "minecraft:block.note_block.pling",
+                                "volume": 0.7,
+                                "pitch": 1.26
+                            },
+                            "stage_red": {
+                                "sound": "minecraft:block.note_block.pling",
+                                "volume": 0.7,
+                                "pitch": 1.5
+                            },
+                            "jackpot": {
+                                "sound": "minecraft:ui.toast.challenge_complete",
+                                "volume": 1.0,
+                                "pitch": 1.0
+                            }
+                        },
+                        "valuableOres": {
+                            "the_vault:ore_benitoite[type=vault_stone,generated=true]": 80,
+                            "the_vault:ore_alexandrite[type=vault_stone,generated=true]": 40,
+                            "the_vault:ore_painite[type=vault_stone,generated=true]": 40,
+                            "the_vault:ore_larimar[type=vault_stone,generated=true]": 40,
+                            "the_vault:ore_black_opal[type=vault_stone,generated=true]": 10,
+                            "the_vault:ore_iskallium[type=vault_stone,generated=true]": 3,
+                            "the_vault:ore_gorginite[type=vault_stone,generated=true]": 3,
+                            "the_vault:ore_ashium[type=vault_stone,generated=true]": 3,
+                            "the_vault:ore_sparkletine[type=vault_stone,generated=true]": 3,
+                            "the_vault:ore_bomignite[type=vault_stone,generated=true]": 3,
+                            "the_vault:ore_tubium[type=vault_stone,generated=true]": 3,
+                            "the_vault:ore_upaline[type=vault_stone,generated=true]": 3,
+                            "the_vault:ore_xenium[type=vault_stone,generated=true]": 3,
+                            "the_vault:ore_petzanite[type=vault_stone,generated=true]": 3
+                        },
+                        "echoOre": "the_vault:ore_echo[type=vault_stone,generated=true]",
+                        "chromaticOre": "the_vault:raw_chromatic_iron_block",
+                        "breakableBlocks": [
+                            "auxiliaryblocks:blue_frameless_glass",
+                            "auxiliaryblocks:blue_crystal",
+                            "auxiliaryblocks:cyan_gelatin",
+                            "auxiliaryblocks:lime_frameless_glass",
+                            "auxiliaryblocks:green_crystal",
+                            "auxiliaryblocks:lime_gelatin",
+                            "auxiliaryblocks:magenta_frameless_glass",
+                            "auxiliaryblocks:violet_crystal",
+                            "auxiliaryblocks:magenta_gelatin",
+                            "auxiliaryblocks:yellow_frameless_glass",
+                            "auxiliaryblocks:yellow_crystal",
+                            "auxiliaryblocks:yellow_gelatin",
+                            "auxiliaryblocks:orange_frameless_glass",
+                            "auxiliaryblocks:orange_crystal",
+                            "auxiliaryblocks:orange_gelatin",
+                            "auxiliaryblocks:red_frameless_glass",
+                            "auxiliaryblocks:red_crystal",
+                            "auxiliaryblocks:red_gelatin"
+                        ]
+                    },
+                    "caveIn": {
+                        "mobsMin": 2,
+                        "mobsMax": 3,
+                        "rocks": 5,
+                        "rockRadius": 1.5,
+                        "rockSpread": 4.0,
+                        "rockTelegraphTicks": 30,
+                        "rockDamagePercent": 15.0,
+                        "hitHeight": 3.0
+                    },
+                    "jackpot": {
+                        "crystalPool": "the_vault:crystal_caves_jackpot",
+                        "perfectShare": 0.3,
+                        "crystals": {
+                            "type": "uniform",
+                            "min": 2,
+                            "max": 4
+                        },
+                        "infusionDust": {
+                            "type": "uniform",
+                            "min": 2,
+                            "max": 4
+                        }
+                    },
+                    "pileRadius": 7,
+                    "weight": 1
+                }
+            ]
         }
     ],
     "entity_processors": [],

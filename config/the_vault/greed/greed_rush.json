@@ -1,8 +1,9 @@
 {
   "baseVaultTimeTicks": 18000,
   "cashoutObjectiveProbability": 0.1,
-  "targetIncreasePerBar": 0.5,
-  "mobValueIncreasePerBar": 0.15,
+  "targetIncreasePerBar": 0.3,
+  "targetIncreasePerExtraPlayer": 0.5,
+  "mobValueIncreasePerBar": 0.0,
   "mobHealthAtGreedTierZero": 8.0,
   "mobHealthOverridesByGreedTier": {
     "1": 4.0,
@@ -75,8 +76,8 @@
       "target": [
         {
           "value": {
-            "min": 1125,
-            "max": 1375,
+            "min": 1406,
+            "max": 1719,
             "type": "uniform"
           },
           "weight": 1.0
@@ -85,16 +86,16 @@
       "woodenChest": [
         {
           "value": {
-            "min": 1,
-            "max": 2,
+            "min": 2,
+            "max": 7,
             "type": "uniform"
           },
-          "weight": 9.0
+          "weight": 19.0
         },
         {
           "value": {
-            "min": 4,
-            "max": 8,
+            "min": 9,
+            "max": 18,
             "type": "uniform"
           },
           "weight": 1.0
@@ -103,16 +104,16 @@
       "livingChest": [
         {
           "value": {
-            "min": 2,
-            "max": 4,
+            "min": 4,
+            "max": 22,
             "type": "uniform"
           },
           "weight": 19.0
         },
         {
           "value": {
-            "min": 20,
-            "max": 30,
+            "min": 30,
+            "max": 50,
             "type": "uniform"
           },
           "weight": 1.0
@@ -121,16 +122,16 @@
       "gildedChest": [
         {
           "value": {
-            "min": 2,
-            "max": 4,
+            "min": 4,
+            "max": 22,
             "type": "uniform"
           },
           "weight": 19.0
         },
         {
           "value": {
-            "min": 20,
-            "max": 30,
+            "min": 30,
+            "max": 50,
             "type": "uniform"
           },
           "weight": 1.0
@@ -139,16 +140,16 @@
       "ornateChest": [
         {
           "value": {
-            "min": 2,
-            "max": 4,
+            "min": 4,
+            "max": 22,
             "type": "uniform"
           },
           "weight": 19.0
         },
         {
           "value": {
-            "min": 20,
-            "max": 30,
+            "min": 30,
+            "max": 50,
             "type": "uniform"
           },
           "weight": 1.0
@@ -157,8 +158,8 @@
       "coinStacks": [
         {
           "value": {
-            "min": 0,
-            "max": 0,
+            "min": 1,
+            "max": 2,
             "type": "uniform"
           },
           "weight": 1.0
@@ -167,16 +168,16 @@
       "ores": [
         {
           "value": {
-            "min": 1,
-            "max": 2,
+            "min": 4,
+            "max": 22,
             "type": "uniform"
           },
           "weight": 19.0
         },
         {
           "value": {
-            "min": 15,
-            "max": 25,
+            "min": 30,
+            "max": 50,
             "type": "uniform"
           },
           "weight": 1.0
@@ -192,7 +193,7 @@
                 "max": 7,
                 "type": "uniform"
               },
-              "weight": 9.0
+              "weight": 19.0
             },
             {
               "value": {

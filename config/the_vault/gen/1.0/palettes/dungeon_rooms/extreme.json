@@ -9,14 +9,14 @@
         },
         {
             "type": "weighted_target",
-            "target": "ispawner:spawner",
+            "target": "the_vault:vault_spawner",
             "output": {
-                "ispawner:spawner{ Difficulty: Extreme }": 1
+                "the_vault:vault_spawner{Difficulty:\"Extreme\"}": 1
             }
         },
         {
             "type": "spawner_element",
-            "target": "ispawner:spawner{ Difficulty: Extreme }",
+            "target": "the_vault:vault_spawner{Difficulty:\"Extreme\"}",
             "element": "",
             "output": {
                 "{Modifiers: {\"generic.max_health\": {Value:2.0, Operation:2}}}": 1
@@ -24,7 +24,7 @@
         },
         {
             "type": "spawner_element",
-            "target": "ispawner:spawner{ Difficulty: Extreme }",
+            "target": "the_vault:vault_spawner{Difficulty:\"Extreme\"}",
             "element": "",
             "output": {
                 "{Modifiers: {\"generic.attack_damage\": {Value:2.0, Operation:2}}}": 1
@@ -44,7 +44,7 @@
         },
         {
             "type": "template_stack_spawner",
-            "target": "ispawner:spawner",
+            "target": "the_vault:vault_spawner",
             "stack": [
                 "STRUCTURE_DUNGEON",
                 "DUNGEON_DIFFICULTY_EXTREME"

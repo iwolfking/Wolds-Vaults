@@ -1,23 +1,32 @@
 {
     "tile_processors": [
         {
-            "type": "leveled",
-            "levels": [
+            "type": "weighted_target",
+            "target": "the_vault:crystal_core",
+            "output": [
                 {
-                    "level": 0,
-                    "type": "spawner",
-                    "target": "ispawner:spawner",
-                    "output": [
+                    "block": "the_vault:crystal_core",
+                    "caveInMobs": [
                         {
-                            "elements": {
-                                "the_vault:crystal_bruiser_guardian{CrystalColorOrdinal:3}": 70,
-                                "the_vault:crystal_arbalist_guardian{CrystalColorOrdinal:3}": 30
+                            "entity": {
+                                "id": "the_vault:crystal_bruiser_guardian",
+                                "CrystalColorOrdinal": 3
                             },
-                            "weight": 1
+                            "weight": 70
+                        },
+                        {
+                            "entity": {
+                                "id": "the_vault:crystal_arbalist_guardian",
+                                "CrystalColorOrdinal": 3
+                            },
+                            "weight": 30
                         }
-                    ]
+                    ],
+                    "weight": 1
                 }
             ]
         }
-    ]
+    ],
+    "entity_processors": [],
+    "decorators": []
 }

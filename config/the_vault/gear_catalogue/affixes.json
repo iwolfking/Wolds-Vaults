@@ -1,0 +1,2784 @@
+{
+  "spread": 0.15,
+  "levelCap": 100,
+  "magicResistanceK": 100.0,
+  "greaterLevelsAhead": 35,
+  "legendaryLevelsAhead": 45,
+  "affixes": {
+    "base_ap": {
+      "attribute": "the_vault:ability_power",
+      "value": {
+        "min": 2,
+        "max": 6,
+        "step": 0.5
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.5,
+          "at0": 165.3728198542859,
+          "at100": 1213.0174740776056,
+          "shape": 0.95
+        }
+      ]
+    },
+    "base_armor": {
+      "attribute": "the_vault:armor",
+      "value": {
+        "min": 3,
+        "max": 5,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 1.0,
+          "at0": 4.181770369277546,
+          "at100": 30.25,
+          "shape": 1.1
+        }
+      ]
+    },
+    "base_attack_damage": {
+      "attribute": "the_vault:attack_damage",
+      "value": {
+        "min": 8,
+        "max": 14,
+        "step": 0.5
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 1.0,
+          "at0": 84.32375076304608,
+          "at100": 666.4803023308112,
+          "shape": 1.85
+        }
+      ]
+    },
+    "base_attack_speed": {
+      "attribute": "the_vault:attack_speed",
+      "value": {
+        "min": -2.4,
+        "max": -2.3,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "static",
+          "step": 0.01,
+          "min": -2.3,
+          "max": -2.3,
+          "perSlot": {
+            "sword": {
+              "min": -2.3,
+              "max": -2.3
+            },
+            "axe": {
+              "min": -2.42,
+              "max": -2.42
+            }
+          }
+        }
+      ]
+    },
+    "base_block": {
+      "attribute": "the_vault:block",
+      "value": {
+        "min": 0.05,
+        "max": 0.1,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.075,
+          "at100": 0.28,
+          "shape": 1.05
+        }
+      ]
+    },
+    "base_cooldown_speed": {
+      "attribute": "the_vault:cooldown_speed",
+      "value": {
+        "min": 0.5,
+        "max": 0.5,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.5,
+          "at100": 1.74,
+          "shape": 1.0
+        }
+      ]
+    },
+    "base_double_hit_chance": {
+      "attribute": "the_vault:double_hit_chance",
+      "value": {
+        "min": 0.2,
+        "max": 0.4,
+        "step": 0.05
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.05,
+          "at0": 0.3,
+          "at100": 0.76,
+          "shape": 0.95
+        }
+      ]
+    },
+    "base_durability": {
+      "attribute": "the_vault:durability",
+      "value": {
+        "min": 1270,
+        "max": 1790,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 1.0,
+          "at0": 1530.0,
+          "at100": 13438.5,
+          "shape": 2.1,
+          "perSlot": {
+            "helmet": {
+              "kind": "curve",
+              "at0": 1530.0,
+              "at100": 13438.5,
+              "shape": 2.1
+            },
+            "chestplate": {
+              "kind": "curve",
+              "at0": 1530.0,
+              "at100": 13438.5,
+              "shape": 2.1
+            },
+            "leggings": {
+              "kind": "curve",
+              "at0": 1530.0,
+              "at100": 13438.5,
+              "shape": 2.1
+            },
+            "boots": {
+              "kind": "curve",
+              "at0": 1530.0,
+              "at100": 13438.5,
+              "shape": 2.1
+            },
+            "sword": {
+              "kind": "curve",
+              "at0": 3825.0,
+              "at100": 9475.5,
+              "shape": 0.9
+            },
+            "axe": {
+              "kind": "curve",
+              "at0": 3825.0,
+              "at100": 9475.5,
+              "shape": 0.9
+            },
+            "shield": {
+              "kind": "curve",
+              "at0": 3810.0,
+              "at100": 9851.5,
+              "shape": 1.4
+            },
+            "wand": {
+              "kind": "curve",
+              "at0": 3810.0,
+              "at100": 9851.5,
+              "shape": 1.4
+            },
+            "focus": {
+              "kind": "curve",
+              "at0": 3810.0,
+              "at100": 9851.5,
+              "shape": 1.4
+            },
+            "magnet": {
+              "kind": "curve",
+              "at0": 19200.0,
+              "at100": 26700.5,
+              "shape": 1.1
+            }
+          }
+        }
+      ]
+    },
+    "base_mana_additive": {
+      "attribute": "the_vault:mana_additive",
+      "value": {
+        "min": 20,
+        "max": 30,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 1.0,
+          "at0": 13.302080606924372,
+          "at100": 55.4,
+          "shape": 1.45
+        }
+      ]
+    },
+    "base_no_living": {
+      "attribute": "the_vault:living",
+      "value": {
+        "flag": false
+      }
+    },
+    "base_no_soulbound": {
+      "attribute": "the_vault:soulbound",
+      "value": {
+        "flag": false
+      }
+    },
+    "base_range": {
+      "attribute": "the_vault:range",
+      "value": {
+        "min": 3.0,
+        "max": 5.0,
+        "step": 0.1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.1,
+          "at0": 3.6926764739078,
+          "at100": 29.5,
+          "shape": 2.15
+        }
+      ]
+    },
+    "base_soulbound": {
+      "attribute": "the_vault:soulbound",
+      "value": {
+        "flag": true
+      }
+    },
+    "base_sweeping_hit_damage": {
+      "attribute": "the_vault:sweeping_hit_damage",
+      "value": {
+        "min": 0.2,
+        "max": 0.3,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.25,
+          "at100": 0.755,
+          "shape": 1.6
+        }
+      ]
+    },
+    "base_thorns_damage_flat": {
+      "attribute": "the_vault:thorns_damage_flat",
+      "value": {
+        "min": 6,
+        "max": 9,
+        "step": 0.5
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.5,
+          "at0": 35.6686564598157,
+          "at100": 211.38794351612933,
+          "shape": 1.35
+        }
+      ]
+    },
+    "chilling_cloud_chance": {
+      "attribute": "the_vault:chilling_cloud_chance",
+      "value": {
+        "min": 0.04,
+        "max": 0.08,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.06,
+          "at100": 0.125,
+          "shape": 1.5,
+          "greater": 1.44,
+          "legendary": 1.68
+        }
+      ],
+      "tags": [
+        "focusChillingCloud"
+      ]
+    },
+    "chilling_cloud_when_hit_chance": {
+      "attribute": "the_vault:chilling_cloud_when_hit_chance",
+      "value": {
+        "min": 0.04,
+        "max": 0.08,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.06,
+          "at100": 0.125,
+          "shape": 1.5,
+          "greater": 1.44,
+          "legendary": 1.68
+        }
+      ],
+      "tags": [
+        "focusChillingCloud"
+      ]
+    },
+    "copiously": {
+      "attribute": "the_vault:copiously",
+      "value": {
+        "min": 0.01,
+        "max": 0.05,
+        "step": 0.001
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.001,
+          "at0": 0.03,
+          "at100": 0.23,
+          "shape": 1.45,
+          "greater": 1.217,
+          "legendary": 1.543
+        }
+      ],
+      "tags": [
+        "focusCopiously"
+      ]
+    },
+    "healing_cloud_chance": {
+      "attribute": "the_vault:healing_cloud_chance",
+      "value": {
+        "min": 0.04,
+        "max": 0.08,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.06,
+          "at100": 0.125,
+          "shape": 1.5,
+          "greater": 1.44,
+          "legendary": 1.68
+        }
+      ],
+      "tags": [
+        "focusHealingCloud"
+      ]
+    },
+    "healing_cloud_when_hit_chance": {
+      "attribute": "the_vault:healing_cloud_when_hit_chance",
+      "value": {
+        "min": 0.04,
+        "max": 0.08,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.06,
+          "at100": 0.125,
+          "shape": 1.5,
+          "greater": 1.44,
+          "legendary": 1.68
+        }
+      ],
+      "tags": [
+        "focusHealingCloud"
+      ]
+    },
+    "hithearts": {
+      "attribute": "the_vault:hit_hearts",
+      "value": {
+        "min": 0.04,
+        "max": 0.08,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.06,
+          "at100": 0.225,
+          "shape": 1.45,
+          "greater": 1.333,
+          "legendary": 1.911
+        }
+      ],
+      "tags": [
+        "focusHitHearts"
+      ]
+    },
+    "mod_ability_increase": {
+      "attribute": "the_vault:ability_power_percent",
+      "value": {
+        "min": 0.04,
+        "max": 0.11,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.2507128138713695,
+          "at100": 0.7294772056270106,
+          "shape": 0.3,
+          "greater": 2.436,
+          "legendary": 3.2
+        }
+      ],
+      "tags": [
+        "focusAbilityDamage"
+      ]
+    },
+    "mod_ability_power": {
+      "attribute": "the_vault:ability_power",
+      "value": {
+        "min": 1,
+        "max": 4,
+        "step": 0.5
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.5,
+          "at0": 64.30071567486767,
+          "at100": 462.86193089803373,
+          "shape": 1.55,
+          "greater": 1.495,
+          "legendary": 2.491
+        }
+      ],
+      "tags": [
+        "focusAP"
+      ]
+    },
+    "mod_added_ability_level_arcane": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Arcane_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelArcane"
+      ]
+    },
+    "mod_added_ability_level_battlecry": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Battle_Cry_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelBattle_Cry"
+      ]
+    },
+    "mod_added_ability_level_battlecry_spectral": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Battle_Cry_Spectral_Strike",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelBattle_Cry"
+      ]
+    },
+    "mod_added_ability_level_dash": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Dash_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelDash"
+      ]
+    },
+    "mod_added_ability_level_earthquake": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Earthquake_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelEarthquake"
+      ]
+    },
+    "mod_added_ability_level_empower": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Empower_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelEmpower"
+      ]
+    },
+    "mod_added_ability_level_empowericearmor": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Empower_Ice_Armor",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelEmpower"
+      ]
+    },
+    "mod_added_ability_level_fireball": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Fireball_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelFireball"
+      ]
+    },
+    "mod_added_ability_level_frostnova": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Nova_Slow",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelNova"
+      ]
+    },
+    "mod_added_ability_level_ghost_walk": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Ghost_Walk_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelGhost_Walk"
+      ]
+    },
+    "mod_added_ability_level_ghostwalk": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Ghost_Walk_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelGhost_Walk"
+      ]
+    },
+    "mod_added_ability_level_grenade_chaos": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Grenade_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelGrenade"
+      ]
+    },
+    "mod_added_ability_level_grenade_toxic": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Toxic_Grenade",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelGrenade"
+      ]
+    },
+    "mod_added_ability_level_heal": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Heal_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelHeal"
+      ]
+    },
+    "mod_added_ability_level_hunter": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Hunter_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelHunter"
+      ]
+    },
+    "mod_added_ability_level_ice_bolt": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Ice_Bolt_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelIce_Bolt"
+      ]
+    },
+    "mod_added_ability_level_icebolt": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Ice_Bolt_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelIce_Bolt"
+      ]
+    },
+    "mod_added_ability_level_implode_life_tap": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Implode_Life_Tap",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelImplode"
+      ]
+    },
+    "mod_added_ability_level_javelin": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Javelin_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelJavelin"
+      ]
+    },
+    "mod_added_ability_level_lightning_strike": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Chain_Lightning_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelChain_Lightning"
+      ]
+    },
+    "mod_added_ability_level_mana_shield": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Mana_Shield_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelMana_Shield"
+      ]
+    },
+    "mod_added_ability_level_mana_shield_implode": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Mana_Shield_Implode",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelImplode"
+      ]
+    },
+    "mod_added_ability_level_manashield": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Mana_Shield_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelMana_Shield"
+      ]
+    },
+    "mod_added_ability_level_mega_jump": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Mega_Jump_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelMega_Jump"
+      ]
+    },
+    "mod_added_ability_level_megajump": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Mega_Jump_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelMega_Jump"
+      ]
+    },
+    "mod_added_ability_level_necromancy": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Necromancy_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelNecromancy"
+      ]
+    },
+    "mod_added_ability_level_nova": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Nova_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelNova"
+      ]
+    },
+    "mod_added_ability_level_rampage": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Rampage_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelRampage"
+      ]
+    },
+    "mod_added_ability_level_shell": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Shell_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelShell"
+      ]
+    },
+    "mod_added_ability_level_shield_bash": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Shield_Bash",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelRetribution"
+      ]
+    },
+    "mod_added_ability_level_smite": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Smite_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelSmite"
+      ]
+    },
+    "mod_added_ability_level_stonefall": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Stonefall_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelStonefall"
+      ]
+    },
+    "mod_added_ability_level_stonefallsnow": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Stonefall_Snow",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelStonefall"
+      ]
+    },
+    "mod_added_ability_level_storm_arrow": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Storm_Arrow_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelStorm_Arrow"
+      ]
+    },
+    "mod_added_ability_level_stormarrow": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Storm_Arrow_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelStorm_Arrow"
+      ]
+    },
+    "mod_added_ability_level_taunt": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Taunt_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelTaunt"
+      ]
+    },
+    "mod_added_ability_level_tauntrepel": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Taunt_Repel",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelTaunt"
+      ]
+    },
+    "mod_added_ability_level_totem": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Totem_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelTotem"
+      ]
+    },
+    "mod_added_ability_level_totemhatred": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Totem_Mob_Damage",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelTotem"
+      ]
+    },
+    "mod_added_ability_level_vein_miner": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Vein_Miner_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelVein_Miner"
+      ]
+    },
+    "mod_added_ability_level_veinminer": {
+      "attribute": "the_vault:added_ability_level",
+      "value": {
+        "abilityKey": "Vein_Miner_Base",
+        "levelChange": 1
+      },
+      "steps": {
+        "key": "levelChange",
+        "bands": [
+          {
+            "fromLevel": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "fromLevel": 25,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "fromLevel": 75,
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "greaterBonus": 1,
+        "legendaryBonus": 2
+      },
+      "tags": [
+        "focusAbilityLevelVein_Miner"
+      ]
+    },
+    "mod_area_of_effect": {
+      "attribute": "the_vault:area_of_effect",
+      "value": {
+        "min": 0.03,
+        "max": 0.11,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.07,
+          "at100": 0.115,
+          "shape": 1.25,
+          "greater": 2.043,
+          "legendary": 2.565,
+          "spread": 0.3
+        }
+      ],
+      "tags": [
+        "focusEffectRadius"
+      ]
+    },
+    "mod_attack_damage": {
+      "attribute": "the_vault:attack_damage",
+      "value": {
+        "min": 1,
+        "max": 4,
+        "step": 0.5
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.5,
+          "at0": 15.070909304617551,
+          "at100": 108.48635365735029,
+          "shape": 1.55,
+          "greater": 1.495,
+          "legendary": 2.491
+        }
+      ],
+      "tags": [
+        "focusAttackDamage"
+      ]
+    },
+    "mod_attack_range": {
+      "attribute": "the_vault:attack_range",
+      "value": {
+        "min": 0.1,
+        "max": 0.2,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.15,
+          "at100": 0.455,
+          "shape": 0.95,
+          "greater": 1.22,
+          "legendary": 1.549
+        }
+      ],
+      "tags": [
+        "focusAttackRange"
+      ]
+    },
+    "mod_attack_speed_percent": {
+      "attribute": "the_vault:attack_speed_percent",
+      "value": {
+        "min": 0.05,
+        "max": 0.1,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.075,
+          "at100": 0.23,
+          "shape": 1.7,
+          "greater": 1.217,
+          "legendary": 1.435
+        }
+      ],
+      "tags": [
+        "focusAttackSpeedPercent"
+      ]
+    },
+    "mod_damage_assassin": {
+      "attribute": "the_vault:damage_assassin",
+      "value": {
+        "min": 0.05,
+        "max": 0.1,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.47090632616820893,
+          "at100": 1.658718938333418,
+          "shape": 1.5,
+          "greater": 1.437,
+          "legendary": 1.841
+        }
+      ],
+      "tags": [
+        "focusDamageAssassin"
+      ]
+    },
+    "mod_damage_champion": {
+      "attribute": "the_vault:damage_champion",
+      "value": {
+        "min": 0.05,
+        "max": 0.1,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.47090632616820893,
+          "at100": 1.658718938333418,
+          "shape": 1.5,
+          "greater": 1.437,
+          "legendary": 1.841
+        }
+      ],
+      "tags": [
+        "focusDamageChampion"
+      ]
+    },
+    "mod_damage_dungeon": {
+      "attribute": "the_vault:damage_dungeon",
+      "value": {
+        "min": 0.05,
+        "max": 0.1,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.47090632616820893,
+          "at100": 1.658718938333418,
+          "shape": 1.5,
+          "greater": 1.437,
+          "legendary": 1.841
+        }
+      ],
+      "tags": [
+        "focusDamageDungeon"
+      ]
+    },
+    "mod_damage_dweller": {
+      "attribute": "the_vault:damage_dweller",
+      "value": {
+        "min": 0.05,
+        "max": 0.1,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.47090632616820893,
+          "at100": 1.658718938333418,
+          "shape": 1.5,
+          "greater": 1.437,
+          "legendary": 1.841
+        }
+      ],
+      "tags": [
+        "focusDamageDweller"
+      ]
+    },
+    "mod_damage_horde": {
+      "attribute": "the_vault:damage_horde",
+      "value": {
+        "min": 0.05,
+        "max": 0.1,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.47090632616820893,
+          "at100": 1.658718938333418,
+          "shape": 1.5,
+          "greater": 1.437,
+          "legendary": 1.841
+        }
+      ],
+      "tags": [
+        "focusDamageHorde"
+      ]
+    },
+    "mod_damage_increase": {
+      "attribute": "the_vault:damage_increase",
+      "value": {
+        "min": 0.05,
+        "max": 0.21,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.4909351147751963,
+          "at100": 1.2344998864457104,
+          "shape": 0.3,
+          "greater": 2.439,
+          "legendary": 3.2
+        }
+      ],
+      "tags": [
+        "focusDamage"
+      ]
+    },
+    "mod_damage_tank": {
+      "attribute": "the_vault:damage_tank",
+      "value": {
+        "min": 0.05,
+        "max": 0.1,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.47090632616820893,
+          "at100": 1.658718938333418,
+          "shape": 1.5,
+          "greater": 1.437,
+          "legendary": 1.841
+        }
+      ],
+      "tags": [
+        "focusDamageTank"
+      ]
+    },
+    "mod_durability": {
+      "attribute": "the_vault:durability",
+      "value": {
+        "min": 400,
+        "max": 800,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 1.0,
+          "at0": 4500.0,
+          "at100": 15000.5,
+          "shape": 1.1,
+          "greater": 1.4,
+          "legendary": 1.8,
+          "perSlot": {
+            "magnet": {
+              "kind": "curve",
+              "at0": 4500.0,
+              "at100": 15000.5,
+              "shape": 1.1
+            }
+          }
+        }
+      ],
+      "tags": [
+        "focusDurability"
+      ]
+    },
+    "mod_durability_reduction": {
+      "attribute": "the_vault:durability_wear_reduction",
+      "value": {
+        "min": 0.05,
+        "max": 0.1,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.075,
+          "at100": 0.455,
+          "shape": 1.7,
+          "greater": 1.264,
+          "legendary": 1.549
+        }
+      ],
+      "tags": [
+        "focusDurabilityReduction"
+      ]
+    },
+    "mod_effect_avoidance": {
+      "attribute": "the_vault:effect_list_avoidance",
+      "value": {
+        "name": "the_vault.gear_attribute.effect_avoidance.avoidance.bad_effects",
+        "minChance": 0.1,
+        "maxChance": 0.3,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "minChance",
+          "high": "maxChance",
+          "kind": "static",
+          "step": 0.01,
+          "min": 0.1,
+          "max": 0.3,
+          "greater": 2.198,
+          "legendary": 3.264
+        }
+      ],
+      "tags": [
+        "focusEffAvoidance"
+      ]
+    },
+    "mod_effect_duration": {
+      "attribute": "the_vault:effect_duration",
+      "value": {
+        "min": 0.03,
+        "max": 0.2,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "static",
+          "step": 0.01,
+          "min": 0.03,
+          "max": 0.2,
+          "greater": 2.217,
+          "legendary": 3.087
+        }
+      ],
+      "tags": [
+        "focusDuration"
+      ]
+    },
+    "mod_healing_efficiency": {
+      "attribute": "the_vault:healing_effectiveness",
+      "value": {
+        "min": 0.05,
+        "max": 0.26,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.155,
+          "at100": 0.235,
+          "shape": 1.2,
+          "greater": 2.191,
+          "legendary": 3.0,
+          "spread": 0.3
+        }
+      ],
+      "tags": [
+        "focusHealingEff"
+      ]
+    },
+    "mod_health": {
+      "attribute": "the_vault:health",
+      "value": {
+        "min": 2,
+        "max": 3,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 1.0,
+          "at0": 2.5,
+          "at100": 6.0,
+          "shape": 0.95,
+          "greater": 1.167,
+          "legendary": 1.333
+        }
+      ],
+      "tags": [
+        "focusHealth"
+      ]
+    },
+    "mod_item_quantity": {
+      "attribute": "the_vault:item_quantity",
+      "value": {
+        "min": 0.01,
+        "max": 0.2,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.105,
+          "at100": 0.505,
+          "shape": 2.6,
+          "greater": 1.297,
+          "legendary": 1.594
+        }
+      ],
+      "tags": [
+        "focusItemQuantity"
+      ]
+    },
+    "mod_item_rarity": {
+      "attribute": "the_vault:item_rarity",
+      "value": {
+        "min": 0.05,
+        "max": 0.3,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.175,
+          "at100": 0.605,
+          "shape": 2.3,
+          "greater": 1.331,
+          "legendary": 1.785
+        }
+      ],
+      "tags": [
+        "focusItemRarity"
+      ]
+    },
+    "mod_knockback_resistance": {
+      "attribute": "the_vault:knockback_resistance",
+      "value": {
+        "min": 0.1,
+        "max": 0.4,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "static",
+          "step": 0.01,
+          "min": 0.1,
+          "max": 0.4,
+          "greater": 2.213,
+          "legendary": 3.339,
+          "cap": 1.0
+        }
+      ],
+      "tags": [
+        "focusKnockbackRes"
+      ]
+    },
+    "mod_lucky_hit_chance": {
+      "attribute": "the_vault:lucky_hit_chance",
+      "value": {
+        "min": 0.02,
+        "max": 0.1,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "static",
+          "step": 0.01,
+          "min": 0.02,
+          "max": 0.1,
+          "greater": 2.087,
+          "legendary": 2.824
+        }
+      ],
+      "tags": [
+        "focusLuckyHitChance"
+      ]
+    },
+    "mod_mana_regen": {
+      "attribute": "the_vault:mana_regen",
+      "value": {
+        "min": 0.1,
+        "max": 0.5,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.3,
+          "at100": 0.755,
+          "shape": 1.65,
+          "greater": 1.662,
+          "legendary": 2.325,
+          "spread": 0.325
+        }
+      ],
+      "tags": [
+        "focusManaRegen"
+      ]
+    },
+    "mod_mining_speed": {
+      "attribute": "the_vault:mining_speed",
+      "value": {
+        "min": 3.0,
+        "max": 8.0,
+        "step": 0.1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.1,
+          "at0": 5.5,
+          "at100": 16.05,
+          "shape": 0.75,
+          "greater": 1.561,
+          "legendary": 2.184
+        }
+      ],
+      "tags": [
+        "focusMiningSpeed"
+      ]
+    },
+    "mod_on_hit_chain": {
+      "attribute": "the_vault:on_hit_chain",
+      "value": {
+        "min": 1,
+        "max": 2,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 1.0,
+          "at0": 1.5,
+          "at100": 7.5,
+          "shape": 1.35,
+          "greater": 1.267,
+          "legendary": 1.667
+        }
+      ],
+      "tags": [
+        "focusChaining"
+      ]
+    },
+    "mod_on_hit_shock": {
+      "attribute": "the_vault:shocking_hit_chance",
+      "value": {
+        "min": 0.05,
+        "max": 0.2,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.125,
+          "at100": 0.555,
+          "shape": 1.45,
+          "greater": 1.27,
+          "legendary": 1.631
+        }
+      ],
+      "tags": [
+        "focusShocking"
+      ]
+    },
+    "mod_on_hit_stun": {
+      "attribute": "the_vault:on_hit_stun",
+      "value": {
+        "min": 0.04,
+        "max": 0.08,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.03951961925147957,
+          "at100": 0.144,
+          "shape": 0.85,
+          "greater": 1.927,
+          "legendary": 2.762
+        }
+      ],
+      "tags": [
+        "focusStun"
+      ]
+    },
+    "mod_reach": {
+      "attribute": "the_vault:reach",
+      "value": {
+        "min": 0.1,
+        "max": 0.4,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.25,
+          "at100": 1.355,
+          "shape": 1.45,
+          "greater": 1.203,
+          "legendary": 1.572
+        }
+      ],
+      "tags": [
+        "focusReach"
+      ]
+    },
+    "mod_soul_chance": {
+      "attribute": "the_vault:soul_chance",
+      "value": {
+        "min": 0.1,
+        "max": 0.2,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.043274603010107555,
+          "at100": 0.30373333333333336,
+          "shape": 0.45,
+          "greater": 1.769,
+          "legendary": 2.506
+        }
+      ],
+      "tags": [
+        "focusSoulChance"
+      ]
+    },
+    "mod_thorns_damage": {
+      "attribute": "the_vault:thorns_damage_flat",
+      "value": {
+        "min": 2,
+        "max": 5,
+        "step": 0.5
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.5,
+          "at0": 17.29031394741276,
+          "at100": 159.29317540986582,
+          "shape": 1.75,
+          "greater": 1.725,
+          "legendary": 2.26
+        }
+      ],
+      "tags": [
+        "focusThornsDamage"
+      ]
+    },
+    "mod_trap_disarming": {
+      "attribute": "the_vault:trap_disarming",
+      "value": {
+        "min": 0.04,
+        "max": 0.06,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.11622302075315016,
+          "at100": 0.53,
+          "shape": 1.85,
+          "greater": 1.798,
+          "legendary": 2.373
+        }
+      ],
+      "tags": [
+        "focusTrapDisarming"
+      ]
+    },
+    "poison_cloud_chance": {
+      "attribute": "the_vault:poison_cloud_chance",
+      "value": {
+        "min": 0.04,
+        "max": 0.08,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.06,
+          "at100": 0.125,
+          "shape": 1.5,
+          "greater": 1.44,
+          "legendary": 1.68
+        }
+      ],
+      "tags": [
+        "focusPoisonCloud"
+      ]
+    },
+    "mod_critical_hit_mitigation": {
+      "attribute": "the_vault:critical_hit_mitigation",
+      "value": {
+        "min": 0.05,
+        "max": 0.15,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.03295811152571877,
+          "at100": 0.315,
+          "shape": 1.2,
+          "greater": 1.5,
+          "legendary": 1.75
+        }
+      ],
+      "tags": [
+        "focusCritMitigation"
+      ]
+    },
+    "mod_block_chance": {
+      "attribute": "the_vault:block",
+      "value": {
+        "min": 0.04,
+        "max": 0.08,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.05777,
+          "at100": 0.09065,
+          "shape": 3.1,
+          "greater": 1.5,
+          "legendary": 1.75
+        }
+      ],
+      "tags": [
+        "focusBlockChance"
+      ]
+    },
+    "mod_movement": {
+      "attribute": "the_vault:movement_speed",
+      "value": {
+        "min": 0.02,
+        "max": 0.06,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.03476,
+          "at100": 0.1681,
+          "shape": 2.5,
+          "greater": 1.5,
+          "legendary": 1.75
+        }
+      ],
+      "tags": [
+        "focusMovement"
+      ]
+    },
+    "mod_mana_additive": {
+      "attribute": "the_vault:mana_additive",
+      "value": {
+        "min": 20,
+        "max": 30,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 1.0,
+          "at0": 25.260584817434918,
+          "at100": 50.5,
+          "shape": 4.0,
+          "greater": 1.5,
+          "legendary": 1.75
+        }
+      ],
+      "tags": [
+        "focusManaPercentile"
+      ]
+    },
+    "mod_magic_resistance": {
+      "attribute": "the_vault:magic_resistance",
+      "value": {
+        "min": 8,
+        "max": 8,
+        "step": 1
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 1,
+          "at0": 8.0,
+          "at100": 33.0,
+          "shape": 1.8,
+          "greater": 1.547,
+          "legendary": 1.724
+        }
+      ],
+      "tags": [
+        "focusResistance"
+      ]
+    },
+    "mod_cooldown_speed": {
+      "attribute": "the_vault:cooldown_speed",
+      "value": {
+        "min": 0.25,
+        "max": 0.25,
+        "step": 0.01
+      },
+      "numbers": [
+        {
+          "container": null,
+          "low": "min",
+          "high": "max",
+          "kind": "curve",
+          "step": 0.01,
+          "at0": 0.25,
+          "at100": 0.87,
+          "shape": 1.0,
+          "greater": 1.887,
+          "legendary": 2.559
+        }
+      ],
+      "tags": [
+        "focusCooldown"
+      ]
+    }
+  }
+}

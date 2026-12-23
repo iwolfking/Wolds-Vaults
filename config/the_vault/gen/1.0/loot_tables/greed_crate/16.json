@@ -31,18 +31,18 @@
       },
       "pool": [
         {
-          "weight": 1400,
+          "weight": 360,
           "item": {
-            "id": "the_vault:booster_pack",
+            "id": "the_vault:deck_socket",
             "count": {
               "type": "constant",
               "count": 1
             },
-            "nbt": "{id:\"the_vault:greed_pack\"}"
+            "nbt": "{Modifier:\"@greed_core\"}"
           }
         },
         {
-          "weight": 8600,
+          "weight": 9640,
           "item": {
             "id": "minecraft:air"
           }
@@ -147,6 +147,30 @@
         },
         {
           "weight": 9718,
+          "item": {
+            "id": "minecraft:air"
+          }
+        }
+      ]
+    },
+    {
+      "roll": {
+        "type": "constant",
+        "count": 1
+      },
+      "pool": [
+        {
+          "weight": 700,
+          "item": {
+            "id": "the_vault:greed_trinket",
+            "count": {
+              "type": "constant",
+              "count": 1
+            }
+          }
+        },
+        {
+          "weight": 9300,
           "item": {
             "id": "minecraft:air"
           }

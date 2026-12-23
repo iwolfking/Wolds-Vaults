@@ -281,9 +281,9 @@
 						"maxLevel": -1,
 						"weight": 50,
 						"value": {
-							"min": 0.0025,
-							"max": 0.005,
-							"step": 0.0005
+							"min": 0.005,
+							"max": 0.01,
+							"step": 0.001
 						}
 					}
 				]
@@ -425,7 +425,6 @@
 						"maxLevel": -1,
 						"weight": 100,
 						"value": {
-							"effectKeys": ["minecraft:poison", "minecraft:wither", "minecraft:levitation", "minecraft:slowness", "minecraft:blindness", "minecraft:hunger", "the_vault:bleed", "the_vault:chilled", "the_vault:corruption"],
 							"name": "the_vault.gear_attribute.effect_avoidance.avoidance.bad_effects",
 							"minChance": 0.01,
 							"maxChance": 0.02,
@@ -542,7 +541,7 @@
 				]
 			},
 			{
-				"attribute": "the_vault:cooldown_reduction",
+				"attribute": "the_vault:cooldown_speed",
 				"group": "WendarrCooldown",
 				"identifier": "the_vault:wendarr_cooldown_reduction",
 				"tags": [],
@@ -552,9 +551,9 @@
 						"maxLevel": -1,
 						"weight": 100,
 						"value": {
-							"min": 0.0025,
-							"max": 0.005,
-							"step": 0.0005
+							"min": 0.0125,
+							"max": 0.025,
+							"step": 0.0025
 						}
 					}
 				]

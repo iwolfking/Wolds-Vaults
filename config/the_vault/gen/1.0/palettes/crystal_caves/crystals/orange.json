@@ -1,0 +1,38 @@
+{
+    "tile_processors": [
+        {
+            "type": "reference",
+            "id": "the_vault:crystal_caves/crystals/geode"
+        },
+        {
+            "type": "weighted_target",
+            "target": "minecraft:black_wool",
+            "output": {
+                "auxiliaryblocks:yellow_frameless_glass": 3,
+                "auxiliaryblocks:yellow_crystal": 3,
+                "auxiliaryblocks:yellow_gelatin": 1,
+                "auxiliaryblocks:orange_frameless_glass": 3,
+                "auxiliaryblocks:orange_crystal": 3,
+                "auxiliaryblocks:orange_gelatin": 1
+            }
+        },
+        {
+            "type": "weighted_target",
+            "target": "minecraft:white_wool",
+            "output": {
+                "auxiliaryblocks:yellow_frameless_glass": 3,
+                "auxiliaryblocks:yellow_crystal": 3,
+                "auxiliaryblocks:yellow_gelatin": 1,
+                "auxiliaryblocks:orange_frameless_glass": 3,
+                "auxiliaryblocks:orange_crystal": 3,
+                "auxiliaryblocks:orange_gelatin": 1
+            }
+        },
+        {
+            "type": "reference",
+            "id": "the_vault:generic/spawners/challenge_crystal_orange_mobs"
+        }
+    ],
+    "entity_processors": [],
+    "decorators": []
+}

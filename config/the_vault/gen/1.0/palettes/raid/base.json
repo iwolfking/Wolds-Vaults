@@ -2,10 +2,6 @@
   "tile_processors": [
     {
       "type": "reference",
-      "id": "the_vault:generic/hidden_placeholder"
-    },
-    {
-      "type": "reference",
       "id": "the_vault:generic/room_base"
     },
     {
@@ -23,47 +19,29 @@
             "glyphColor": "0xCC0000",
             "particleColor": "0xCC0000"
           },
-          "curses": [
-          ],
           "zone": {
             "min": [-23, -20, -23],
             "max": [23, 27, 23]
           },
-          "spawners": [
+          "horde": {
+            "gates": [[-15, 0, 0], [0, 0, -16], [0, 0, 15], [15, 0, 0]],
+            "perches": [],
+            "spawns_per_second": 1.5,
+            "alive_cap": 12,
+            "rise_ticks": 20,
+            "glow_ticks": 40,
+            "perch_stagger_ticks": 20,
+            "stuck_seconds": 15,
+            "leash_radius": 33.0,
+            "gate_safe_radius": 6.0,
+            "drop_radius": 9,
+            "last_glow_count": 3
+          },
+          "completion": [
             {
-              "pos": {
-                "min": [-20, -1, -20],
-                "max": [-6, 3, 20]
-              },
-              "groups": ["ground"]
-            },
-            {
-              "pos": {
-                "min": [6, -1, -20],
-                "max": [20, 3, 20]
-              },
-              "groups": ["ground"]
-            },
-            {
-              "pos": {
-                "min": [-20, -1, -20],
-                "max": [20, 3, -6]
-              },
-              "groups": ["ground"]
-            },
-            {
-              "pos": {
-                "min": [-20, -1, 6],
-                "max": [20, 3, 20]
-              },
-              "groups": ["ground"]
-            },
-            {
-              "pos": {
-                "min": [-20, 6, -20],
-                "max": [20, 27, 20]
-              },
-              "groups": ["elevated"]
+              "action": "raid_rock",
+              "probability": 1.0,
+              "count": 1
             }
           ],
           "waves": {
@@ -78,6 +56,11 @@
                 {
                   "action": "positive_base",
                   "probability": 1.0,
+                  "count": 1
+                },
+                {
+                  "action": "raid_uniques",
+                  "probability": 0.055,
                   "count": 1
                 },
                 {
