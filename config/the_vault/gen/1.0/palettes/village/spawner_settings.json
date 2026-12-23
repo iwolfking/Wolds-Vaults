@@ -1,64 +1,64 @@
 {
-  "tile_processors": [
-    {
-      "type": "reference",
-      "id": "the_vault:generic/spawners/generic_settings"
-    },
-    {
-      "type": "leveled",
-      "levels": [
+    "tile_processors": [
         {
-          "level": 0,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { Attempts: 3 } } }": 1
-          }
+            "type": "reference",
+            "id": "the_vault:generic/spawners/generic_settings"
         },
         {
-          "level": 30,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { Attempts: 5 } } }": 1
-          }
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:3}": 1
+                    }
+                },
+                {
+                    "level": 30,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:5}": 1
+                    }
+                },
+                {
+                    "level": 65,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:6}": 1
+                    }
+                },
+                {
+                    "level": 90,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{attempts:7}": 1
+                    }
+                }
+            ]
         },
         {
-          "level": 65,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { Attempts: 6 } } }": 1
-          }
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{wake_radius:8}": 1
+                    }
+                }
+            ]
         },
         {
-          "level": 90,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { Attempts: 7 } } }": 1
-          }
+            "type": "reference",
+            "id": "the_vault:generic/spawners/challenge_mobs"
         }
-      ]
-    },
-    {
-      "type": "leveled",
-      "levels": [
-        {
-          "level": 0,
-          "type": "weighted_target",
-          "target": "ispawner:spawner",
-          "output": {
-            "ispawner:spawner{ Manager: { Settings: { PlayerRadius: 8 } } }": 1
-          }
-        }
-      ]
-    },
-    {
-      "type": "reference",
-      "id": "the_vault:generic/spawners/challenge_mobs"
-    }
-  ],
-  "entity_processors": [],
-  "decorators": []
+    ],
+    "entity_processors": [],
+    "decorators": []
 }

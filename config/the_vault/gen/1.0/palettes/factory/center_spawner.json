@@ -1,56 +1,56 @@
 {
     "tile_processors": [
-      {
-        "type": "reference",
-        "id": "the_vault:generic/spawners/generic_settings"
-      },
-      {
-        "type": "leveled",
-        "levels": [
-          {
-            "level": 0,
-            "type": "weighted_target",
-            "target": "ispawner:spawner",
-            "output": {
-              "ispawner:spawner{ Manager: { UsesLeft: 1, Settings: { Attempts: 1, PlayerRadius: 8, SpawnDelay: 20 } } }": 1
-            }
-          },
-          {
-            "level": 30,
-            "type": "weighted_target",
-            "target": "ispawner:spawner",
-            "output": {
-              "ispawner:spawner{ Manager: { UsesLeft: 2, Settings: { Attempts: 1, PlayerRadius: 8, SpawnDelay: 20 } } }": 1
-            }
-          },
-          {
-            "level": 65,
-            "type": "weighted_target",
-            "target": "ispawner:spawner",
-            "output": {
-              "ispawner:spawner{ Manager: { UsesLeft: 3, Settings: { Attempts: 1, PlayerRadius: 8, SpawnDelay: 20 } } }": 1
-            }
-          }
-        ]
-      },
-      {
-        "type": "leveled",
-        "levels": [
-          {
-            "level": 0,
-            "type": "weighted_target",
-            "target": "ispawner:spawner",
-            "output": {
-              "ispawner:spawner{ Manager: { Settings: { PlayerRadius: 25 } } }": 1
-            }
-          }
-        ]
-      },
-      {
-        "type": "reference",
-        "id": "the_vault:generic/spawners/challenge_mobs"
-      }
+        {
+            "type": "reference",
+            "id": "the_vault:generic/spawners/generic_settings"
+        },
+        {
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{waves:1,attempts:1,wake_radius:8,pause:20}": 1
+                    }
+                },
+                {
+                    "level": 30,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{waves:2,attempts:1,wake_radius:8,pause:20}": 1
+                    }
+                },
+                {
+                    "level": 65,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{waves:3,attempts:1,wake_radius:8,pause:20}": 1
+                    }
+                }
+            ]
+        },
+        {
+            "type": "leveled",
+            "levels": [
+                {
+                    "level": 0,
+                    "type": "weighted_target",
+                    "target": "the_vault:vault_spawner",
+                    "output": {
+                        "the_vault:vault_spawner{wake_radius:25}": 1
+                    }
+                }
+            ]
+        },
+        {
+            "type": "reference",
+            "id": "the_vault:generic/spawners/challenge_mobs"
+        }
     ],
     "entity_processors": [],
     "decorators": []
-  }
+}

@@ -9,7 +9,7 @@
   "arenaRadius": 14.5,
   "curtainDamagePercentPerSecond": 20.0,
   "mechanicArmourSharePercent": 50.0,
-  "firstAttackTicks": 40,
+  "firstAttackTicks": 100,
   "rangedFalloff": {
     "fullDamageUpToBlocks": 5.0,
     "lowestDamageFromBlocks": 14.0,
@@ -25,27 +25,32 @@
     {
       "name": "Calm",
       "from": 3,
-      "color": "#AAAAAA"
+      "color": "#AAAAAA",
+      "telegraphGapMultiplier": 1.6
     },
     {
       "name": "Riled",
       "from": 15,
-      "color": "#FFFF55"
+      "color": "#FFFF55",
+      "telegraphGapMultiplier": 1.3
     },
     {
       "name": "Enraged",
       "from": 40,
-      "color": "#FFAA00"
+      "color": "#FFAA00",
+      "telegraphGapMultiplier": 1.15
     },
     {
       "name": "Frenzied",
       "from": 80,
-      "color": "#FF5555"
+      "color": "#FF5555",
+      "telegraphGapMultiplier": 1.0
     },
     {
       "name": "APEX",
       "from": 150,
-      "color": "#AA00AA"
+      "color": "#AA00AA",
+      "telegraphGapMultiplier": 1.0
     }
   ],
   "strengths": [
@@ -234,8 +239,8 @@
       "waveLead": 10.0,
       "waveSpeed": 0.4,
       "waveHeight": 0.55,
-      "damage": 90.0,
-      "waveDamage": 40.0
+      "damage": 67.5,
+      "waveDamage": 30.0
     },
     "golem_throw": {
       "windupAt3": 18.0,
@@ -247,7 +252,7 @@
       "threeFrom": 35.0,
       "gap": 6.0,
       "handBack": 16.0,
-      "damage": 60.0
+      "damage": 45.0
     },
     "golem_clap": {
       "windupAt3": 30.0,
@@ -259,7 +264,7 @@
       "fanFrom": 20.0,
       "spread": 26.0,
       "turnRate": 0.12,
-      "damage": 30.0
+      "damage": 22.5
     },
     "golem_punch": {
       "speed": 1.0,
@@ -278,7 +283,7 @@
       "threeFrom": 30.0,
       "height": 3.0,
       "gap": 4.0,
-      "damage": 80.0
+      "damage": 60.0
     },
     "boogie_step": {
       "lockAt3": 18.0,
@@ -292,7 +297,7 @@
       "secondFrom": 25.0,
       "gap": 8.0,
       "slashSpeed": 1.5,
-      "damage": 70.0
+      "damage": 52.5
     },
     "boogie_slash": {
       "warnAt3": 14.0,
@@ -305,7 +310,7 @@
       "mirrorWarnAt3": 14.0,
       "mirrorWarnAtFull": 10.0,
       "gap": 3.0,
-      "damage": 60.0
+      "damage": 45.0
     },
     "boogie_jab": {
       "speed": 1.5,

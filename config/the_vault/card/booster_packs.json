@@ -1,5 +1,8 @@
 {
   "values": {
+
+
+
     "the_vault:arcane_pack": {
       "name": {
         "text": "Arcane Booster Pack"
@@ -421,7 +424,7 @@
         {
           "value": [
             {
-              "modifier": "@scaling",
+              "modifier": "@default",
               "probability": 1.0,
               "scaler": "@scaling"
             }
@@ -459,7 +462,7 @@
         {
           "value": [
             {
-              "modifier": "@scaling",
+              "modifier": "@default",
               "groups": [ "Foil" ],
               "scaler": "@scaling",
               "probability": 1.0
@@ -535,17 +538,17 @@
               "probability": 1.0
             }
           ],
-          "weight": 70
+          "weight": 81
         },
         {
           "value": [
             {
-              "modifier": "@scaling",
+              "modifier": "@default",
               "probability": 1.0,
               "scaler": "@scaling"
             }
           ],
-          "weight": 20
+          "weight": 54
         },
         {
           "value": [
@@ -554,7 +557,7 @@
               "probability": 1.0
             }
           ],
-          "weight": 20
+          "weight": 30
         },
         {
           "value": [
@@ -563,7 +566,7 @@
               "probability": 1.0
             }
           ],
-          "weight": 10
+          "weight": 15
         },
         {
           "value": [
@@ -573,18 +576,18 @@
               "probability": 1.0
             }
           ],
-          "weight": 7
+          "weight": 9
         },
         {
           "value": [
             {
-              "modifier": "@scaling",
+              "modifier": "@default",
               "groups": [ "Foil" ],
               "scaler": "@scaling",
               "probability": 1.0
             }
           ],
-          "weight": 2
+          "weight": 6
         },
         {
           "value": [
@@ -594,7 +597,7 @@
               "probability": 1.0
             }
           ],
-          "weight": 2
+          "weight": 3
         },
         {
           "value": [
@@ -604,7 +607,7 @@
               "probability": 1.0
             }
           ],
-          "weight": 1
+          "weight": 2
         }
       ]
     },
@@ -651,7 +654,7 @@
         {
           "value": [
             {
-              "modifier": "@scaling",
+              "modifier": "@default",
               "probability": 1.0,
               "scaler": "@scaling"
             }
@@ -661,7 +664,7 @@
         {
           "value": [
             {
-              "modifier": "@scaling",
+              "modifier": "@default",
               "groups": [ "Foil" ],
               "probability": 1.0,
               "scaler": "@scaling"
@@ -713,7 +716,7 @@
         {
           "value": [
             {
-              "modifier": "@scaling",
+              "modifier": "@default",
               "probability": 1.0,
               "scaler": "@scaling"
             }
@@ -723,7 +726,7 @@
         {
           "value": [
             {
-              "modifier": "@scaling",
+              "modifier": "@default",
               "groups": [ "Foil" ],
               "probability": 1.0,
               "scaler": "@scaling"
@@ -778,21 +781,76 @@
         {
           "value": [
             {
-              "modifier": "@temporal",
-              "scaler": "@temporal",
-              "condition": "@temporal",
+              "modifier": "@default",
               "probability": 1.0
             }
           ],
-          "weight": 9
+          "weight": 70
         },
         {
           "value": [
             {
-              "modifier": "@temporal",
+              "modifier": "@default",
+              "probability": 1.0,
+              "scaler": "@scaling"
+            }
+          ],
+          "weight": 20
+        },
+        {
+          "value": [
+            {
+              "modifier": "@resource",
+              "probability": 1.0
+            }
+          ],
+          "weight": 20
+        },
+        {
+          "value": [
+            {
+              "modifier": "@arcane",
+              "probability": 1.0
+            }
+          ],
+          "weight": 10
+        },
+        {
+          "value": [
+            {
+              "modifier": "@default",
               "groups": [ "Foil" ],
-              "scaler": "@temporal",
-              "condition": "temporal",
+              "probability": 1.0
+            }
+          ],
+          "weight": 7
+        },
+        {
+          "value": [
+            {
+              "modifier": "@default",
+              "groups": [ "Foil" ],
+              "scaler": "@scaling",
+              "probability": 1.0
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "value": [
+            {
+              "modifier": "@resource",
+              "groups": [ "Foil" ],
+              "probability": 1.0
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "value": [
+            {
+              "modifier": "@arcane",
+              "groups": [ "Foil" ],
               "probability": 1.0
             }
           ],
@@ -803,6 +861,66 @@
     "the_vault:greed_pack": {
       "name": {
         "text": "Greed Booster Pack"
+      },
+      "model": {
+        "unopened": "the_vault:booster_pack/greed_pack#inventory",
+        "opened": "the_vault:booster_pack/greed_pack_ripped#inventory"
+      },
+      "roll": [
+        {
+          "value": 3,
+          "weight": 1.0
+        }
+      ],
+      "tier": [
+        {
+          "value": 1,
+          "weight": 1.0
+        }
+      ],
+      "color": [
+        {
+          "value": "GREEN",
+          "weight": 1.0
+        },
+        {
+          "value": "BLUE",
+          "weight": 1.0
+        },
+        {
+          "value": "YELLOW",
+          "weight": 1.0
+        },
+        {
+          "value": "RED",
+          "weight": 1.0
+        }
+      ],
+      "card": [
+        {
+          "value": [
+            {
+              "modifier": "@greed",
+              "probability": 1.0
+            }
+          ],
+          "weight": 9
+        },
+        {
+          "value": [
+            {
+              "modifier": "@greed",
+              "groups": [ "Foil" ],
+              "probability": 1.0
+            }
+          ],
+          "weight": 1
+        }
+      ]
+    },
+    "the_vault:cheeky_greedy_pack": {
+      "name": {
+        "text": "Cheeky Greedy Booster Pack"
       },
       "model": {
         "unopened": "the_vault:booster_pack/greed_pack#inventory",
@@ -941,20 +1059,97 @@
           "weight": 1.0
         }
       ],
+      "color": [
+        {
+          "value": "GREEN",
+          "weight": 1.0
+        },
+        {
+          "value": "BLUE",
+          "weight": 1.0
+        },
+        {
+          "value": "YELLOW",
+          "weight": 1.0
+        },
+        {
+          "value": "RED",
+          "weight": 1.0
+        }
+      ],
       "card": [
         {
           "value": [
             {
-              "modifier": "@wild",
+              "modifier": "@default",
               "probability": 1.0
             }
           ],
-          "weight": 9
+          "weight": 70
         },
         {
           "value": [
             {
-              "modifier": "@wild",
+              "modifier": "@default",
+              "probability": 1.0,
+              "scaler": "@scaling"
+            }
+          ],
+          "weight": 20
+        },
+        {
+          "value": [
+            {
+              "modifier": "@resource",
+              "probability": 1.0
+            }
+          ],
+          "weight": 20
+        },
+        {
+          "value": [
+            {
+              "modifier": "@arcane",
+              "probability": 1.0
+            }
+          ],
+          "weight": 10
+        },
+        {
+          "value": [
+            {
+              "modifier": "@default",
+              "groups": [ "Foil" ],
+              "probability": 1.0
+            }
+          ],
+          "weight": 7
+        },
+        {
+          "value": [
+            {
+              "modifier": "@default",
+              "groups": [ "Foil" ],
+              "scaler": "@scaling",
+              "probability": 1.0
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "value": [
+            {
+              "modifier": "@resource",
+              "groups": [ "Foil" ],
+              "probability": 1.0
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "value": [
+            {
+              "modifier": "@arcane",
               "groups": [ "Foil" ],
               "probability": 1.0
             }
@@ -1024,10 +1219,10 @@
           "weight": 1000
         }
       ]
-    }, 
+    },
     "the_vault:shiny_pack": {
       "name": {
-        "text": "Shiny Stat Booster Pack"
+        "text": "Foil Pack"
       },
       "model": {
         "unopened": "the_vault:booster_pack/shiny_pack#inventory",
@@ -1067,9 +1262,20 @@
         {
           "value": [
             {
-              "modifier": "@shiny",
+              "modifier": "@default",
               "groups": [ "Foil" ],
-              "scaler": "@default",
+              "condition": "",
+              "probability": 1.0
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "value": [
+            {
+              "modifier": "@default",
+              "groups": [ "Foil" ],
+              "scaler": "@scaling",
               "condition": "",
               "probability": 1.0
             }

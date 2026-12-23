@@ -1,11 +1,12 @@
 {
   "modifierGroup": {
     "BASE_ATTRIBUTES": [],
-    "IMPLICIT": [],
-    "PREFIX": [],
+    "IMPLICIT": [
+    ],
+    "PREFIX": [
+    ],
     "SUFFIX": [
-      {
-        "attribute": "the_vault:mining_speed",
+      { "attribute": "the_vault:mining_speed",
         "group": "ModMiningSpeed",
         "identifier": "the_vault:mining_speed",
         "tiers": [
@@ -24,16 +25,6 @@
             "maxLevel": -1,
             "weight": 100,
             "value": {
-              "min": 8.1,
-              "max": 10.0,
-              "step": 0.1
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
               "min": 10.1,
               "max": 16.0,
               "step": 0.1
@@ -41,8 +32,7 @@
           }
         ]
       },
-      {
-        "attribute": "the_vault:durability",
+      { "attribute": "the_vault:durability",
         "group": "ModDurability",
         "identifier": "the_vault:durability",
         "tiers": [
@@ -61,16 +51,6 @@
             "maxLevel": -1,
             "weight": 100,
             "value": {
-              "min": 901,
-              "max": 1100,
-              "step": 1
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
               "min": 1101,
               "max": 1300,
               "step": 1
@@ -78,8 +58,7 @@
           }
         ]
       },
-      {
-        "attribute": "the_vault:copiously",
+      { "attribute": "the_vault:copiously",
         "group": "ModCopiously",
         "identifier": "the_vault:copiously",
         "tiers": [
@@ -98,16 +77,6 @@
             "maxLevel": -1,
             "weight": 100,
             "value": {
-              "min": 0.051,
-              "max": 0.06,
-              "step": 0.001
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
               "min": 0.061,
               "max": 0.07,
               "step": 0.001
@@ -115,15 +84,14 @@
           }
         ]
       },
-      {
-        "attribute": "the_vault:item_quantity",
+      { "attribute": "the_vault:item_quantity",
         "group": "ModLoot",
         "identifier": "the_vault:item_quantity",
         "tiers": [
           {
             "minLevel": 0,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 100,
             "value": {
               "min": 0.03,
               "max": 0.03,
@@ -135,16 +103,6 @@
             "maxLevel": -1,
             "weight": 80,
             "value": {
-              "min": 0.031,
-              "max": 0.04,
-              "step": 0.001
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 80,
-            "value": {
               "min": 0.041,
               "max": 0.05,
               "step": 0.001
@@ -152,18 +110,17 @@
           }
         ]
       },
-      {
-        "attribute": "the_vault:item_rarity",
+      { "attribute": "the_vault:item_rarity",
         "group": "ModLoot",
         "identifier": "the_vault:item_rarity",
         "tiers": [
           {
             "minLevel": 0,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 100,
             "value": {
-              "min": 0.06,
-              "max": 0.06,
+              "min": 0.03,
+              "max": 0.03,
               "step": 0.001
             }
           },
@@ -172,32 +129,38 @@
             "maxLevel": -1,
             "weight": 100,
             "value": {
-              "min": 0.062,
-              "max": 0.08,
-              "step": 0.001
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
-              "min": 0.082,
-              "max": 0.1,
+              "min": 0.041,
+              "max": 0.05,
               "step": 0.001
             }
           }
         ]
       },
-      {
-        "attribute": "the_vault:trap_disarming",
+      { "attribute": "the_vault:soulbound",
+        "group": "ModSoulbound",
+        "identifier": "the_vault:soulbound",
+        "tags": [
+          "noLegendary"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "flag": true
+            }
+          }
+        ]
+      },
+      { "attribute": "the_vault:trap_disarming",
         "group": "ModTrapDisarm",
         "identifier": "the_vault:trap_disarming",
         "tiers": [
           {
             "minLevel": 0,
             "maxLevel": -1,
-            "weight": 70,
+            "weight": 100,
             "value": {
               "min": 0.1,
               "max": 0.1,
@@ -207,17 +170,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 70,
-            "value": {
-              "min": 0.11,
-              "max": 0.12,
-              "step": 0.01
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 70,
+            "weight": 100,
             "value": {
               "min": 0.13,
               "max": 0.15,
@@ -226,8 +179,33 @@
           }
         ]
       },
-      {
-        "attribute": "the_vault:reach",
+      { "attribute": "the_vault:immortality",
+        "group": "ModImmortality",
+        "identifier": "the_vault:immortality",
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 100,
+            "value": {
+              "min": 0.25,
+              "max": 0.25,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 101,
+            "maxLevel": -1,
+            "weight": 100,
+            "value": {
+              "min": 0.41,
+              "max": 0.6,
+              "step": 0.01
+            }
+          }
+        ]
+      },
+      { "attribute": "the_vault:reach",
         "group": "ModReach",
         "identifier": "the_vault:mod_reach",
         "tiers": [
@@ -246,16 +224,6 @@
             "maxLevel": -1,
             "weight": 100,
             "value": {
-              "min": 0.8,
-              "max": 1.0,
-              "step": 0.01
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
               "min": 1.0,
               "max": 1.2,
               "step": 0.01
@@ -263,107 +231,27 @@
           }
         ]
       },
-      {
-        "attribute": "the_vault:hammer_size",
+      { "attribute": "the_vault:hammer_size",
         "group": "ModReach",
         "identifier": "the_vault:hammer_size",
-        "tags": [],
+        "rollWeight": 10,
+        "tags": [
+          "noLegendary"
+        ],
         "tiers": [
           {
             "minLevel": 0,
             "maxLevel": -1,
-            "weight": 23,
+            "weight": 20,
             "value": {
               "min": 1,
               "max": 1,
               "step": 1
             }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 23,
-            "value": {
-              "min": 2,
-              "max": 2,
-              "step": 1
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 23,
-            "value": {
-              "min": 2,
-              "max": 2,
-              "step": 1
-            }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:dismantle_chance",
-        "group": "ModTrapDisarm",
-        "identifier": "the_vault:dismantle_chance",
-        "tiers": [
-          {
-            "minLevel": 0,
-            "maxLevel": -1,
-            "weight": 30,
-            "value": {
-              "min": 0.25,
-              "max": 0.25,
-              "step": 0.01
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 30,
-            "value": {
-              "min": 0.26,
-              "max": 0.5,
-              "step": 0.01
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 30,
-            "value": {
-              "min": 0.51,
-              "max": 0.75,
-              "step": 0.01
-            }
-          }
-        ]
-      },
-      { "attribute": "the_vault:immortality",
-        "group": "ModImmortality",
-        "identifier": "the_vault:immortality",
-        "tiers": [
-          {
-            "minLevel": 0,
-            "maxLevel": -1,
-            "weight": 0,
-            "value": {
-              "min": 0.2,
-              "max": 0.2,
-              "step": 0.01
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 0,
-            "value": {
-              "min": 0.41,
-              "max": 0.6,
-              "step": 0.01
-            }
           }
         ]
       }
-    ]
+    ],
+    "CORRUPTED_IMPLICIT": []
   }
 }

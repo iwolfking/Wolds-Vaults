@@ -2,61 +2,73 @@
   "themePool": "the_vault:default",
   "excludedThemeRoomPools": [
     "the_vault:vault/rooms/challenge_rooms",
-    "the_vault:vault/rooms/omega_rooms"
+    "the_vault:vault/rooms/omega_rooms",
+    "the_vault:vault/rooms/cave_resource_rooms",
+    "the_vault:vault/rooms/temple_resource_rooms",
+    "the_vault:vault/rooms/lush_cave_resource_rooms"
   ],
   "excludedRoomTypes": [
     "ORE"
   ],
-  "cornerRoomChance": 0.35,
-  "richRewardLines": 2,
-  "riskyRewardLines": 1,
-  "riskyMinDangerLines": 1,
-  "riskyMaxDangerLines": 2,
-  "plainRewardLineChance": 0.5,
+  "cornerRoomChance": 1.0,
+  "rewardLines": {
+    "min": 1,
+    "max": 2,
+    "type": "uniform"
+  },
+  "dangerLines": {
+    "count": 1,
+    "type": "constant"
+  },
+  "eventChancePerSeal": 0.5,
+  "gambleGreed": 1200,
+  "gambleSeconds": 180,
   "rewardLineWeights": {
     "omega_room": 2.0,
     "chest_cascade": 3.0,
     "greed_boost": 2.0,
-    "greed_chest": 2.0,
+    "greed_chest": 1.5,
     "time_from_kills": 2.0,
     "cluster_modifier": 0.5,
     "keyholder": 1.5,
-    "wager_pillar": 1.0
+    "wager_pillar": 2.0
   },
   "dangerLineWeights": {
-    "trial": 3.0,
     "keepers": 3.0,
     "hunted": 1.0,
-    "damage_risks_greed": 2.0
+    "damage_risks_greed": 2.0,
+    "raining_fire": 1.0,
+    "void_floor": 1.0,
+    "champions_domain": 1.0
   },
   "cascadeChestTypes": [
     {
       "label": "Gilded Chests",
       "filter": "the_vault:gilded_chest",
       "weight": 2.0,
-      "minChance": 0.3,
-      "maxChance": 0.6
+      "minChance": 2.0,
+      "maxChance": 3.0
     },
     {
       "label": "Ornate Chests",
       "filter": "the_vault:ornate_chest",
       "weight": 1.0,
-      "minChance": 0.2,
-      "maxChance": 0.4
+      "minChance": 2.0,
+      "maxChance": 3.0
     },
     {
       "label": "Living Chests",
       "filter": "the_vault:living_chest",
       "weight": 3.0,
-      "minChance": 0.4,
-      "maxChance": 0.8
+      "minChance": 2.0,
+      "maxChance": 3.0
     },
     {
       "label": "Wooden Chests",
       "filter": "the_vault:wooden_chest",
       "weight": 3.0,
-      "minChance": 0.5,
-      "maxChance": 1.0
+      "minChance": 1.0,
+      "maxChance": 2.0
     }
   ],
   "greedBoostMin": 0.2,
@@ -92,8 +104,8 @@
       "costShare": 0.05
     }
   ],
-  "costShareOfBarBaseMin": 0.12,
-  "costShareOfBarBaseMax": 0.14,
+  "costShareOfBarBaseMin": 0.17,
+  "costShareOfBarBaseMax": 0.19,
   "omegaRoomCostShare": 0.1,
   "cascadeCostShare": 0.05,
   "greedBoostCostFactor": 0.25,
@@ -103,6 +115,28 @@
   "highKeepersCostShare": -0.03,
   "huntedCostShare": -0.08,
   "damageRisksGreedCostShare": -0.04,
+  "rainingFireCostShare": -0.04,
+  "voidFloorCostShare": -0.04,
+  "championsDomainCostShare": -0.04,
+  "championsDomainModifier": "the_vault:champion_domain",
+  "rainingFireHazard": {
+    "type": "raining_fire",
+    "id": "the_vault:raining_fire",
+    "name": "Raining Fire",
+    "description": "Fire falls on red circles near you",
+    "interval_ticks": 100,
+    "telegraph_ticks": 30,
+    "radius": 2.5,
+    "spread": 1.5,
+    "damage_percent": 33.0
+  },
+  "voidFloorHazard": {
+    "type": "void_floor",
+    "id": "the_vault:void_floor",
+    "name": "Void Floor",
+    "description": "Standing still turns the ground into void",
+    "spleef_ticks": 20
+  },
   "costShareOfBarPerCluster": 0.05,
   "costShareOfBarMin": 0.05,
   "costShareOfBarMax": 0.6,
@@ -117,7 +151,7 @@
   "trialWaveDelayTicks": 10,
   "timekeeperTrialClearTimeTicks": 1200,
   "timeSourceProtectionPerDrySet": 0.35,
-  "lawChancePerSet": 0.25,
+  "lawChancePerSeal": 0.4,
   "lawMinimumClustersBought": 1,
   "laws": {
     "greed_gain": {
@@ -131,12 +165,6 @@
       "maxStacks": 2,
       "amount": 0.2,
       "costShare": 0.08
-    },
-    "greed_chests": {
-      "weight": 2.0,
-      "maxStacks": 2,
-      "amount": 1.0,
-      "costShare": 0.06
     },
     "timekeepers": {
       "weight": 2.0,
@@ -157,47 +185,128 @@
       "amount": 0.25,
       "costShare": 0.08,
       "modifier": "the_vault:chaos_chest_respawn"
-    },
-    "treasure_sense": {
-      "weight": 1.0,
-      "maxStacks": 1,
-      "amount": 24.0,
-      "costShare": 0.05
     }
   },
   "keyholderCostShare": 0.05,
   "wagerPillarCostShare": 0.03,
-  "greedChestBonusMin": 1.0,
-  "greedChestBonusMax": 3.0,
   "keeperDeathShare": 0.5,
   "trialKinds": {
     "timekeeper": {
-      "weight": 30.0,
-      "costShare": 0.05,
+      "weight": 0.0,
       "palette": "the_vault:universal_greed_acid"
     },
     "hoardkeeper": {
-      "weight": 30.0,
-      "costShare": 0.02,
+      "weight": 0.0,
       "palette": "the_vault:universal_greed_death"
     },
     "raid": {
       "weight": 25.0,
-      "costShare": 0.0,
       "palette": "the_vault:universal_greed_death"
     },
     "golem": {
       "weight": 7.5,
-      "costShare": 0.0,
       "palette": "the_vault:universal_greed_death"
     },
     "boogieman": {
       "weight": 7.5,
-      "costShare": 0.0,
       "palette": "the_vault:universal_greed_death"
+    },
+    "scavenger": {
+      "weight": 25.0
+    },
+    "task_challenges": {
+      "weight": 25.0
+    },
+    "brazier": {
+      "weight": 25.0
+    },
+    "cake_hunt": {
+      "weight": 25.0
+    },
+    "gamble": {
+      "weight": 25.0
     }
   },
   "megaTrialChance": 0.2,
+  "eventRewards": {
+    "time_minutes": {
+      "weight": 1.0,
+      "amounts": [
+        {
+          "value": {
+            "min": 3,
+            "max": 5,
+            "type": "uniform"
+          },
+          "weight": 9.0
+        },
+        {
+          "value": {
+            "count": 6,
+            "type": "constant"
+          },
+          "weight": 1.0
+        }
+      ]
+    },
+    "greed_chests": {
+      "weight": 1.0,
+      "amounts": [
+        {
+          "value": {
+            "count": 1,
+            "type": "constant"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "count": 2,
+            "type": "constant"
+          },
+          "weight": 1.0
+        }
+      ]
+    },
+    "greed_keys": {
+      "weight": 0.75,
+      "amounts": [
+        {
+          "value": {
+            "count": 1,
+            "type": "constant"
+          },
+          "weight": 1.0
+        }
+      ]
+    },
+    "crates": {
+      "weight": 1.0,
+      "amounts": [
+        {
+          "value": {
+            "min": 1,
+            "max": 3,
+            "type": "uniform"
+          },
+          "weight": 1.0
+        }
+      ]
+    },
+    "greed_coins": {
+      "weight": 1.0,
+      "amounts": [
+        {
+          "value": {
+            "min": 80,
+            "max": 120,
+            "type": "uniform"
+          },
+          "weight": 1.0
+        }
+      ]
+    }
+  },
   "megaTrialMobFactor": 3,
   "megaTrialRewardFactor": 2,
   "raidMobs": {

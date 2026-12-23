@@ -3,10 +3,17 @@
   "PLAYER_RANGE_CHECK": 32.0,
   "ITEM_RANGE_CHECK": 8.0,
   "INFUSION_TIME": 5,
-  "GROUP_DISPLAY_TICKS": 20,
+  "EXOTIC_PILLAR_CAPACITY": 10,
+  "EXOTIC_PILLAR_TIME_GAIN_SECONDS": 15,
+  "EXOTIC_CHOICE_MIN_LEVEL": 20,
+  "EXOTIC_MODIFIER_TABLE_CHANCE_PER_PILLAR": 0.25,
   "INTERFACES": [
     {
       "input": "the_vault:vault_rock",
+      "output": "the_vault:vault_crystal"
+    },
+    {
+      "input": "the_vault:exotic_vault_rock",
       "output": "the_vault:vault_crystal"
     },
      {
@@ -543,7 +550,7 @@
             },
             "Theme": {
               "type": "pool",
-              "id": "the_vault:infinite_raid"
+              "id": "the_vault:base_raid"
             },
             "Layout": {
               "type": "raid"

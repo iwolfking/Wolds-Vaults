@@ -47,14 +47,74 @@
             "min": [-23, -12, -23],
             "max": [23, 27, 23]
           },
-          "proxyPositions": [
-            [15, -2, 15],
-            [-15, -2, 15],
-            [15, -2, -15],
-            [-15, -2, -15]
-          ],
-          "positivePool": "positive_temple",
-          "negativePool": "negative_temple",
+          "watchers": {
+            "eyes": [
+              [-22, 3, -2],
+              [-22, 3, -1],
+              [-22, 3, 1],
+              [-22, 3, 2],
+              [-2, 3, -22],
+              [-2, 3, 22],
+              [-1, 3, -22],
+              [-1, 3, 22],
+              [1, 3, -22],
+              [1, 3, 22],
+              [2, 3, -22],
+              [2, 3, 22],
+              [22, 3, -2],
+              [22, 3, -1],
+              [22, 3, 1],
+              [22, 3, 2]
+            ],
+            "pedestals": [
+              [-18, -2, -18],
+              [-18, -2, 18],
+              [18, -2, -18],
+              [18, -2, 18]
+            ],
+            "doors": [
+              [-21, -8, 0],
+              [0, -8, -21],
+              [0, -8, 21],
+              [21, -8, 0]
+            ],
+            "crateRewards": "positive_temple",
+            "uniqueCrateLootTable": "the_vault:temple_unique_crate",
+            "carrySpeedShare": 0.7,
+            "alarmPush": 1.2,
+            "spotlight": {
+              "ceiling": 16,
+              "roamHalfWidth": 19.0,
+              "turnDegreesPerSecond": 90.0,
+              "chaseBlocksPerSecond": 4.0,
+              "chaseTurnDegreesPerSecond": 240.0,
+              "nearPlayerShare": 0.65,
+              "nearPlayerBlocks": 8.0,
+              "searchBlocks": 6.0,
+              "growBlocksPerSecond": 1.5
+            },
+            "visibility": {
+              "seenPerSecond": 35.0,
+              "carryPerSecond": 6.0,
+              "walkPerSecond": 2.0,
+              "sprintPerSecond": 10.0,
+              "stillPerSecond": -8.0,
+              "sneakPerSecond": -20.0,
+              "sprintStart": 15.0,
+              "dash": 25.0,
+              "jump": 5.0,
+              "drop": 5.0,
+              "lockAt": 50.0,
+              "releaseAt": 30.0
+            },
+            "stages": [
+              { "chests": 10, "lightRadius": 5.0, "lightBlocksPerSecond": 2.0 },
+              { "chests": 15, "lightRadius": 6.5, "lightBlocksPerSecond": 2.4 },
+              { "chests": 20, "lightRadius": 8.0, "lightBlocksPerSecond": 2.8 },
+              { "chests": 25, "lightRadius": 9.5, "lightBlocksPerSecond": 3.2 },
+              { "chests": 0, "lightRadius": 11.0, "lightBlocksPerSecond": 3.6 }
+            ]
+          },
           "weight": 1
         }
       ]

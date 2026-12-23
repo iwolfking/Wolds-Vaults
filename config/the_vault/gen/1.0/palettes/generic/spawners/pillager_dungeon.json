@@ -10,27 +10,27 @@
                 {
                     "level": 0,
                     "type": "spawner",
-                    "target": "ispawner:spawner",
+                    "target": "the_vault:vault_spawner",
                     "output": [
                         {
-                          "elements": {
-                            "the_vault:dungeon_vindicator{\"modifierImmunity\":\"\"}": 1
-                          },
-                          "weight": 1
+                            "elements": {
+                                "the_vault:dungeon_vindicator{\"modifierImmunity\":\"\"}": 1
+                            },
+                            "weight": 1
                         }
                     ]
                 },
                 {
                     "level": 15,
                     "type": "spawner",
-                    "target": "ispawner:spawner",
+                    "target": "the_vault:vault_spawner",
                     "output": [
                         {
-                          "elements": {
-                            "the_vault:dungeon_vindicator{\"modifierImmunity\":\"\"}": 5,
-                            "the_vault:dungeon_pillager{\"modifierImmunity\":\"\"}": 1
-                          },
-                          "weight": 1
+                            "elements": {
+                                "the_vault:dungeon_vindicator{\"modifierImmunity\":\"\"}": 5,
+                                "the_vault:dungeon_pillager{\"modifierImmunity\":\"\"}": 1
+                            },
+                            "weight": 1
                         }
                     ]
                 }
@@ -46,13 +46,13 @@
                 {
                     "level": 0,
                     "type": "spawner",
-                    "target": "ispawner:spawner{ group:champion }",
+                    "target": "the_vault:vault_spawner{group:\"champion\"}",
                     "output": [
                         {
-                          "elements": {
-                            "the_vault:dungeon_vindicator{Tags:[\"dungeon_boss\",\"vault_champion\"],\"modifierImmunity\":\"\"}": 1
-                          },
-                          "weight": 1
+                            "elements": {
+                                "the_vault:dungeon_vindicator{Tags:[\"dungeon_boss\",\"vault_champion\"],\"modifierImmunity\":\"\"}": 1
+                            },
+                            "weight": 1
                         }
                     ]
                 }

@@ -95,11 +95,11 @@
           "the_vault:base_sweeping_hit_damage"
         ],
         "PREFIX": [
-          "the_vault:mod_attack_damage",
-          "the_vault:mod_damage_baby"
+          "the_vault:u_bully"
         ],
         "SUFFIX": [
-          "the_vault:u_on_hit_aoe"
+          "the_vault:mod_attack_damage",
+          "the_vault:mod_attack_speed_percent"
         ]
       },
       "modifierTags": [],
@@ -136,7 +136,7 @@
           "the_vault:mod_attack_damage"
         ],
         "SUFFIX": [
-          "the_vault:u_relentless_strike",
+          "the_vault:u_iskallium",
           "the_vault:mod_attack_speed_percent"
         ]
       },
@@ -263,19 +263,33 @@
           "the_vault:base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_armor",
-          "the_vault:base_lucky_hit_chance"
+          "the_vault:base_armor"
         ],
         "PREFIX": [],
         "SUFFIX": [
-          "the_vault:u_item_rarity",
-          "the_vault:jester_lucky_hit_percentile",
+          "the_vault:u_jesters_coin",
+          "the_vault:base_lucky_hit_chance"
+        ]
+      },
+      "modifierChoices": {
+        "PREFIX": [
+          [
+            "the_vault:mod_attack_damage",
+            "the_vault:mod_damage_increase",
+            "the_vault:mod_resistance",
+            "the_vault:mod_health"
+          ]
+        ],
+        "SUFFIX": [
+          [
           "the_vault:mod_cooldown_reduction",
-          "the_vault:mod_mana_regen"
+            "the_vault:mod_mana_regen",
+            "the_vault:mod_healing_efficiency"
+          ]
         ]
       },
       "modifierTags": [],
-      "lore": "The fool\u2019s laughter twists fate itself, turning even the smallest strike into a lucky blow. Those who wear it often find treasure where others see only scraps.",
+      "lore": "The fool\u2019s laughter twists fate itself, turning even the smallest strike into a lucky blow. Heads or tails, the fool laughs either way.",
       "weight": 1
     },
     "the_vault:stormcrown": {
@@ -300,15 +314,16 @@
           "the_vault:base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_ap"
+          "the_vault:base_armor"
         ],
         "PREFIX": [
           "the_vault:unique_storm_arrow_level",
-          "the_vault:storm_aoe_reduce",
-          "the_vault:storm_cooldown"
+          "the_vault:u_crown_of_the_storm"
         ],
         "SUFFIX": [
-          "the_vault:mod_mana_regen"
+          "the_vault:mod_mana_regen",
+          "the_vault:mod_cooldown_reduction",
+          "the_vault:unique_area_of_effect"
         ]
       },
       "modifierTags": [],
@@ -339,14 +354,12 @@
           "the_vault:base_armor"
         ],
         "PREFIX": [
-          "the_vault:mod_jav_scatter",
-          "the_vault:mod_damage_increase",
-          "the_vault:u_mod_armor"
+          "the_vault:mod_damage_increase"
         ],
         "SUFFIX": [
           "the_vault:mod_cooldown_reduction",
           "the_vault:mod_mana_regen",
-          "the_vault:u_war_mark"
+          "the_vault:u_spearhead"
         ]
       },
       "modifierTags": [],
@@ -366,17 +379,15 @@
           "the_vault:base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_armor",
-          "the_vault:u_base_crit_hit",
-          "the_vault:base_ap"
+          "the_vault:base_armor"
         ],
         "PREFIX": [
-          "the_vault:u_mod_armor",
           "the_vault:mod_health",
-          "the_vault:mod_added_ability_level_groupheal"
+          "the_vault:u_added_ability_level_heal",
+          "the_vault:u_base_crit_hit"
         ],
         "SUFFIX": [
-          "the_vault:heal_cooldown",
+          "the_vault:mod_healing_efficiency",
           "the_vault:u_phoenix"
         ]
       },
@@ -406,13 +417,12 @@
           "the_vault:base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_armor",
-          "the_vault:u_critical_hit_mitigation"
+          "the_vault:base_armor"
         ],
         "PREFIX": [
-          "the_vault:u_mod_armor",
           "the_vault:mod_resistance",
-          "the_vault:mod_resistance"
+          "the_vault:mod_resistance",
+          "the_vault:u_critical_hit_mitigation"
         ],
         "SUFFIX": [
           "the_vault:u_castle_knockback_resistance",
@@ -445,16 +455,15 @@
           "the_vault:base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_armor",
-          "the_vault:base_ap"
+          "the_vault:base_armor"
         ],
         "PREFIX": [
           "the_vault:u_all_skills",
           "the_vault:mod_ability_increase"
         ],
         "SUFFIX": [
+          "the_vault:u_glass_cannon",
           "the_vault:mod_mana_regen",
-          "the_vault:mod_area_of_effect",
           "the_vault:mod_cooldown_reduction"
         ]
       },
@@ -484,12 +493,12 @@
           "the_vault:base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_armor",
-          "the_vault:u_base_crit_hit"
+          "the_vault:base_armor"
         ],
         "PREFIX": [
           "the_vault:unique_added_ability_level_frostnova",
-          "the_vault:mod_resistance"
+          "the_vault:mod_resistance",
+          "the_vault:u_base_crit_hit"
         ],
         "SUFFIX": [
           "the_vault:u_frost_nova_on_damage",
@@ -518,7 +527,6 @@
           "the_vault:base_armor"
         ],
         "PREFIX": [
-          "the_vault:u_mod_armor",
           "the_vault:mod_health",
           "the_vault:mod_resistance"
         ],
@@ -545,13 +553,12 @@
           "the_vault:base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_block_chance",
           "the_vault:base_armor"
         ],
         "PREFIX": [
           "the_vault:mod_health",
-          "the_vault:u_mod_armor",
-          "the_vault:mod_resistance"
+          "the_vault:mod_resistance",
+          "the_vault:base_block_chance"
         ],
         "SUFFIX": [
           "the_vault:mod_mana_regen",
@@ -585,21 +592,20 @@
           "the_vault:base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_armor",
-          "the_vault:base_mana_additive"
+          "the_vault:base_armor"
         ],
         "PREFIX": [
-          "the_vault:u_mod_armor",
           "the_vault:mod_resistance",
-          "the_vault:u_knockback_resistance"
+          "the_vault:u_knockback_resistance",
+          "the_vault:mod_health"
         ],
         "SUFFIX": [
-          "the_vault:mod_kinetic_immunity",
+          "the_vault:u_skydive",
           "the_vault:u_item_rarity"
         ]
       },
       "modifierTags": [],
-      "lore": "Made for skyborn adventurers, they brace against impacts that would break lesser armour. Mana, resistance, and fortune flow through them, ensuring the fall never ends in ruin.",
+      "lore": "Made for skyborn adventurers, they brace against impacts that would break lesser armour. Health, resistance, and fortune flow through them, ensuring the fall never ends in ruin.",
       "weight": 1
     },
     "the_vault:swarmwalkers": {
@@ -661,15 +667,14 @@
           "the_vault:base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_armor",
-          "the_vault:base_movement"
+          "the_vault:base_armor"
         ],
         "PREFIX": [
-          "the_vault:u_coldsnap",
-          "the_vault:u_mod_armor"
+          "the_vault:u_coldsnap"
         ],
         "SUFFIX": [
-          "the_vault:u_chilled_effect_trail"
+          "the_vault:u_chilled_effect_trail",
+          "the_vault:base_movement"
         ]
       },
       "modifierTags": [],
@@ -773,16 +778,16 @@
           "the_vault:u_base_block"
         ],
         "PREFIX": [
-          "the_vault:mod_fear",
+          "the_vault:u_added_ability_level_shield_bash",
           "the_vault:mod_resistance",
           "the_vault:mod_health"
         ],
         "SUFFIX": [
-          "the_vault:fear_effect_increase"
+          "the_vault:u_bone_storm"
         ]
       },
       "modifierTags": [],
-      "lore": "Darkness clings to its surface, driving foes to flee in terror. Yet its aura steels the bearer against fear itself, turning dread into a weapon.",
+      "lore": "Every blow it turns aside shakes another bone loose. Block enough of them and the dead circle your feet, striking whatever comes close.",
       "weight": 1
     },
     "the_vault:ivy": {
@@ -851,10 +856,12 @@
           "the_vault:u_base_block"
         ],
         "PREFIX": [
-          "the_vault:u_knockback_resistance"
+          "the_vault:mod_health",
+          "the_vault:mod_resistance"
         ],
         "SUFFIX": [
-          "the_vault:unique_entropic_poison"
+          "the_vault:u_knockback_resistance",
+          "the_vault:u_plague_bearer"
         ]
       },
       "modifierTags": [],
@@ -981,7 +988,7 @@
           "the_vault:offhand_base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_offhand_mana_additive"
+          "the_vault:base_cooldown_speed"
         ],
         "PREFIX": [
           "the_vault:unique_dash_level"
@@ -1011,10 +1018,17 @@
         "BASE_ATTRIBUTE": [
           "the_vault:base_durability"
         ],
-        "IMPLICIT": [],
-        "PREFIX": [],
+        "IMPLICIT": [
+          "the_vault:base_ap"
+        ],
+        "PREFIX": [
+          "the_vault:mod_health",
+          "the_vault:mod_healing_efficiency"
+        ],
         "SUFFIX": [
-          "the_vault:u_saturation"
+          "the_vault:u_well_fed",
+          "the_vault:mod_mana_regen",
+          "the_vault:mod_cooldown_reduction"
         ]
       },
       "modifierTags": [],
@@ -1042,14 +1056,15 @@
           "the_vault:offhand_base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:mod_on_hit_chain"
+          "the_vault:base_ap"
         ],
         "PREFIX": [
-          "the_vault:u_shackles"
+          "the_vault:mod_ability_increase",
+          "the_vault:u_whiplash"
         ],
         "SUFFIX": [
-          "the_vault:mod_mana_regen",
-          "the_vault:mod_cooldown_reduction"
+          "the_vault:unique_area_of_effect",
+          "the_vault:unique_lucky_hit_chance"
         ]
       },
       "modifierTags": [],
@@ -1084,7 +1099,7 @@
           "the_vault:mod_added_ability_level_fireball"
         ],
         "SUFFIX": [
-          "the_vault:fireball_aoe_increase",
+          "the_vault:u_inferno",
           "the_vault:mod_cooldown_reduction",
           "the_vault:unique_area_of_effect"
         ]
@@ -1146,6 +1161,12 @@
     "the_vault:manabloom": {
       "name": "Manabloom",
       "item": "the_vault:jewel",
+      "jewelColors": [
+        "#3480EC",
+        "#5A9DF5",
+        "#7FB8FF",
+        "#4C8CEE"
+      ],
       "modifierIdentifiers": {
         "IMPLICIT": [
           "the_vault:u_jewel_size_manabloom"
@@ -1180,6 +1201,12 @@
     "the_vault:frozen_heart": {
       "name": "Frozen Heart",
       "item": "the_vault:jewel",
+      "jewelColors": [
+        "#A6ECFF",
+        "#CBF5FF",
+        "#E9FCFF",
+        "#B6E2FF"
+      ],
       "modifierIdentifiers": {
         "IMPLICIT": [
           "the_vault:u_jewel_size"
@@ -1195,6 +1222,12 @@
     "the_vault:geode": {
       "name": "Geode",
       "item": "the_vault:jewel",
+      "jewelColors": [
+        "#8D6ACC",
+        "#B38EF3",
+        "#CFA0F3",
+        "#7A55C0"
+      ],
       "modifierIdentifiers": {
         "IMPLICIT": [
           "the_vault:u_jewel_size_geode"
@@ -1209,6 +1242,11 @@
     "the_vault:seekers_eye": {
       "name": "Seeker's Eye",
       "item": "the_vault:jewel",
+      "jewelColors": [
+        "#FF3C10",
+        "#FF6748",
+        "#FF8F66"
+      ],
       "modifierIdentifiers": {
         "IMPLICIT": [
           "the_vault:u_jewel_size_seekers_eye"
@@ -1236,14 +1274,99 @@
           "the_vault:magnet_base_durability"
         ],
         "IMPLICIT": [
-          "the_vault:base_range",
-          "the_vault:base_velocity"
+          "the_vault:base_range"
         ],
         "PREFIX": [
-          "the_vault:copiously"
+          "the_vault:copiously",
+          "the_vault:mod_mining_speed"
         ],
         "SUFFIX": [
-          "the_vault:u_mining_speed_percent"
+          "the_vault:u_mining_speed_percent",
+          "the_vault:mod_durability"
+        ]
+      },
+      "modifierTags": [],
+      "weight": 1
+    },
+    "the_vault:the_last_torch": {
+      "name": "The Last Torch",
+      "item": "the_vault:axe",
+      "models": [
+        {
+          "value": "the_vault:gear/axe/axe_3",
+          "weight": 1
+        }
+      ],
+      "modifierIdentifiers": {
+        "BASE_ATTRIBUTE": [
+          "the_vault:base_durability"
+        ],
+        "IMPLICIT": [
+          "the_vault:base_attack_damage",
+          "the_vault:base_attack_speed"
+        ],
+        "PREFIX": [
+          "the_vault:mod_attack_damage",
+          "the_vault:mod_damage_increase"
+        ],
+        "SUFFIX": [
+          "the_vault:u_firebrand",
+          "the_vault:mod_attack_speed_percent"
+        ]
+      },
+      "modifierTags": [],
+      "weight": 1
+    },
+    "the_vault:hushsteps": {
+      "name": "Hushsteps",
+      "item": "the_vault:boots",
+      "models": [
+        {
+          "value": "the_vault:gear/armor/rogue/boots",
+          "weight": 1
+        }
+      ],
+      "modifierIdentifiers": {
+        "BASE_ATTRIBUTE": [
+          "the_vault:base_durability"
+        ],
+        "IMPLICIT": [
+          "the_vault:base_armor"
+        ],
+        "PREFIX": [
+          "the_vault:u_movement",
+          "the_vault:u_knockback_resistance"
+        ],
+        "SUFFIX": [
+          "the_vault:u_blindside"
+        ]
+      },
+      "modifierTags": [],
+      "weight": 1
+    },
+    "the_vault:shamanic": {
+      "name": "Shamanic",
+      "item": "the_vault:focus",
+      "models": [
+        {
+          "value": "the_vault:gear/focus/shamanic",
+          "weight": 1
+        }
+      ],
+      "modifierIdentifiers": {
+        "BASE_ATTRIBUTE": [
+          "the_vault:offhand_base_durability"
+        ],
+        "IMPLICIT": [
+          "the_vault:base_cooldown_speed"
+        ],
+        "PREFIX": [
+          "the_vault:unique_totem_level",
+          "the_vault:mod_ability_increase"
+        ],
+        "SUFFIX": [
+          "the_vault:u_beckon",
+          "the_vault:mod_mana_regen"
         ]
       },
       "modifierTags": [],
@@ -1390,6 +1513,15 @@
     "the_vault:quickstone": {
       "the_vault:quickstone": 1
     },
+    "the_vault:the_last_torch": {
+      "the_vault:the_last_torch": 1
+    },
+    "the_vault:hushsteps": {
+      "the_vault:hushsteps": 1
+    },
+    "the_vault:shamanic": {
+      "the_vault:shamanic": 1
+    },
     "the_vault:crafted": {
       "the_vault:jester": 1,
       "the_vault:castle": 1,
@@ -1427,7 +1559,10 @@
       "the_vault:butcher_axe": 1,
       "the_vault:honey_stick": 1,
       "the_vault:inflated_justice": 1,
-      "the_vault:quickstone": 1
+      "the_vault:quickstone": 1,
+      "the_vault:the_last_torch": 1,
+      "the_vault:hushsteps": 1,
+      "the_vault:shamanic": 1
     },
     "the_vault:collection": {
       "the_vault:jester": 1,
@@ -1465,7 +1600,10 @@
       "the_vault:butcher_axe": 1,
       "the_vault:honey_stick": 1,
       "the_vault:inflated_justice": 1,
-      "the_vault:quickstone": 1
+      "the_vault:quickstone": 1,
+      "the_vault:the_last_torch": 1,
+      "the_vault:hushsteps": 1,
+      "the_vault:shamanic": 1
     }
   }
 }

@@ -2235,7 +2235,15 @@
           "color": "$ability_power"
         },
         {
-          "text": " to all mobs in a ",
+          "text": " to the ",
+          "color": "$text"
+        },
+        {
+          "text": "nearest mobs",
+          "color": "$maxTargets"
+        },
+        {
+          "text": " in a ",
           "color": "$text"
         },
         {
@@ -2276,6 +2284,7 @@
         "manaCost",
         "adjustedDuration",
         "adjustedRadius",
+        "maxTargets",
         "ability_power",
         "delay"
       ],
@@ -2284,6 +2293,7 @@
         "manaCost",
         "adjustedDuration",
         "adjustedRadius",
+        "maxTargets",
         "ability_power",
         "delay"
       ]
@@ -2825,7 +2835,7 @@
           "color": "$duration"
         },
         {
-          "text": ", and cooldown reduction doesn't shorten that. Turning it off yourself keeps the normal cooldown.",
+          "text": ", and Cooldown Speed doesn't shorten that. Turning it off yourself keeps the normal cooldown.",
           "color": "$text"
         },
         {
@@ -4585,11 +4595,11 @@
           "color": "$text"
         },
         {
-          "text": "Blast Wave",
+          "text": "Shockwave",
           "color": "$name"
         },
         {
-          "text": " periodically releases a lightning shockwave around you, knocking mobs away and dealing a random percentage of your ",
+          "text": " sends out small lightning pulses that knock mobs back and deal a random percentage of your ",
           "color": "$text"
         },
         {
@@ -4597,7 +4607,7 @@
           "color": "$ability_power"
         },
         {
-          "text": ". It benefits from Lightning Mastery and Lightning Finesse at reduced stun chance.\n\n",
+          "text": ". Every mob a pulse hits is shocked: if it crashes into another mob, everything around the crash takes the pulse damage again. Voltaic Impact makes crashes hit harder. It benefits from Lightning Mastery and Lightning Finesse at reduced stun chance.\n\n",
           "color": "$text"
         },
         {

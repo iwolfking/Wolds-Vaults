@@ -14,10 +14,6 @@
         "weight": 2.5,
         "leanPerGreedTier": 0.03
       },
-      "cards": {
-        "weight": 1.0,
-        "leanPerGreedTier": 0.0
-      },
       "catalysts": {
         "weight": 1.5,
         "leanPerGreedTier": -0.02
@@ -84,13 +80,6 @@
         "minGreedTier": 3,
         "leanPerGreedTier": 0.0
       },
-      "push": {
-        "weight": 1.0,
-        "priceMin": 300,
-        "priceMax": 450,
-        "minGreedTier": 0,
-        "leanPerGreedTier": 0.0
-      },
       "squeeze": {
         "weight": 1.5,
         "priceMin": 60,
@@ -150,7 +139,6 @@
     "greaterWard": "Hands off your **Greater** affixes",
     "clean": "That seal? I can make it **vanish**",
     "restore": "Bricked it at the altar? I know a **guy**",
-    "push": "That card could roll **better**",
     "squeeze": "I could **squeeze** a catalyst",
     "makeSuper": "Make it **Super**? Maybe.",
     "reroll": "**Reroll** that etching?",
@@ -163,7 +151,6 @@
     "blurbGreaterWard": "Your next seal won't touch them",
     "blurbClean": "The seal comes off, the slot stays empty",
     "blurbRestore": "He makes it workable again, no questions asked",
-    "blurbPush": "A new roll for it, never a worse one",
     "blurbSqueeze": "A chance at a smaller catalyst, down to size 1",
     "blurbMakeSuper": "A coin flip at Super",
     "blurbReroll": "A new roll inside its tier, it could drop",
@@ -176,7 +163,6 @@
     "greaterWardDetail": "Next seal skips Greater affixes",
     "cleanDetail": "The seal comes off",
     "restoreDetail": "Workable again",
-    "pushDetail": "{growth}% now, rolls up to {top}%",
     "squeezeDetail": "{chance}% to shrink it to size {floor}-{top}",
     "makeSuperDetail": "{chance}% chance, else nothing",
     "rerollDetail": "A new roll, it could drop",
@@ -191,7 +177,6 @@
     "whyGreaterWard": "The next seal can't replace a Greater affix. Once per piece, until it is sealed.",
     "whyClean": "The seal comes off. If it replaced an affix, that spot becomes an empty affix slot (no new roll), ready for a Faceted Focus. If it was the bonus added row, that row goes away.",
     "whyRestore": "A failed imbuement bricks gear. This makes it modifiable again; the downgraded affix stays as it is.",
-    "whyPush": "The greed growth rolls again between what it has and the {top}% top. Never worse.",
     "whySqueeze": "Size eats crystal capacity, so a smaller catalyst fits more on a crystal. A {chance}% chance it shrinks to a size between {floor} and one under its size. A fail keeps it as it was. Keep going and any catalyst gets to size {floor}.",
     "whyMakeSuper": "A {chance}% chance it turns Super (personal vaults). One catalyst or inscription at a time. A fail keeps it as it was.",
     "whyReroll": "A new roll inside the etching's own tier range, it can go down. Found etchings only. Each reroll of the same etching costs {growth}x more.",
@@ -203,7 +188,6 @@
     "expectUnsealed": "Unsealed vault gear",
     "expectSealed": "Sealed vault gear",
     "expectBricked": "Bricked vault gear",
-    "expectCard": "A Greedy Card",
     "expectCatalyst": "A catalyst",
     "expectSuperable": "A catalyst or an inscription",
     "expectEtching": "A found etching",
@@ -219,8 +203,6 @@
     "noLegendary": "No Legendaries on it to guard.",
     "noGreater": "No Greater affixes on it to guard.",
     "bribeCapped": "The smiths are bribed enough on that one.",
-    "needCard": "Show me a Greedy Card, then we talk.",
-    "maxGrowth": "That card is already perfect.",
     "needCatalyst": "Bring me a catalyst for that one.",
     "tooSmall": "As small as it gets, friend.",
     "needSuperable": "Catalysts or inscriptions, my friend.",
@@ -356,16 +338,6 @@
       "Back from the dead, for a price.",
       "Everything is fixable with coin."
     ],
-    "hover_push": [
-      "That card could do better.",
-      "A little push never hurt. Much.",
-      "Lazy card. Let's wake it up.",
-      "More greed, never less.",
-      "Up only. Like my prices.",
-      "Your deck will thank me.",
-      "That number looks too small.",
-      "A nudge in the greedy direction."
-    ],
     "hover_squeeze": [
       "Smaller is better, trust me.",
       "Squeeze, squeeze...",
@@ -475,16 +447,6 @@
       "Let me look at the damage.",
       "Where's the broken thing?",
       "Hand it over, I'll be gentle."
-    ],
-    "askCard": [
-      "Fine, place a Greedy Card in here.",
-      "Which card is being lazy?",
-      "Greedy Card, on the counter.",
-      "Show me that card.",
-      "A greed card, please. Not a joke card.",
-      "Let me see its numbers.",
-      "Put the card down, I'll push it.",
-      "Which one needs a push?"
     ],
     "askCatalyst": [
       "Fine, put a catalyst in here.",
@@ -695,16 +657,6 @@
       "No more brick. Just gear.",
       "Restored. You owe me. You paid me. Even.",
       "Like new. Almost."
-    ],
-    "pushed": [
-      "Pushed! Grats.",
-      "Better card, happy deck.",
-      "Up it went.",
-      "More greed, as promised.",
-      "That card works harder now.",
-      "Nice little bump.",
-      "Never worse, like I said.",
-      "Greedier and greedier."
     ],
     "squeezed": [
       "Squeezed. Tight fit, eh?",

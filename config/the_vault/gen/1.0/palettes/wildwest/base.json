@@ -23,9 +23,6 @@
             "glyphColor": "0xf5b042",
             "particleColor": "0xf5b042"
           },
-          "curses": [
-            "the_vault:disable_cat"
-          ],
           "zone": {
             "min": [ -23, -20, -23 ],
             "max": [ 23, 27, 23 ]
@@ -45,43 +42,22 @@
               ]
             }
           ],
-          "multipliers": [
-            {
-              "evasionChance": 0.6,
-              "damageMultiplier": 1.2,
-              "accuracy": 1.0,
-              "speed": 1.0
-            },
-            {
-              "evasionChance": 0.6,
-              "damageMultiplier": 1.2,
-              "accuracy": 1.0,
-              "speed": 1.0
-            },
-            {
-              "evasionChance": 0.6,
-              "damageMultiplier": 1.2,
-              "accuracy": 1.0,
-              "speed": 1.0
-            },
-            {
-              "evasionChance": 0.6,
-              "damageMultiplier": 1.2,
-              "accuracy": 1.0,
-              "speed": 1.0
-            },
-            {
-              "evasionChance": 0.6,
-              "damageMultiplier": 1.2,
-              "accuracy": 1.0,
-              "speed": 1.0
-            }
-          ],
-          "gates": [
-            { "pos": [23, 0, -1], "rotation": 1 },
-            { "pos": [-24, 0, -1], "rotation": 1 },
-            { "pos": [-1, 0, 23], "rotation": 0 },
-            { "pos": [-1, 0, -23], "rotation": 0 }
+          "veil": {
+            "radius": 14.0,
+            "heightAboveFloor": 2.5,
+            "heightSeconds": 1.0,
+            "damagePercentOfMaxHealthPerSecond": 5.0,
+            "dropRadius": 12,
+            "bottomRgb": 15245884,
+            "topRgb": 7025680,
+            "rimRgb": 16769162
+          },
+          "rounds": [
+            { "firstShotTicks": 30, "shotIntervalTicks": 40, "arrowSpeed": 1.6, "lead": 0.0, "spread": 4.0, "moveSpeed": 0.35, "runSpeed": 1.3 },
+            { "firstShotTicks": 24, "shotIntervalTicks": 35, "arrowSpeed": 1.8, "lead": 0.0, "spread": 3.0, "moveSpeed": 0.42, "runSpeed": 1.4 },
+            { "firstShotTicks": 18, "shotIntervalTicks": 30, "arrowSpeed": 2.1, "lead": 0.4, "spread": 2.0, "moveSpeed": 0.5, "runSpeed": 1.5 },
+            { "firstShotTicks": 14, "shotIntervalTicks": 25, "arrowSpeed": 2.4, "lead": 0.65, "spread": 1.0, "moveSpeed": 0.6, "runSpeed": 1.6 },
+            { "firstShotTicks": 11, "shotIntervalTicks": 20, "arrowSpeed": 2.7, "lead": 0.85, "spread": 0.0, "moveSpeed": 0.7, "runSpeed": 1.8 }
           ],
           "maxRounds": 5,
           "countdownTicks": 100,
