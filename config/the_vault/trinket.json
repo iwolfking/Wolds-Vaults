@@ -70,15 +70,28 @@
     },
     "the_vault:ender_anchor": {
       "weight": 10,
-      "name": "Ender Anchor",
-      "effectText": "Makes items automatically teleport to you when in range of your Magnet, Magnets take 50% reduced durability damage",
-      "color": 3120128,
+      "name": "Tailwind",
+      "effectText": "Sprint to build speed, up to +30% Movement Speed. You jump higher at full speed.",
+      "color": 3304444,
       "minCraftedUses": 12,
       "maxCraftedUses": 12,
       "minUses": 20,
       "maxUses": 30,
       "config": {
-        "curiosSlot": "green_trinket"
+        "curiosSlot": "blue_trinket"
+      }
+    },
+    "the_vault:cloudy": {
+      "weight": 10,
+      "name": "Cloudy",
+      "effectText": "Jump eight more times in mid air. Hold jump to keep going. With a Prismatic Feather worn, a jump while not sprinting is a big feather jump and uses three.",
+      "color": 3304444,
+      "minCraftedUses": 12,
+      "maxCraftedUses": 12,
+      "minUses": 20,
+      "maxUses": 30,
+      "config": {
+        "curiosSlot": "blue_trinket"
       }
     },
     "the_vault:clover": {
@@ -99,15 +112,15 @@
     "the_vault:cufflinks": {
       "weight": 10,
       "name": "Cufflinks",
-      "effectText": "Increases your Cooldown Reduction by 50% of your total Cooldown Reduction",
+      "effectText": "Increases your Cooldown Speed by 25% of your total Cooldown Speed",
       "color": 16534066,
       "minCraftedUses": 12,
       "maxCraftedUses": 12,
       "minUses": 20,
       "maxUses": 30,
       "config": {
-        "key": "the_vault:cooldown_reduction_percentile",
-        "value": 0.5,
+        "key": "the_vault:cooldown_speed_percentile",
+        "value": 0.25,
         "curiosSlot": "red_trinket"
       }
     },
@@ -196,7 +209,7 @@
     "the_vault:gluttony_pendant": {
       "weight": 10,
       "name": "Gluttony Pendant",
-      "effectText": "Grants instant eating, and potion consuming speed.",
+      "effectText": "Grants instant eating and 2 more Vault Potion charges.",
       "color": 3120128,
       "minCraftedUses": 12,
       "maxCraftedUses": 12,
@@ -464,15 +477,15 @@
     "the_vault:healing_salve": {
       "weight": 10,
       "name": "Healing Salve",
-      "effectText": "Extra 50% healing efficiency",
+      "effectText": "50% more healing from every source, on top of your Healing Efficiency",
       "color": 16534066,
       "minCraftedUses": 12,
       "maxCraftedUses": 12,
       "minUses": 20,
       "maxUses": 30,
       "config": {
-        "key": "the_vault:healing_effectiveness",
-        "value": 1.5,
+        "key": "the_vault:healing_effectiveness_percentile",
+        "value": 0.5,
         "curiosSlot": "red_trinket"
       }
     },
@@ -497,7 +510,7 @@
     "the_vault:slimey": {
       "weight": 10,
       "name": "Slimey",
-      "effectText": "Negate all fall damage and bounce when you hit the floor",
+      "effectText": "Hold jump as you land to bounce back up instead of taking fall damage",
       "color": 3304444,
       "minCraftedUses": 12,
       "maxCraftedUses": 12,
