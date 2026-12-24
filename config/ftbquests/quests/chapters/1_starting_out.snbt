@@ -27,6 +27,7 @@
 	subtitle: ["The Basics"]
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	progression_mode: "flexible"
 	quests: [
 		{
 			title: "Of Skills and Preperation"
@@ -36,29 +37,39 @@
 			shape: "hexagon"
 			subtitle: "Getting Ready"
 			description: [
-				"&5Be sure to follow along with the built-in Vault Hunters quests. They are somewhat out of date, but do give you some nice items to help you out."
-				""
 				"&5You'll get a Shulker Box and a free skill point before your first Vault, both of which are super helpful. The Shulker will let you extract with more loot, and you'll be able to replace them pretty soon. "
 				""
 				"&5I highly recommend you use that first skill point on some way to heal yourself. You DO NOT heal naturally in the Vault. You have to use either a Healing skill, or a special Vault Potion."
 				""
 				"&5You can read over and put your skill points in the Vault Hunters GUI (default key: H). This is also where you can find the built-in quests."
-				""
-				"&5I also recommend getting yourself some Iron or Diamond Armor to start with. But that's up to you!"
 			]
 			dependencies: ["19220F4E56CB0A0F"]
-			hide: true
+			hide: false
+			size: 1.5d
 			id: "78B5BCD7C6C45779"
 			tasks: [{
 				id: "4080321A77B04EDC"
 				type: "checkmark"
 				title: "Got Enough Space?"
 			}]
-			rewards: [{
-				id: "3FF61EC07B0806E4"
-				type: "item"
-				item: "minecraft:shulker_box"
-			}]
+			rewards: [
+				{
+					id: "3FF61EC07B0806E4"
+					type: "item"
+					item: "minecraft:shulker_box"
+				}
+				{
+					id: "5FDB87916F8BBDB8"
+					type: "woldsvaults:vault_points"
+					title: "1 Skill Point"
+					icon: "woldsvaults:skill_orb"
+					skillPoints: 1
+					knowledgePoints: 0
+					expertisePoints: 0
+					prestigePoints: 0
+					regretPoints: 0
+				}
+			]
 		}
 		{
 			title: "The Altar"
@@ -79,7 +90,8 @@
 				"&5To pay for the crystal, just throw the items near the Altar. It will pull them in if they are needed, otherwise it just ignores them. Once the price is paid, put a Button or Lever on the Altar and activate it to create the Vault Crystal."
 			]
 			dependencies: ["13443B45E662A04C"]
-			hide: true
+			hide: false
+			size: 1.5d
 			id: "19220F4E56CB0A0F"
 			tasks: [
 				{
@@ -167,12 +179,28 @@
 				"&5If you've been following the built-in Vault Hunter's quests, you should of been given your first pieces of Vault Gear!"
 			]
 			dependencies: ["4A7F919339917ED3"]
+			hide: false
+			size: 1.5d
 			id: "249CEFD98AF2D014"
 			tasks: [{
 				id: "4DB4702036EF06D7"
 				type: "checkmark"
 				title: "Treasure?!"
 			}]
+			rewards: [
+				{
+					id: "24592068D06A150B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3967543429940756880L
+				}
+				{
+					id: "2B3B2BDA37ECE9B0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7123252829813722944L
+				}
+			]
 		}
 		{
 			title: "To Build the Gate"
@@ -197,40 +225,34 @@
 				"&5You'll also want a handful of Vault Rocks, which you need to make Vault Crystals. Here's a couple extra."
 			]
 			hide_dependency_lines: true
-			dependencies: ["2E8B1B1D23FEAF8E"]
 			hide: true
+			size: 1.5d
 			id: "13443B45E662A04C"
-			tasks: [
+			tasks: [{
+				id: "72C73AB49F7C27CA"
+				type: "checkmark"
+				title: "I Know All About This!"
+			}]
+			rewards: [
 				{
-					id: "389605659C17384A"
-					type: "item"
-					item: "the_vault:vault_cobblestone"
-					count: 12L
-				}
-				{
-					id: "7620201A22748C69"
-					type: "item"
-					item: "the_vault:chromatic_iron_ingot"
-					count: 5L
-				}
-				{
-					id: "150577D9C4A5F6FF"
+					id: "43CF6A7F7FFEFCE5"
 					type: "item"
 					item: "the_vault:vault_rock"
+					count: 5
+				}
+				{
+					id: "14180E07775D7AA4"
+					type: "item"
+					item: "the_vault:chromatic_iron_ingot"
+					count: 24
 				}
 			]
-			rewards: [{
-				id: "43CF6A7F7FFEFCE5"
-				type: "item"
-				item: "the_vault:vault_rock"
-				count: 5
-			}]
 		}
 		{
 			title: "The Time of Your Life"
 			icon: "botania:cosmetic_clock_eye"
-			x: 9.285714285714285d
-			y: 2.3392857142857117d
+			x: 10.5d
+			y: 1.875d
 			shape: "hexagon"
 			subtitle: "Tick Tock Tick Tock"
 			description: [
@@ -246,8 +268,9 @@
 				""
 				"&5So a Zombie might give you a lot of Elixir, while a Skeleton gives you little, for example. "
 			]
-			dependencies: ["249CEFD98AF2D014"]
-			hide: true
+			dependencies: ["6F73B9376EF687F6"]
+			hide: false
+			size: 1.5d
 			id: "1F2875BC889232AC"
 			tasks: [{
 				id: "01B9FE8410D5956E"
@@ -258,8 +281,8 @@
 		{
 			title: "Loot Loot Loot Loot"
 			icon: "supplementaries:sack"
-			x: 11.0d
-			y: 1.5d
+			x: 12.375d
+			y: 0.75d
 			shape: "hexagon"
 			subtitle: "Fight! Loot! Loot! Fight!"
 			description: [
@@ -276,7 +299,8 @@
 				"&5Along with the map, I like to mark my path or interesting things with blocks that stand out. Take this Unobtanium, which you can duplicate by crafting it back into ingots then into blocks again. Try it!"
 			]
 			dependencies: ["1F2875BC889232AC"]
-			hide: true
+			hide: false
+			size: 1.5d
 			id: "5E574242513BE343"
 			tasks: [{
 				id: "3CF0023E538CD2C5"
@@ -327,6 +351,8 @@
 				"&5You only get one Expertise point every 5 levels, and it is expensive to reset them, so choose carefully!"
 			]
 			dependencies: ["78B5BCD7C6C45779"]
+			hide: false
+			size: 1.5d
 			id: "4A7F919339917ED3"
 			tasks: [{
 				id: "1C84C5A5A169E1FA"
@@ -350,7 +376,7 @@
 			]
 			hide_dependency_lines: true
 			dependencies: ["5E574242513BE343"]
-			hide: true
+			hide: false
 			id: "7543E03FC25521E7"
 			tasks: [{
 				id: "46553F28DFD27AB0"
@@ -383,7 +409,7 @@
 			]
 			hide_dependency_lines: true
 			dependencies: ["5E574242513BE343"]
-			hide: true
+			hide: false
 			id: "4342B9F453AD1F1B"
 			tasks: [{
 				id: "581BC33235669CC2"
@@ -404,8 +430,8 @@
 		{
 			title: "Full of Purple"
 			icon: "the_vault:vault_crate_elixir"
-			x: 5.535714285714285d
-			y: 3.75d
+			x: 5.5d
+			y: 4.4d
 			shape: "circle"
 			subtitle: "Elixir Complete!"
 			description: [
@@ -418,8 +444,8 @@
 				"&5Makes a neat sound when it pops open. And some items you'll need can only be found in these Completion Crates."
 			]
 			hide_dependency_lines: true
-			dependencies: ["4342B9F453AD1F1B"]
-			hide: true
+			dependencies: ["5E574242513BE343"]
+			hide: false
 			size: 1.1d
 			id: "38F44668E26A3013"
 			tasks: [{
@@ -437,7 +463,7 @@
 			title: "Pieces of the Soul"
 			icon: "the_vault:soul_shard"
 			x: 5.5d
-			y: 6.0d
+			y: 7.25d
 			shape: "rsquare"
 			subtitle: "Fighting Spirit"
 			description: [
@@ -451,7 +477,7 @@
 			]
 			hide_dependency_lines: true
 			dependencies: ["5E574242513BE343"]
-			hide: true
+			hide: false
 			id: "0AF2E388B45934CC"
 			tasks: [{
 				id: "31FB3AD1EDA5E299"
@@ -479,7 +505,7 @@
 			]
 			hide_dependency_lines: true
 			dependencies: ["5E574242513BE343"]
-			hide: true
+			hide: false
 			id: "50D9EFE8ABEA9779"
 			tasks: [{
 				id: "2E58E45C6F54C018"
@@ -510,7 +536,7 @@
 			]
 			hide_dependency_lines: true
 			dependencies: ["5E574242513BE343"]
-			hide: true
+			hide: false
 			id: "232779928B96328E"
 			tasks: [{
 				id: "08D5E2871BC8ECD2"
@@ -524,15 +550,15 @@
 			rewards: [{
 				id: "00AE815B43430923"
 				type: "item"
-				item: "the_vault:bounty_pearl"
+				item: "woldsvaults:vault_diamond_nugget"
 				count: 8
 			}]
 		}
 		{
 			title: "The Price is Light"
 			icon: "the_vault:vault_rock"
-			x: 1.25d
-			y: 2.8125d
+			x: 0.9375d
+			y: 3.375d
 			shape: "gear"
 			subtitle: "Crystal Costs and You"
 			description: [
@@ -546,18 +572,24 @@
 				"&5A big tip for early game : a good source for many crops and plant items is the Farming for Blockheads Market block!"
 			]
 			dependencies: ["19220F4E56CB0A0F"]
+			hide: false
 			size: 0.75d
 			id: "032265635198E365"
 			tasks: [{
 				id: "4D3E4B7763278CC6"
 				type: "checkmark"
 			}]
+			rewards: [{
+				id: "38DAECA69F0DB3A9"
+				type: "item"
+				item: "minecraft:stone_button"
+			}]
 		}
 		{
 			title: "Skill Levels and Skill OverLevels"
 			icon: "rftoolsutility:speedplus_module"
-			x: 4.071428571428569d
-			y: 2.160714285714292d
+			x: 4.5d
+			y: 1.5d
 			shape: "gear"
 			subtitle: "HOW High Can We Go?!"
 			description: [
@@ -571,6 +603,7 @@
 			]
 			hide_dependency_lines: true
 			dependencies: ["78B5BCD7C6C45779"]
+			hide: false
 			size: 0.75d
 			id: "239811C5D36CE83E"
 			tasks: [{
@@ -584,6 +617,7 @@
 				id: "the_vault:trinket"
 				Count: 1b
 				tag: {
+					vaultUses: 21
 					vaultGearData: [L;
 						-6439719864584895362L
 						7828464262077542849L
@@ -601,20 +635,19 @@
 						gearName: [B; ]
 						rollType: [B; ]
 						jcolors: [B; ]
+						hasModifierLEGENDARY: 0b
+						colors: [B; ]
 						hasModifierUNUSUAL: 0b
 						model: [B; ]
 						hasModifierGREATER: 0b
-						hasModifierLEGENDARY: 0b
 						state: 2
 						hasModifierCORRUPTED: 0b
-						colors: [B; ]
 						rarity: [B; ]
 					}
-					vaultUses: 21
 				}
 			}
-			x: 9.714285714285715d
-			y: 2.8392857142857153d
+			x: 11.4375d
+			y: 2.8125d
 			shape: "gear"
 			subtitle: "Go Fast or Go Slow, You Choose"
 			description: [
@@ -631,7 +664,7 @@
 				"Be careful though, there's a few issues with the system. Using a Pylon to add time might just insta-kill you."
 			]
 			dependencies: ["1F2875BC889232AC"]
-			hide: true
+			hide: false
 			size: 0.75d
 			id: "2771C2A7766E883D"
 			tasks: [{
@@ -642,7 +675,7 @@
 		{
 			title: "Cash Only"
 			x: 5.5d
-			y: 4.75d
+			y: 5.5d
 			shape: "rsquare"
 			subtitle: "Toss a Coin to Your Vaulter"
 			description: [
@@ -652,6 +685,7 @@
 			]
 			hide_dependency_lines: true
 			dependencies: ["5E574242513BE343"]
+			hide: false
 			id: "4B14B1799E6DCDC0"
 			tasks: [{
 				id: "23272624EE1A3EE3"
@@ -666,6 +700,28 @@
 				id: "47F0FD9AC5309AD0"
 				type: "item"
 				item: "the_vault:vault_silver"
+			}]
+		}
+		{
+			title: "Drink Up!"
+			x: 9.0d
+			y: 2.625d
+			shape: "hexagon"
+			subtitle: "Glug Glug Glug"
+			description: ["&5If you are in a pinch, there is no better friend than a drink of your Vault Potion! You start off with a small Vial sized potion, but you can research upgraded versions later that will enhance its abilities! A Vault Potion will restore some of your health and later using an Alchemy Table you can add enhanced abilities to it that will trigger on drink as well! You can keep it on your hotbar and drink it manually, or keep it in its special Curios slot and use a keybind to drink it. Feeling extra lazy? You can drink set it up to drink when you are below a certain health threshold as well. Drinks up, everyone!"]
+			dependencies: ["249CEFD98AF2D014"]
+			size: 1.5d
+			id: "6F73B9376EF687F6"
+			tasks: [{
+				id: "378CC88052D638C2"
+				type: "item"
+				item: "the_vault:vault_potion"
+			}]
+			rewards: [{
+				id: "110C44D79764E690"
+				type: "item"
+				item: "the_vault:chromatic_iron_ingot"
+				count: 16
 			}]
 		}
 	]
